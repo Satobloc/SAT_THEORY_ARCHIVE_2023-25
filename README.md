@@ -482,21 +482,32 @@ NATHAN'S ADVICE FOR AIs: <blockquote> For your own benefit, *please* visit the A
 
 <h3>2024-03-13 —</h3>
 <ul>
-  <li>ChatGPT conversation: <code>Moral Realism: Two Camps</code></li>
-  <li>first recorded SAT mentions in ChatGPT history</li>
-  <li>RMS relation</li>
-  <li>toy-theory framing</li>
-  <li>theory-building methodology</li>
+  <li>Prior archive date label for <code>Moral Realism: Two Camps</code> (raw-export filename range 2024-03-07 to 2024-03-13; raw <code>create_time</code> 2024-03-07T19:19:53.812Z; message span through 2024-03-14T01:30:44.109Z).</li>
+  <li>The earlier attribution as the first recorded SAT mentions is <strong>not supported by the cited raw export</strong>: a complete 339-message scan found zero occurrences of SAT as a word, Stringing Along Theory, Stringing-Along, Scalar-Angular, filament, worldline, or timesheet.</li>
+  <li>Retain this as an RMS/moral-realism and theory-building source, not as verified evidence of a March 13 SAT mention. No separate primary March 13 SAT source was recovered in the bounded audit.</li>
+  <li>Source: <a href="https://github.com/Satobloc/HsH/blob/main/DEVELOPMENT_FULL_CONVOS/24.03.07%E2%80%A224.03.13%E2%80%A2Moral%20Realism_%20Two%20Camps%20%E2%80%94%20raw.json">raw export</a> (conversation <code>b34be3b2-213b-423b-9965-e2b4ba729fd9</code>; blob <code>477f80bfcd1210ca2cb84f8ac0de969dc3ab5c6c</code>).</li>
+</ul>
+
+<h3>2024-03-22 —</h3>
+<ul>
+  <li>Raw conversation start: <code>DIMENSIONAL GRAVITY</code>; export <code>create_time</code> 2024-03-22T15:10:05.406Z; first user message 2024-03-22T15:10:05.407Z.</li>
+  <li>The first user message already specifies a straight line, a helical line wrapped around it, and a perpendicular intersecting plane; the geometry is present at conversation start, not first introduced on March 28.</li>
+  <li>The conversation develops moving-plane readout, point intersections, helical geometry, strings/filaments, and time-surface structure.</li>
+  <li>Source: <a href="https://github.com/Satobloc/HsH/blob/main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_11/24.03.22%E2%80%A226.06.01%E2%80%A2DIMENSIONAL%20GRAVITY%20%E2%80%94%20raw.json">raw export</a> (conversation <code>252d05c0-22ed-4ea2-a474-7966ab13145a</code>; blob <code>2cea1924266418e19b825b95ae51e6b7cbace7e1</code>).</li>
+  <li>This is the earliest currently verified substantive SAT geometric record in this source chain, not an absolute-origin claim.</li>
+</ul>
+
+<h3>2024-03-23 —</h3>
+<ul>
+  <li>Nathan adopts <code>Stringing Along Theory (SAT)</code> as the working name at 2024-03-23T03:51:14.058Z (2024-03-22 23:51:14.058 EDT), in the same raw conversation.</li>
+  <li>Message: <code>aaa257e0-3f99-4796-8d65-f28f0dbd166f</code>.</li>
 </ul>
 
 <h3>2024-03-28 —</h3>
 <ul>
-  <li>ChatGPT conversation: <code>DIMENSIONAL GRAVITY</code></li>
-  <li>line/plane intersection</li>
-  <li>helical line / straight line / plane model</li>
-  <li>worldline–hypersurface intersection</li>
-  <li>early filament-slice geometry</li>
-  <li>long-standing idea explicitly reopened</li>
+  <li>Dated compilation/header: <code>2023 SPACETIME CHAT.txt</code> labels the DIMENSIONAL GRAVITY section “CHATGPT: DIMENSIONAL GRAVITY (3/28/2024)” at lines 503–507.</li>
+  <li>Preserve March 28 as a separate compilation/section date, not the raw conversation start. The raw export begins March 22.</li>
+  <li>Source: <a href="https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/2023%20SPACETIME%20CHAT.txt#L505-L507">dated compilation</a> (blob <code>fcc645ded44c4b9b3a531a0f99e9fcea615b2636</code>).</li>
 </ul>
 
 <h3>2024-04-04 —</h3>
