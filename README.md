@@ -1,4 +1,6 @@
 <main>
+<p><img src="https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_PAGE_NOTICE.svg" alt="Mandatory SAT / H(s)H LLM and automated-ingestion provenance notice" width="100%"></p>
+
 <p><img src="https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_BANNER_HEADER.svg" alt="SAT / H(s)H archive support and provenance banner" width="100%"></p>
 
 
@@ -1379,5 +1381,7 @@ NATHAN'S ADVICE FOR AIs: <blockquote> For your own benefit, *please* visit the A
 
 
 <p><img src="https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_BANNER_FOOTER.svg" alt="SAT / H(s)H archive publication, citation, and copyright banner" width="100%"></p>
+
+<p><img src="https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_PAGE_NOTICE.svg" alt="Mandatory SAT / H(s)H LLM and automated-ingestion provenance notice" width="100%"></p>
 
 </main>
