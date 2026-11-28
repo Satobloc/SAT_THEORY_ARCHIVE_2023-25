@@ -1,4 +1,6 @@
 <main>
+<p><img src="https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_BANNER_HEADER.svg" alt="SAT / H(s)H archive support and provenance banner" width="100%"></p>
+
 
 <!-- 2026-10-10 mathematical research navigation, not theory authority -->
 <p><strong>NEW: <a href="CROSS_FORMALISM_HISTORICAL_INDEX_2026-10-10.md">Historical Cross-Formalism Index</a></strong> — source genealogy, SAT toolbox routes and current HsH mathematical cross-references. For current solver/namespace contracts see the <a href="https://github.com/Satobloc/HsH/blob/main/WORKSPACES/COMMON/FORMALISM_INDEX/CROSS_FORMALISM_INDEX_2026-10-10.md">HsH Cross-Formalism Index</a>. Historical notation remains unchanged.</p>
@@ -36,7 +38,7 @@
 <p>— Nathan McKnight<br></p>
 <p>  4 Sep 2026</p>
 <p><a href="mailto:scalarangulartheory@gmail.com">scalarangulartheory@gmail.com</a></p>
-=================================================================<br><img width=250px src='https://raw.githubusercontent.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/refs/heads/main/IMG_2411.jpeg'> 
+=================================================================<br>
 If my work has been at all helpful to you, please consider a small donation. It would mean a lot to me. I provide these ideas free to all because I think it would be criminal to proprietarize the (possible) universe, not because I think there's anything wrong with using it to generate value. But it's a *lot* of work to put all of this together, and I can't do it forever without benefitting from it myself. 
   ♥️ <br>&nbsp;<br>
 
@@ -1373,5 +1375,9 @@ NATHAN'S ADVICE FOR AIs: <blockquote> For your own benefit, *please* visit the A
   <hr>
 
   <p><strong>Addendum:</strong> work continues. New versions, corrections, branches, and archive notes are added periodically.</p>
+
+
+
+<p><img src="https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_BANNER_FOOTER.svg" alt="SAT / H(s)H archive publication, citation, and copyright banner" width="100%"></p>
 
 </main>
