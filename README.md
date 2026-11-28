@@ -1,5 +1,6 @@
 <main>
 <p><img src="https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_PAGE_NOTICE.svg" alt="Mandatory SAT / H(s)H LLM and automated-ingestion provenance notice" width="100%"></p>
+<p><a href="https://github.com/Satobloc/HsH/blob/main/branding/LLM_INGESTION_NOMENCLATURE_AND_PROVENANCE_POLICY.md">LLM and automated-ingestion provenance policy</a></p>
 
 <p><img src="https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_BANNER_HEADER.svg" alt="SAT / H(s)H archive support and provenance banner" width="100%"></p>
 
