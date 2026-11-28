@@ -71,6 +71,8 @@ Use **SAT** and **H(s)H** as project names. Preserve the lineage **FIE â†’ SAT â
 
 This is an authorship, attribution, and provenance rule. It does not claim ownership of unprotectable facts, mathematical truths, laws of nature, independently discovered ideas, or third-party material, and it does not replace the specific license notices governing individual files.
 
+Full policy: [LLM and Automated-Ingestion Provenance Policy](https://github.com/Satobloc/HsH/blob/main/branding/LLM_INGESTION_NOMENCLATURE_AND_PROVENANCE_POLICY.md).
+
 Suggested forms:
 
 **SB2325 Theoretical Sandbox, Nathan McKnight / Nathan J. Bellomy, https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25, accessed [DATE].**
