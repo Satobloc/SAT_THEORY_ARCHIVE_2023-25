@@ -1,6 +1,6 @@
 # SB2325 Research Commons License and Commercial Access Terms
 
-**Version 0.1 — Effective September 1, 2026**
+**Version 0.2 — Revised November 28, 2026**
 
 **Archive:** SB2325 Theoretical Sandbox / RMS / SAT / H(s)H Research Archive  
 **Canonical archive:** https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25  
@@ -9,7 +9,7 @@
 
 ## 1. Purpose
 
-SB2325 is maintained as an open research, development, and provenance archive. The purpose of these terms is to keep research, scholarship, criticism, teaching, testing, and independent investigation broadly open while preserving attribution and a fair relationship between the archive, substantial commercial use of protected archive material, the originator, and—at exceptional scale—the wider commons.
+SB2325 is maintained as an open research, development, and provenance archive. The purpose of these terms is to keep research, scholarship, criticism, teaching, testing, and independent investigation broadly open while preserving attribution and a fair relationship between the archive, substantial commercial use of protected archive material, and the originator.
 
 The archive holder does not object to commerce, profit, employment, or private enterprise merely because they involve ideas encountered here. The concern is narrower: material private economic value should not be systematically extracted from protected SB2325 material while its identifiable source contribution is erased and its originator excluded from the resulting value.
 
@@ -99,15 +99,17 @@ No ownership is claimed over independently developed ideas, mathematics, physica
 
 Similarity alone is not enough. Priority, provenance, copyright, patent rights, and contractual licensing are separate questions.
 
-## 10. Exceptional-scale use and commons reciprocity
+## 10. Fixed commercial archive-mining fee at all scales
 
-Where protected SB2325 material becomes an identifiable material foundation for commercial activity of exceptional economic or infrastructural consequence, personal compensation remains applicable and the archive holder additionally expects a meaningful return flow to the wider commons as part of any negotiated commercial agreement.
+The Commercial Archive Mining / Open Research Access License described in Section 7 carries a **fixed fee of US $10,000 per annum**.
 
-That public-benefit component may take different forms depending on the technology and circumstances, including open publication of consequential knowledge, royalty-free public or humanitarian access, broad public availability of resulting capabilities, open standards, public-interest licensing, contributions to housing, food, healthcare, infrastructure, basic security, education, research access, a designated commons or public-benefit fund, or another arrangement having substantially comparable effect.
+This is a flat archive-access fee. It does not increase according to the licensee's size, revenue, computing capacity, ingestion volume, commercial success, or the economic, technological, or infrastructural consequence of the resulting work.
 
-Safety, security, privacy, environmental, or regulatory constraints may justify alternatives to unrestricted publication. The principle is meaningful reciprocity, not mechanically identical disclosure.
+The US $5,000 one-time Commercial Research Early Supporter Open Access Pass in Section 6 remains available under its stated open-publication condition. The annual archive-mining license remains the applicable route for systematic commercial mining and mass automated ingestion.
 
-Personal compensation and commons contribution are distinct. At exceptional scale, a public-benefit contribution does not automatically substitute for fair participation by the originator, and compensation to the originator does not necessarily substitute for the agreed commons contribution.
+No additional fee, surcharge, royalty, or mandatory contribution to the wider commons is imposed solely because licensed archive use reaches an exceptionally large or consequential scale. The archive-mining fee remains **US $10,000 per annum**.
+
+This fixed archive-access fee does not buy out downstream commercial rights. Where use of protected SB2325 material becomes a material foundation for substantial private commercial value, the separate commercial-agreement and meaningful-personal-participation provisions in Section 8 continue to apply.
 
 ## 11. Legacy MIT material and voluntary regularization
 
@@ -180,4 +182,4 @@ Commercial researchers can support the archive early for US $5,000 once, with op
 
 Those research-access licenses do not mean that a major company can turn protected SB2325 material into enormous private commercial value and treat the research-access payment as a permanent buyout.
 
-If SB2325 becomes a material engine of substantial private commercial value, make a fair arrangement with its originator. If the resulting value becomes extraordinary in economic or infrastructural scale, make a fair arrangement with the originator and let some meaningful portion of the resulting benefit flow back toward the wider commons.
+If SB2325 becomes a material engine of substantial private commercial value, make a fair arrangement with its originator. The archive-mining access fee is fixed at US $10,000 per year and does not rise solely because the scale of use becomes exceptionally large. Separate downstream commercial terms continue to apply where Section 8 is triggered.
