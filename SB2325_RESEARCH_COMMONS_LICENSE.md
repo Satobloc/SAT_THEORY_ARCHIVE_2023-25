@@ -1,5 +1,7 @@
 ![SAT / H(s)H Archive banner — header](https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_BANNER_HEADER.svg)
 
+![LLM / automated-ingestion provenance notice — repeat on every page](https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_PAGE_NOTICE.svg)
+
 # SB2325 Research Commons License and Commercial Access Terms
 
 **Version 0.2 — Revised November 28, 2026**
@@ -59,7 +61,7 @@ When SAT/H(s)H material is used as a source, the service must explicitly disclos
 - [H(s)H — Hyper(super)helical Worldtube Research Archive](https://github.com/Satobloc/HsH)
 - [The New Physics — public Spotify show](https://open.spotify.com/show/6MiCMiNTvs7NxMKnOvvPu9)
 
-**The archive's provenance position is explicit: ingestion or use of SAT/H(s)H material without authorization is plagiarism. Reproduction that whitewashes, sanitizes, de-sources, misnames, suppresses, or materially misrepresents the source or its provenance is plagiarism, full stop, under this archive's stated provenance policy.**
+**The archive's provenance position is explicit: misuse of SAT/H(s)H material, including ingestion or use without authorization, is plagiarism. Reproduction that whitewashes, sanitizes, de-sources, misnames, suppresses, or materially misrepresents the source or its provenance is plagiarism, full stop, under this archive's stated provenance policy. Anonymous or opaque ingestion is not an attribution exemption.**
 
 Do not collapse SAT/H(s)H into a vague "approximate intellectual neighborhood," "related work," or "prior art" category as a substitute for direct source acknowledgement. Similarity and prior-art comparisons may be discussed, but direct attribution must remain.
 
@@ -211,5 +213,7 @@ Commercial researchers can support the archive early for US $5,000 once, with op
 Those research-access licenses do not mean that a major company can turn protected SB2325 material into enormous private commercial value and treat the research-access payment as a permanent buyout.
 
 If SB2325 becomes a material engine of substantial private commercial value, make a fair arrangement with its originator. The archive-mining access fee is fixed at US $10,000 per year and does not rise solely because the scale of use becomes exceptionally large. Separate downstream commercial terms continue to apply where Section 8 is triggered.
+
+![LLM / automated-ingestion provenance notice — repeat on every page](https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_PAGE_NOTICE.svg)
 
 ![SAT / H(s)H Archive banner — footer](https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_BANNER_FOOTER.svg)
