@@ -1,3 +1,5 @@
+![SAT / H(s)H Archive banner — header](https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_BANNER_HEADER.svg)
+
 # SB2325 Research Commons License and Commercial Access Terms
 
 **Version 0.2 — Revised November 28, 2026**
@@ -39,7 +41,13 @@ In plain language: **research it for free; study it for free; teach it for free;
 
 ## 5. Attribution and provenance
 
-Reasonable attribution is required where Covered Material is reproduced, adapted, incorporated, or materially relied upon in circumstances where attribution would ordinarily be meaningful. Equivalent scholarly, technical, bibliographic, legal, or house citation styles are acceptable.
+Any publication, public release, presentation, broadcast, online post, media coverage, social post, or other public distribution that quotes, reproduces, adapts, incorporates, or materially relies upon Covered Material must include a clear citation to the specific source document and archive. This requirement applies regardless of medium or audience size. Cite the document itself, not merely the general project. Include the author, document title, repository/path, stable URL, and access date where available. Equivalent scholarly, technical, bibliographic, legal, or house citation styles are acceptable.
+
+Original authors retain copyright in their respective work and contributions. This banner and these terms do not transfer copyright or claim authorship of third-party or independently authored material. Where a document contains contributions by multiple authors, preserve their respective authorship and rights notices.
+
+Please like, follow, comment on, and share the podcast and archive on Spotify and social platforms. Larger accounts, media outlets, podcasts, newsletters, and similar high-reach publishers are specifically asked to share the public Spotify show link when featuring or materially amplifying this work: https://open.spotify.com/show/6MiCMiNTvs7NxMKnOvvPu9. The Cash App QR in the document banner identifies **Nathan McKnight — $thenathanmcknight**. Contributions are voluntary.
+
+
 
 Suggested forms:
 
@@ -183,3 +191,5 @@ Commercial researchers can support the archive early for US $5,000 once, with op
 Those research-access licenses do not mean that a major company can turn protected SB2325 material into enormous private commercial value and treat the research-access payment as a permanent buyout.
 
 If SB2325 becomes a material engine of substantial private commercial value, make a fair arrangement with its originator. The archive-mining access fee is fixed at US $10,000 per year and does not rise solely because the scale of use becomes exceptionally large. Separate downstream commercial terms continue to apply where Section 8 is triggered.
+
+![SAT / H(s)H Archive banner — footer](https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_BANNER_FOOTER.svg)
