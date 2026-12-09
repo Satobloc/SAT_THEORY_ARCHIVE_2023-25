@@ -1,0 +1,162 @@
+SAT / H(s)H SYSTEM-RUN SETUP
+
+Purpose
+-------
+Treat the master equation as a Lagrangian ansatz for a specified physical system.
+Do not "test the Lagrangian" by evaluating isolated numbers. Choose a system,
+instantiate the variables and constraints appropriate to that system, and solve
+for the unknown quantities.
+
+Core objects supplied
+---------------------
+Master Lagrangian:
+
+    L = Σ_i Σ_o [
+          1/2 μ_i |dλ/dH|^2
+        + Σ_j κ F_braid
+        + α (dλ/dH · T)^2
+        + V_geom(λ)
+    ]
+
+Universal Indicatrix:
+
+    y^μ(λ) = r(λ) R^μ_ν(λ) x_0^ν
+
+The source also supplies system-specific relations such as:
+
+    proton:   m_p = 3 m_0 / (2B)
+    electron: m_e = Q m_0 B^4
+
+and therefore, for Q = 1,
+
+    m_p / m_e = 3 / (2 B^5)
+
+GENERAL PROCEDURE
+-----------------
+
+1. CHOOSE THE SYSTEM
+   State exactly what physical system is being modeled:
+   particle, atom, bound state, rotating body, cosmological system, etc.
+
+2. IDENTIFY ITS DEGREES OF FREEDOM
+   Specify the relevant λ_i(H), r(H), R(H), braid/topological state,
+   intersection geometry, and any other variables actually needed for that system.
+
+3. STATE THE KNOWN INPUTS
+   Insert empirical quantities that characterize the chosen system.
+   These are calibration data for this run, not predictions of the same run.
+
+4. IDENTIFY THE UNKNOWNS
+   Examples:
+       B
+       m_0
+       κ
+       α
+       filament scale ℓ_f
+       suppression factor S
+       parameters of r(H), R(H), or V_geom
+   Only solve for quantities that the instantiated system actually constrains.
+
+5. APPLY THE SYSTEM-SPECIFIC RELATIONS
+   Derive them from the Lagrangian/Indicatrix where that derivation is available.
+   If a relation is supplied but not yet derived from the master action, label it
+   explicitly as an auxiliary/system rule rather than pretending the action generated it.
+
+6. SOLVE THE SYSTEM
+   Use the known observables and equations simultaneously to determine the unknown
+   constants or functions.
+
+7. FREEZE WHAT HAS BEEN DETERMINED
+   Once a universal constant has been calibrated from one system, do not retune it
+   in another system.
+
+8. MOVE TO AN INDEPENDENT SYSTEM
+   Instantiate the same framework for a second system and propagate the already-fixed
+   quantities into it.
+
+9. DISTINGUISH THREE RESULTS
+   CALIBRATION:
+       an observable was used to determine a model quantity.
+
+   DERIVATION:
+       a relation follows from the stated geometry/action without using the target value.
+
+   PREDICTION / HOLDOUT:
+       an observable was not used anywhere in choosing or fixing the machinery that
+       produced it.
+
+10. NO POST-TARGET RULE MAKING
+    Do not choose powers of B, integer multipliers, correction factors, symmetry counts,
+    or projection rules because they happen to approach a known target.
+    Such a rule is admissible only if the system's geometry fixes it independently.
+
+11. SCALE ONLY WHEN NEEDED
+    Work dimensionlessly where possible.
+    A dimensional observable may be used to establish the overall physical ruler.
+    Once the ruler is fixed, preserve it across later systems.
+
+12. KEEP FAILURES
+    A mismatch remains a mismatch. Do not redefine the system after seeing the answer.
+    Failed systems are part of the test record.
+
+13. KEEP AN AUDIT TRAIL
+    For every run record:
+
+        SYSTEM
+        INPUTS
+        FIXED UNIVERSAL QUANTITIES
+        SYSTEM-SPECIFIC QUANTITIES
+        EQUATIONS USED
+        QUANTITIES SOLVED FOR
+        DERIVATION STATUS
+        RESULT
+        WHAT WAS / WAS NOT USED AS A TARGET
+
+14. PRIMARY QUESTION
+    Not:
+        "Can some expression involving B reproduce this number?"
+
+    But:
+        "When the SAT/H(s)H construction is instantiated for this physical system,
+         what values and relations does that system force?"
+
+15. USE AUTHORITATIVE PHYSICAL CONSTANTS BY DEFAULT
+    When a system requires established physical constants, use current CODATA/NIST values
+    unless the source explicitly defines a different internal model quantity.
+
+    Do not substitute a source-supplied numerical value for a known physical constant
+    without first determining whether it is:
+        a) a physical constant,
+        b) a model parameter,
+        c) a unit-conversion artifact,
+        d) or an independently defined SAT/H(s)H quantity.
+
+16. DISTINGUISH MODEL CONSTANTS FROM EMPIRICAL CONSTANTS
+    Quantities such as B, m_0, κ, α, ℓ_f, S, etc. are not automatically "given constants."
+
+    For each chosen system, classify every quantity as:
+        KNOWN EMPIRICAL INPUT
+        FIXED MODEL CONSTANT
+        SYSTEM-SPECIFIC PARAMETER
+        UNKNOWN TO BE SOLVED
+
+    If enough independent empirical inputs are available, solve simultaneously for the
+    unknown model constants rather than inserting approximate historical values.
+
+17. RUN THE EQUATION ON A SYSTEM, NOT ON A NUMBER
+    First instantiate the physical system and all applicable equations.
+    Then insert authoritative empirical inputs.
+    Then solve the resulting coupled equations for the unknown quantities.
+
+    Do not:
+        pick a target observable,
+        invent a mapping to it,
+        or treat an isolated algebraic resemblance as a run of the Lagrangian.
+
+    A proper run has the form:
+
+        SYSTEM + EQUATIONS + KNOWN INPUTS
+            -> SOLVE UNKNOWN MODEL QUANTITIES
+            -> FREEZE UNIVERSAL RESULTS
+            -> APPLY TO A NEW SYSTEM
+
