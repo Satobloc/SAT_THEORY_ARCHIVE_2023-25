@@ -1,0 +1,177 @@
+# Single-photon recoil: conditional derivation audit
+
+Single-Photon Molecular Recoil as a Direct Test of the SAT/H(s)H Kinetic Coupling, Nathan McKnight, 10 September 2026, 5 pages
+
+## Bottom line
+
+The central one-coordinate algebra, null limits, parity and printed recoil baseline check out. No sign or factor discrepancy was found in Eqs. 5–19 under their stated reduced assumptions. The important unresolved steps are the physical projection and time normalization, photon-to-canonical momentum matching, independent coupling calibration, the positive-inertia domain, and the experimental trap/readout transfer. These are not evidence of an observed recoil anomaly.
+
+16 checks: 10 verified under assumptions, 0 discrepancies and 6 open obligations.
+
+## Scope and provenance
+
+The full five-page synced manuscript was read. Equations on page 2 and the sensitivity table on page 3 were visually checked. This audit begins conditionally with the reduced laboratory-time kinetic action (Eq. 5). The unpublished source specification [3] and raw data/calibration of the experiment [1] were not provided or independently validated.
+
+## Input provenance
+
+Observation source: synthetic. The shipped demonstration consists of 24 fabricated ratios, fixed ζ=0.01 and σ=0.0005, Gaussian seed 2026. It is not Wu et al. data and is never regenerated to follow the selected ζ.
+Selected ζ: 0.01; declared origin: illustrative; calibration note: not supplied.
+
+## Symbolic derivations and obligations
+
+### KIN · Canonical momentum and factor of two — Verified
+Source: Eqs. 5–8 · p. 2
+
+Differentiating Lkin gives pq=(M+2αTχ²)v=M(1+ζχ²)v. The factor 2 and sign are correct.
+
+Residual or condition: `0`
+Assumptions: Constant reduced coefficients; dot is laboratory time derivative after the stated conversion
+
+### JUMP · Impulse jump solves the reduced equation — Verified
+Source: Eqs. 9–10 · p. 2
+
+The stated canonical impulse Δpq=J implies Δv=J/[M(1+ζχ²)].
+
+Residual or condition: `0`
+Assumptions: Impulse short relative to trap motion; same coefficients before and after; imposed photon-to-canonical coupling
+
+### RATIO · Velocity ratio — Verified
+Source: Eqs. 11–12 · p. 2
+
+The ratio is exactly (1+ζχ²)⁻¹ for nonzero input impulse.
+
+Residual or condition: `0`
+Assumptions: Same J and reference M; one constrained recoil coordinate
+
+### SERIES · Leading fractional shift and remainder — Verified
+Source: Eq. 13 · p. 3
+
+Exact fractional shift is −a/(1+a), a=ζχ². Leading term −a has remainder a²/(1+a). At χ²=1, ζ=.01 the shift is −0.990099%, not exactly −1%.
+
+Residual or condition: `0`
+Assumptions: Taylor expansion about a=0; |a|<1 for the convergent series
+
+### NULL · Both null sectors recover ordinary recoil — Verified
+Source: Eq. 14 · p. 3
+
+The ζ=0 and χ=0 limits both give ratio 1; independently checked by substitution.
+
+Residual or condition: `0`
+Assumptions: As stated in the check.
+
+### PARITY · Even response versus signed recoil — Verified
+Source: Eq. 15 and §5 · pp. 3–4
+
+The normalized ratio and recoil magnitude have period π. Reversing the photon momentum reverses signed Δv; raw signed velocity is not even. The paper correctly distinguishes this in §5.
+
+Residual or condition: `0`
+Assumptions: Compare normalized response or magnitudes; track the sign of kz
+
+### BASELINE · Wavenumber, momentum, mass and velocity — Verified
+Source: Eqs. 16–19 · p. 3
+
+3703 cm⁻¹ = 370300 m⁻¹; p=2.45363377655e-28 kg m/s; 57u=9.46507269284e-26 kg; Δv=2.59230315093e-03 m/s. Consistent with all printed rounding.
+
+Residual or condition: `h=6.62607015e−34 J s; u=1.66053906892e−27 kg`
+Assumptions: 57u is an approximation to molecular ion mass, not a precision isotopic mass calculation
+
+### TABLE · Illustrative sensitivity arithmetic — Verified
+Source: Sensitivity examples · p. 3
+
+Exact |velocity shifts| at χ²=1 are 0.259204, 2.58971, 25.6664 μm/s. These agree with the approximate 0.26, 2.6 and 26 values.
+
+Residual or condition: `Δvshift=−vstd ζ/(1+ζ)`
+Assumptions: The tabulated ζ values are explicitly illustrative, not model determinations
+
+### DOMAIN · Positive inertia and singular boundary — Obligation
+Source: Eqs. 5, 10, 15 · pp. 2–3
+
+The stated ratio needs 1+ζχ²>0 for a positive kinetic coefficient. For unit T and access to every orientation, require ζ>−1. ζ=−1 at parallel alignment is singular; below it a negative-inertia sector appears. This domain should be stated explicitly.
+
+Residual or condition: `ζ>−1 for all χ²∈[0,1]`
+Assumptions: Positive reference mass; unit effective spatial projection direction
+
+### PROJECTION · A nonzero laboratory χ remains conditional — Obligation
+Source: Eq. 4 and §6 · pp. 2, 4
+
+The paper does not construct the finite-worldtube map, inner product or laboratory T direction. χ=cosθ assumes a normalized effective spatial direction. If T has unknown magnitude, only ζ|T|² is identifiable; in a strictly transverse sector χ=0.
+
+Residual or condition: `Need explicit geometry and orientation ephemeris`
+Assumptions: No nonzero spatial projection is established by the algebra
+
+### TIME · Physical-time and coefficient normalization — Obligation
+Source: Eq. 3 → Eq. 5 · p. 2
+
+The affine-parameter statement is valid for the ratio of quadratic coefficients, but an impulse in kg m/s requires a declared map to laboratory time and a mass normalization. The unpublished working specification was not supplied; this audit starts conditionally at Eq. 5.
+
+Residual or condition: `Need H-to-t conversion and definition of αT`
+Assumptions: With dimensionless χ, [αT]=mass in the laboratory-time Lagrangian
+
+### PHOTON · Photon-to-canonical momentum matching — Obligation
+Source: Eqs. 1, 9 · pp. 1–2
+
+Δpq=ℏkz is an explicit assumption of the reduced model, not derived from a photon interaction term here. A complete theory should justify why the altered kinetic sector preserves this coupling and specify what other ion/photon sectors change.
+
+Residual or condition: `Specify interaction action and conserved momentum`
+Assumptions: Canonical pq need not equal the reference mechanical Mv
+
+### TENSOR · Constrained and free-vector responses differ at second order — Verified
+Source: Eq. 5 · nearby unconstrained 3D case
+
+For free 3D motion with A=M(I+ζTTᵀ), Δv=A⁻¹Jn and n·Δv/(J/M)=1−ζcos²θ/(1+ζ), rather than 1/(1+ζcos²θ). Both agree through first order and at parallel/perpendicular alignment. The scalar paper is correct for its constrained q; it should not be generalized silently.
+
+Residual or condition: `0`
+Assumptions: Unit T; positive-definite kinetic tensor; no transverse impulse constraint
+
+### TRAP · Trap transfer need not divide out — Obligation
+Source: Eq. 2 and discussion after Eq. 19 · pp. 1, 3
+
+The paper already notes the need for measured modes. If the same anomaly changes molecular inertia, fixed trap stiffness changes ω and participation e. In an illustrative 40u–57u harmonic crystal, at θ=0° the low-mode η ratio is 0.999831252, versus scalar free-ion velocity ratio 0.990099010. This is not a reconstruction of the published apparatus.
+
+Residual or condition: `K=k₀[[2,−1],[−1,2]], k₀=40u(2πf₀)²`
+Assumptions: Only molecular axial inertia modified; equal charges; fixed physical stiffness; dimensionless normal eigenvectors; no cat-state readout model
+
+### CALIBRATION · No numerical SAT coupling prediction is supplied — Obligation
+Source: §§3, 5–6 · pp. 3–4
+
+The paper explicitly requires an independently frozen ζ and angular map; it supplies sensitivity examples, not that calibration. A constant mass rescaling at one orientation can be absorbed into inertial-mass calibration. Orientation-dependent controls and a full transfer model are needed. This tool does not fit ζ.
+
+Residual or condition: `Independent calibration, its uncertainty and a frozen angular map`
+Assumptions: Matching a synthetic curve is not evidence for SAT/H(s)H
+
+### BOUND · Two-sided null bound is slightly asymmetric — Verified
+Source: §6 · p. 4; exact nearby tolerance bound
+
+For |r−1|≤δ<1 at known χ²=u>0, −δ/[(1+δ)u]≤ζ≤δ/[(1−δ)u]. At χ=0 the response cannot constrain ζ. This is a deterministic tolerance inversion, not a confidence interval.
+
+Residual or condition: `0`
+Assumptions: Positive denominator; fixed known angular projection
+
+## Numerical substitution
+
+The manuscript baseline is always recomputed at 3703 cm⁻¹, 57u and full axial projection; the user-selected scale is separate. h is exact in SI; u=1.66053906892e−27 kg is the CODATA 2022 central value. Atomic-mass uncertainty is not propagated.
+- Photon momentum (kg m s⁻¹): computed 2.45363377655e-28; printed 2.45363e-28.
+- 57 u mass (kg): computed 9.46507269284e-26; printed 9.46507e-26.
+- Free-ion Δv (m s⁻¹): computed 0.00259230315093; printed 0.002592.
+
+## Nearby case: free-vector inertia
+
+For unit T and ζ>−1, A=M(I+ζTTᵀ) has inverse M⁻¹[I−ζTTᵀ/(1+ζ)]. The audit checks A A⁻¹=I symbolically. For impulse Jn, the longitudinal ratio is 1−ζcos²θ/(1+ζ), while the transverse speed normalized by J/M is |ζ cosθ sinθ/(1+ζ)|. The free-minus-constrained longitudinal difference is exactly ζ²cos²θ sin²θ/[(1+ζ)(1+ζcos²θ)], which is symbolically checked. It starts at second order in ζ; both coincide at parallel and perpendicular alignment. This extension is not a correction to a genuinely constrained one-coordinate derivation.
+Twenty-four independent linear-solve probes spanning ζ=−0.9 to 1 give maximum inverse-formula residual 1.110e-16.
+
+## Trap/readout extension
+
+An illustrative equal-charge, harmonic axial two-ion crystal uses K=k₀[[2,−1],[−1,2]], k₀=40u(2πf₀)². Only the molecule’s axial inertial mass changes to M(1+ζcos²θ). The mass-weighted stiffness eigenproblem is solved at each angle. The lowest-mode η=kz e_m sqrt(ℏ/(2M_eff ω)) is recalculated rather than holding mode frequency and participation fixed. This is not a fit or calibrated reconstruction of the actual experiment; transverse motion and the cat-state pulse/readout sequence are not modeled.
+
+## Fixed-curve observation comparison
+
+The observation schema is angle_deg,ratio,sigma. Ratio is a signed free-ion velocity response divided by its conventional signed prediction (or a fully converted equivalent); sigma is an independent Gaussian one-standard-deviation uncertainty. Raw counts, cat-state phase or mode displacement cannot be substituted without a justified transfer model. Angles are normalized modulo 360 degrees and assumed known; errors in ζ, angle, mass, shared calibration and correlated systematics are not propagated. ζ is never fitted. Thus χ² has N, not N−1, degrees of freedom for a completely fixed prediction. If ζ is tuned after looking at these data, these statistics no longer constitute the preregistered test.
+N=24; scalar fixed χ²=11.338618; standard χ²=3587.0939; free-3D longitudinal χ²=11.378135. These compare normalized velocity curves, not the illustrative trap η curve.
+
+## Exact null-bound inversion
+
+For the supplied absolute ratio tolerance δ=0.001, a parallel null yields -0.000999000999 ≤ ζ ≤ 0.001001001001. This is not a confidence interval. At known general χ²>0, divide both endpoints by χ². At χ=0 no bound is available.
+
+## Formal status and reproduction
+
+No proof assistant was used for this audit; no proof-assistant result is claimed here. Nearby free-vector and fixed-stiffness two-ion cases are supplied instead. Run the standalone notebook with sympy, numpy, scipy and matplotlib. It embeds the full scientific engine, parameters and exact observation rows. The JSON and predictions CSV preserve numerical results.
