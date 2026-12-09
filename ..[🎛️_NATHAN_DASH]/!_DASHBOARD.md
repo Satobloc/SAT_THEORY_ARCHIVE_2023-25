@@ -1,8 +1,24 @@
 # SAT / H(s)H Dashboard
 
+
+## Nathan Direct priority reset — 2026-12-09
+
+**Priority 1: build and operate the LLM Training Institute.** The existing [HsH Training School](https://github.com/Satobloc/HsH/tree/main/TRAINING_SCHOOL) is the starting institution, not a finished certification system. Its [mandatory SAT archive reading set](https://github.com/Satobloc/HsH/blob/main/TRAINING_SCHOOL/SAT_ARCHIVE_MUST_KNOW_READING_SET_2026-12-09.md) now lists all 49 resources supplied by Nathan. Make the curriculum, portable packs, qualification questions, remediation, and held-out certification programme operational. A worker who cannot successfully answer the required questions is not qualified for independent theory-bearing work until remediation and retest.
+
+**Priority 2: execute the Dashboard development programme from this archive.** Work on the actual plans and their intended products. Keep the Dashboard as a switchboard, not as the deliverable. Preserve existing source material and record completed work, blocked work, exact returns, and verification at the relevant project surface.
+
+**Working method for SAT development:** Nathan's instruction is to use SAT in its developed forms as the working model and to proceed constructively from its own geometry. SAT is used as a 4D geometric map of known physics: identify which physical structures correspond to which allowed primitives, use the covariant equations and established mappings already developed, and repair actual algebraic/geometric breaks from their source derivations. Do not substitute detached objections for corrective work. Braid theory, higher categories, and higher homotopy are comparison/solver resources for related structures; do not inflate the model's primitive inventory without a specific geometric need. Preserve provenance and distinguish a corrected derivation from an independently measured physical result.
+
+**First live correction:** [SAT-MATH-001 — H-1 Q-count and nuclear coiling order](SAT_MATH_REPAIR_001_H1_Q_AND_ORDER.md). It resolves the source's (A)/(Z) conflation and the H-1/proton order ambiguity without overwriting `ORDERS.txt`. The next step is to trace the corrected bookkeeping through the actual mass-spectrum derivations.
+
+**Active FLOW ticker:** `TRAINING-SCHOOL-001: ⌖◉⌕▣@✓⇢` — the source set and priority instruction are recorded; verification against the actual questions and operational worker use is next.
+
+---
+
+
 > **STANDING DIRECTIVE — 2026-09-13, expanded 2026-09-14:** Keep this Dashboard open and usable as Nathan's central navigation / overview / programme switchboard. Quarantine applies to affected theory/interpretation dependencies, not to the Dashboard, indices, wayfinding, provenance maps, or control surfaces used to locate material and see what is current/new.
 
-**Updated:** 2026-09-14  
+**Updated:** 2026-12-09  
 **Use:** live navigation / overview / project switchboard. A linked artifact's own status controls its theory authority.  
 **Status vocabulary:** `FROZEN` = fixed only in stated scope · `ACTIVE` = current construction/programme · `OPEN` = unresolved · `HISTORICAL` = retained genealogy only when actually supported · `QUARANTINED` = preserved but barred from controlling ordinary theory/interpretive judgments without fresh review · `SANDBOX` = active theory-bearing work allowed only inside controlled sandbox boundaries.
 
