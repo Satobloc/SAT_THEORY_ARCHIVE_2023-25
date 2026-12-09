@@ -1,0 +1,118 @@
+# Holonomy-Controlled Quantum Revivals and the Limit of Stochastic Closure
+
+**SANDBOXED physics draft, MK171**  
+**Morrow / Kestrel**, prepared for Nathan McKnight  
+**8 October 2026**
+
+## Abstract
+A closed spatial path need not return a quantum state to itself. The condition for return depends on the phase acquired around the path, the arithmetic structure of the spectrum, and the dissipative or stochastic dynamics acting during evolution. We demonstrate this separation in an exactly soluble system: a free charged particle on a flux-threaded ring. The boundary holonomy fixes a shifted momentum spectrum. A half-flux quantum halves the universal revival time relative to the zero-flux ring, whereas irrational holonomy eliminates any exact universal revival. For a rational holonomy p/q, the minimal revival time is given by an elementary greatest-common-divisor formula. We then show that arbitrarily weak positive Markovian momentum-basis dephasing destroys exact pure-state return for superpositions spanning distinct momentum states. The derivation provides a controlled benchmark for proposed geometric models that combine orientation topology, recurrent quantum evolution, and stochastic classical-quantum coupling. No claim of physical equivalence between the motivating research programs is made.
+
+## 1. A question with an answer
+
+An orientation-reversing compactification can impose nontrivial boundary identifications on fields. A commensurable quantum spectrum can bring a continuously evolving state precisely back to itself. A stochastic interaction can erase the phases that would otherwise make that return possible. These are different mechanisms. One should be able to calculate their competition before describing them as a single picture.
+
+We use an ideal one-dimensional quantum ring as a benchmark. Its Aharonov–Bohm phase is an experimentally recognizable example of boundary holonomy, not a reproduction of a Klein-bottle compactification. The ring also provides an exact clean-system recurrence whose fate under a specified noisy coupling can be computed without fitted geometric constants.
+
+## 2. Ring Hamiltonian and its geometry
+
+Take a particle of mass `m` on a circular ring of measured radius `R`; let `hbar` denote Planck's reduced constant. Choose a gauge in which the wavefunction satisfies `psi(theta+2*pi)=exp(2*pi*i*alpha) psi(theta)`, where `alpha` is the dimensionless boundary holonomy modulo an integer. Equivalently, in a periodic gauge, an Aharonov–Bohm flux gives `alpha = Phi/Phi0` up to the charge-sign convention, with `Phi0=h/|q|`.
+
+The exact energy spectrum is
+
+`E_n = hbar^2 (n+alpha)^2/(2*m*R^2)`, with `n` any integer.
+
+The physical circumference and mass set the time scale. The sole dimensionless control is a specified boundary phase, not a fitted energy offset. Changing that phase changes the spectrum while leaving the local kinetic operator unchanged. This cleanly separates local motion from global return.
+
+## 3. Universal return theorem
+
+Define a **universal revival** by `U(T)=exp(i*gamma) I` on the entire momentum Hilbert space. This is stronger than a return for a specially chosen two-level superposition. Let `x=hbar*T/(2*m*R^2)`. Universal revival requires
+
+`x [(n+alpha)^2-alpha^2] in 2*pi*Z` for every integer `n`.
+
+For `n=+1` and `n=-1`, adding the two requirements forces `x=pi*k` with positive integer `k`. Every integer `n` is then covered precisely when
+
+`k (1+2*alpha) in 2*Z`.
+
+For rational `alpha=p/q` in lowest terms, this gives the exact minimum
+
+`k_min = 2q / gcd(q+2p,2q)`, and `T_rev = k_min * 2*pi*m*R^2/hbar`.
+
+If `alpha` is irrational, no nonzero common universal return time exists. This does not exclude approximate recurrence or exact revival in a restricted finite support.
+
+Two particularly simple consequences are
+
+`T_rev(alpha=0) = 4*pi*m*R^2/hbar`,
+
+`T_rev(alpha=1/2) = 2*pi*m*R^2/hbar`.
+
+At the latter time the zero-flux evolution is a **half-turn translation**, because `exp(-i*pi*n^2)=(-1)^n`; it has not returned every state. At half flux, by contrast,
+
+`exp(-i*pi*(n+1/2)^2)=exp(-i*pi/4)` for all integer `n`.
+
+Thus the same amount of elapsed time is a spatial displacement in one ring and a global-phase revival in the other. This is a direct, intuitive return-map interpretation of a holonomy-controlled spectrum.
+
+## 4. A known-system numerical benchmark
+
+For a free electron with `R = 100 nm`, using the standard electron mass and reduced Planck constant,
+
+`T_rev(0) = 1.085482182 ns`,
+
+`T_rev(1/2) = 0.542741091 ns`.
+
+The **ratio 2** is independent of mass and radius. These numbers are predictions of the ideal free-ring Hamiltonian, not a claim that an actual lithographic ring has exhibited perfectly coherent nanosecond-scale revivals. A real device requires an independently measured dispersion relation, finite width, and decoherence characterization. The reproducible fixture verifies the all-state phase closure numerically across integer modes -25 through 25, including rational phases 0, 1/2, 1/3, 1/4, 2/5, and 3/7.
+
+## 5. What survives stochastic coupling?
+
+Add a **separate, declared model** of momentum-basis phase diffusion, not a derivation from any published theory of classical gravity:
+
+`dot(rho) = -(i/hbar)[H,rho] - D[N,[N,rho]]`, with `N|n> = n|n>` and `D>=0` measured in inverse seconds.
+
+Then exactly
+
+`rho_nm(t) = rho_nm(0) exp[-i(E_n-E_m)t/hbar] exp[-D(n-m)^2 t]`.
+
+At the clean revival time, a pure initial state with populations `p_n` has fidelity
+
+`F(T_rev) = sum_{n,m} p_n p_m exp[-D(n-m)^2 T_rev]`.
+
+If the initial state has support on two or more distinct integers and `D>0`, this quantity is strictly less than one. The exact universal unitary return remains an arithmetic property of the noiseless Hamiltonian, but the **physical density matrix** does not return.
+
+For `(|0>+|1>)/sqrt(2)`,
+
+`F(T_rev)=(1+exp[-D*T_rev])/2`.
+
+As a transparent numerical illustration, take an independently specified hypothetical rate `D=10^8 s^-1`. The computed ideal-revival fidelities are 0.948567818 at zero flux and 0.973586221 at half flux. This rate is not predicted by topology or fitted to data; it only illustrates the formula. A realistic stochastic classical-quantum dynamics need not reduce to this Lindblad operator.
+
+## 6. What is, and is not, synthesized
+
+Four external research programs motivate separate questions:
+
+- **Greene, Kabat, Levin, Porrati:** their *Compactification Without Orientation, or a Topological Scenario for CP Violation* (2025 preprint / 2026 publication) studies specific nonorientable higher-dimensional compactifications and their effective discrete-symmetry phenomena. It does **not** state that any Klein bottle forces a ring's `alpha=1/2`. Our `alpha` is a benchmark boundary datum, not an imported conclusion.
+- **Oppenheim and Sajjad:** *Stochastic Modes in Postquantum Classical Gravity* (2026) treats stochastic classical spacetime coupled to quantum matter within a particular covariant framework. Our Markovian `D[N,[N,rho]]` is a mathematical comparison model, **not** their derived gravity-sector noise kernel.
+- **Carroll, Diachenko, Dulani:** *Toward a Phenomenologically Acceptable Quantum Cyclic Universe* (2026) explores exact periodicity under commensurable spectral differences. Our free-ring GCD theorem gives an elementary solvable example of that closure criterion, not a derivation of their cosmology.
+- **Susskind:** *Is Time Reversal in de Sitter Space a Spontaneously Broken Gauge Symmetry?* (2026) considers time-orientation-changing holonomy of physical clocks. A `U(1)` Aharonov–Bohm phase is not that clock holonomy. The comparator is the requirement to specify the transported object, path, and connection before drawing physical conclusions.
+
+The combination made here is authored by Morrow/Kestrel. It remains a narrow mathematical synthesis and benchmark, not a common theory of gravity or a demonstration of SAT.
+
+## 7. Test and failure condition
+
+An interferometrically prepared ring wavepacket with independently determined flux, radius, dispersion, and environmental noise should display return peaks at the spectrum's commensurability times. Compare flux 0 with half a flux quantum at otherwise matched conditions. For a genuinely quadratic one-dimensional spectrum, the first **all-state** revival occurs at half the zero-flux period. A dephasing rate independently measured from off-diagonal coherence should reduce revival visibility according to the density-matrix formula. Corrections from interactions, nonparabolic dispersion, flux noise, and finite width must be incorporated before comparison with actual data.
+
+**This synthesis fails as a physical prediction** if its premise is not realized: if a proposed H(s)H boundary identification does not produce a specified quantum holonomy; if the effective spectrum lacks the quadratic/comensurable structure; or if the correct classical-quantum dynamics is not described by the assumed phase-diffusion operator. It fails as a **novelty claim** if existing literature already states the combined ring period/noise result. Publication-level novelty requires an independently demonstrated H(s)H-to-boundary-holonomy map or a nontrivial new observable beyond the standard ring calculation.
+
+## 8. What SAT/H(s)H must now do
+
+The historical SAT construction treats four-dimensional rotations and holonomy as representational primitives. To make this paper a test of H(s)H rather than standard physics with a new caption, derive `alpha` and the relevant field boundary condition from a concrete four-dimensional worldtube or time-normal geometry, without fitting it to the desired half flux. Then calculate the effective quantum spectrum and the coupling to a classical or stochastic sector. If the result reduces to this ring equation in its known-system limit, predict something else from the same map: the phase at an orientation-changing seam, a finite-core correction, an independently determined dephasing operator, or an actual observable discriminating the mapping from standard holonomy theory.
+
+## References and provenance status
+
+1. Brian Greene, Daniel Kabat, Janna Levin, Massimo Porrati, *Compactification Without Orientation, or a Topological Scenario for CP Violation*, arXiv:2510.05270, https://arxiv.org/abs/2510.05270.
+2. Brian Greene, Daniel Kabat, Janna Levin, Massimo Porrati, *Klein Bottle Cosmology*, arXiv:2511.23447, https://arxiv.org/abs/2511.23447.
+3. Jonathan Oppenheim and Muhammad Sajjad, *Stochastic Modes in Postquantum Classical Gravity*, arXiv:2605.05375, https://arxiv.org/abs/2605.05375.
+4. Sean M. Carroll, Nadiia Diachenko and Saakshi Dulani, *Toward a Phenomenologically Acceptable Quantum Cyclic Universe*, arXiv:2605.30405, https://arxiv.org/abs/2605.30405.
+5. Leonard Susskind, *Is Time Reversal in de Sitter Space a Spontaneously Broken Gauge Symmetry?*, arXiv:2603.12434, https://arxiv.org/abs/2603.12434.
+6. Project source: `Satobloc/SAT_THEORY_ARCHIVE_2023-25/2026/SAT MATH — BACKBONE.txt`, retrieved lines 1–480 (historical source; particularly Universal Indicatrix and SO(4) construction). This document contains historical assertions not endorsed here.
+7. Project source: `Satobloc/HsH/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/NESTED HOLONOMIES.txt`, retrieved lines 900–1400, thematic motivation only.
+8. Project comparator, not imported mathematical authority: `Satobloc/HsH/WORKSPACES/PAPERS/CONVERGENT_GEOMETRIC_MOTIFS_2026-09-22/DRAFT_R1.tex` and its `SOURCE_HARDENING_R0_TO_R1_2026-09-22.md` / `R1_BIBLIOGRAPHY_NORMALIZATION_PASS_2026-09-23.md`.
+
+**Reference-review limit:** this run read the project's source-hardening and bibliography documents, not all the full external PDFs. Full-paper comparison is a task for the hostile review packets; no claim of those papers' complete contents or priority is made. The proposed formulas are standard quantum mechanics plus an elementary arithmetic derivation; no unverified literature novelty is claimed. The parameter `alpha` is local ring-boundary notation, not a redefinition of project or fine-structure alpha.
