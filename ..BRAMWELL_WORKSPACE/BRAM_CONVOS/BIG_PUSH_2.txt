@@ -1,0 +1,37 @@
+SATOBLOCK > GB 
+WEB IMPLEMENTATION 
+AND 
+FULL ARCHIVE INTEROPERABILITY REVAMP
+[As part of The Big Push]
+
+Here is your condensed, sequential action plan incorporating everything we established—from root cleanup and tree aggregation to wiring up GitBook as a clean public reading layer without polluting your raw archive.
+
+### Phase 1: Root Cleanup & Structural Stabilization
+
+Before locking in `gitbook-docs.yaml`, clear the loose root files into designated intake hoppers so your directory spine is semi-permanent:
+
+* **Migrate loose root files:** Sweep the hundreds of loose `.pdf`, `.txt`, `.json`, `.py`, `.gif`, and `.mp3` files sitting in the [repository root](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25) into categorized folders or designated intake hoppers (e.g., `_INTAKE_UNSORTED/`, `PUB DRAFTS/`, or era folders), leaving only essential repo-level control files at `./` (`README.md`, `LICENSE`, `FileIndex.csv`, `..findex.txt`, and eventually `gitbook-docs.yaml`).
+* **Refresh the structural index:** Once the root sweep is committed, let index_folder.yml / index_folder.py regenerate [..findex.txt](https://raw.githubusercontent.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/refs/heads/main/..findex.txt) and [FileIndex.csv](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/FileIndex.csv) so your file counts and paths reflect the clean layout.
+
+### Phase 2: Generate the Collapsed Directory Tree (With File Counts)
+
+To inspect the entire architecture at a glance without wading through ~4,751 individual filenames:
+
+* **Run a quick tree-collapser script** against [..findex.txt](https://raw.githubusercontent.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/refs/heads/main/..findex.txt) (or [FileIndex.csv](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/FileIndex.csv)) that strips leaf files and outputs only the folder hierarchy annotated with direct and recursive file counts (e.g., `2023-24 FRAMEWORK DEVELOPMENT/ [67 direct | 67 total]`).
+* **Audit existing intros:** Flag which folders already contain LLM working post-its (`..folder_summary.txt`) vs. existing `.md` files (such as [CROSS_FORMALISM_HISTORICAL_INDEX_2026-10-10.md](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/CROSS_FORMALISM_HISTORICAL_INDEX_2026-10-10.md) and ..Derivation_Index.md) so you can see where public introductions can be auto-seeded.
+
+### Phase 3: Initialize GitBook on a Dedicated Projection Layer (`./gitbook`)
+
+Because GitBook enforces a strict `1 x gitbook-docs.yaml → n x Space (SUMMARY.md) → n x .md` funnel (rendering only `.md` + relative images, ignoring `.pdf`/`.txt`/`.py` unless linked), keep GitBook isolated from your raw folders:
+
+1. **Create `./gitbook/**` with subdirectories matching your major public wings (e.g., `overview/`, `core-theory/`, `archive-map/`, `exhibits/`).
+2. **Place your foundational text in `gitbook/overview/README.md`:** Use the *Forward & Fundamental Intuitions Extended (FIE) / H(s)H* overview you drafted above as the public front-door entry point.
+3. **Commit a clean `gitbook-docs.yaml` in `./`:** Map only `./gitbook/*` spaces (never raw archive folders, so the 88 internal `.md` logs/admin files stay invisible to GitBook).
+4. **Complete the handshake:** In your [GitBook Git Sync setup](https://app.gitbook.com/o/jvSGHSO8BuyLtr9ZoEpd/sites/site_Qc1Bk/~/gitsync/setup), set initial direction to **GitHub → GitBook**, click **Recheck gitbook-docs.yaml**, and hit **Sync**.
+
+### Phase 4: Build the Local Desktop Curator & Repo Compiler
+
+Once the directory spine is stable and GitBook is live:
+
+* **Local desktop utility (`gb_curator.py`):** Reads [FileIndex.csv](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/FileIndex.csv) and `.[⚙️_AI_FILES]/CONFIG/curation_manifest.json`, lets you expand the full directory tree locally, and flips per-file/per-folder toggles (`Hide` | `Link` | `As-Is` | `Convert` | `Review`), pushing manifest updates with `[skip archive-index]`.
+* **Repo compiler action (`.github/workflows/build_gitbook.yml`):** Triggers only when `curation_manifest.json` changes, auto-generating `./gitbook/` `SUMMARY.md` navigation, seeding outward-facing directory `README.md` pages from `..folder_summary.txt` + direct GitHub blob links for `Link` items, and routing `Convert` items through extract-pdf-text.yml into a staging folder for your review.
