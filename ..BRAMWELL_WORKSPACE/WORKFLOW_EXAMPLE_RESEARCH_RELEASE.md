@@ -4,6 +4,8 @@
 
 **Purpose:** Preserve one hypothetical encoding as a worked example, including its workflow tree, dependencies, and a local decoder.
 
+**Notation status:** This example is not a standard or template to be followed. The core grammar alone is the shared convention. Every icon assignment, workflow label, grouping choice, relationship operator, and semantic interpretation used below is a provisional suggestion for this example. Change, replace, or omit any of them whenever doing so better condenses more useful information into less space while remaining interpretable. The example demonstrates one possible encoding, not a required one.
+
 ## 1. Current runner state
 
 There is currently **no active work plan** for Bramwell's next substantive task.
