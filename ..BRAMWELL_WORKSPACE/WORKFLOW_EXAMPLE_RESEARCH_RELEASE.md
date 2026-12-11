@@ -177,9 +177,9 @@ Complete symbolic representation:
 
 No arrows are needed for ordinary sequence: reading order is left-to-right. The relationship operators are used only where they add information that adjacency does not provide.
 
-## 6. Icon and operator decoder
+## 6. Example-local icon and operator suggestions (all revisable)
 
-### Existing TASKHEAD meanings reused
+### Suggested reuse of existing TASKHEAD vocabulary
 | Symbol | Definition |
 |---|---|
 | 🔰 | Current head/cursor. In this runner, alone means no plan has yet been established. |
@@ -188,7 +188,7 @@ No arrows are needed for ordinary sequence: reading order is left-to-right. The 
 | ▶️ | Execute/embark on the indicated operation. |
 | 🚦 | Review/report, including outcomes, findings, follow-up, and handoff. |
 
-### Local workflow icons
+### Provisional icons used only in this example
 | Symbol | Definition |
 |---|---|
 | 🗣️ | Solicit, discuss, and co-develop the next plan with Nathan. |
@@ -226,7 +226,7 @@ No arrows are needed for ordinary sequence: reading order is left-to-right. The 
 | 🗺️ | Maintain indexing and discoverability. |
 | 🔄 | Ongoing monitoring/maintenance. |
 
-### Relationship and enclosure syntax
+### Example relationship and enclosure choices
 | Symbol | Definition |
 |---|---|
 | `A B` | Default left-to-right sequence. Do not add an arrow merely to repeat this. |
@@ -249,7 +249,7 @@ The slugline stores only the smallest useful live pointer to the active workflow
 
 The Credenza should be revisited at workflow entry, branch transitions, handoffs, checkpoints, and whenever the current slugline no longer contains enough information to recover the next action.
 
-## 8. Scope and status
+## 8. Scope, non-standard status, and revisability
 
 This is a **hypothetical notation test case**, not a real research project or a commitment to run W1–W6. The workflow branches described here are conceptual work branches, not Git branches. No repository branches are created by this example.
 
