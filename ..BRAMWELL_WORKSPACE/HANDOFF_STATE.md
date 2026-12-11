@@ -14,7 +14,9 @@ The December 9, 2026 Bramwell training baseline remains the operating reference.
 
 Shared workflow grammar: [TASKHEAD — Core Grammar & Reserved Sets](TASKHEAD.md). Use the same core TASKHEAD as the H(s)H Bramwell workplace and Kleine McKnight Musik; record directory-specific extensions locally.
 
-## Current runner / workflow-grammar exercise — 2026-12-11
+## Current runner / workflow-notation exercise — 2026-12-11
+
+- Governance clarification: TASKHEAD is not a standard. Only its minimal core grammar is a shared convention; all token vocabularies, icon mappings, semantic suggestions, workflow patterns, and examples are revisable proposals. Optimize for maximum useful information in minimum space. See the opening governance section of [TASKHEAD](TASKHEAD.md) and the scope statement in the [hypothetical workflow example](WORKFLOW_EXAMPLE_RESEARCH_RELEASE.md).
 
 - Hypothetical workflow case and full decoder: [WORKFLOW_EXAMPLE_RESEARCH_RELEASE.md](WORKFLOW_EXAMPLE_RESEARCH_RELEASE.md).
 - Current live planning state: no next work plan has been established.
