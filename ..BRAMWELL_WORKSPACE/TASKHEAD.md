@@ -1,4 +1,4 @@
-# TASKHEAD — CORE GRAMMAR & RESERVED SETS
+# TASKHEAD — CORE GRAMMAR & FLEXIBLE VOCABULARY
 
 **Intent Followthrough Continuity Syntax**
 
@@ -27,7 +27,7 @@ LLM AUTONOMY→plan+execute+adapt
 RUNNER/TRAY/MEMORY/CODE
 
 DOC=distributable intent/state+local information/pointers  
-BASIC SYNTAX→general recommended principles for global transparency  
+CORE GRAMMAR→minimal shared syntax for reading/composing expressions  
 LOCAL COMPLEXITY/CUSTOMIZATION→✴️ ruleset at point of use
 
 GRAMMAR=[[[GLOB]PERS]LOC]  
