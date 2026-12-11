@@ -2,7 +2,7 @@
 
 **Status:** Hypothetical example case for developing and testing TASKHEAD/CREDENZA notation. This is not an active research plan or authorization to execute the example.
 
-**Purpose:** Preserve the complete example workflow tree, the dependencies and concurrency distinctions established in discussion, the icon definitions needed to decode it, and the current planning-state convention.
+**Purpose:** Preserve one hypothetical encoding as a worked example, including its workflow tree, dependencies, and a local decoder.
 
 ## 1. Current runner state
 
@@ -253,4 +253,4 @@ The Credenza should be revisited at workflow entry, branch transitions, handoffs
 
 This is a **hypothetical notation test case**, not a real research project or a commitment to run W1–W6. The workflow branches described here are conceptual work branches, not Git branches. No repository branches are created by this example.
 
-Local icon assignments remain local/provisional until demonstrated useful and deliberately promoted into shared TASKHEAD grammar.
+The core grammar alone is the shared convention. All icons, labels, workflow structures, relationship choices, and interpretations in this example are suggestions for this particular encoding. They may be modified, replaced, rearranged, or discarded freely. The criterion is whether the change better achieves the central purpose: maximum useful information in minimum space, without sacrificing recoverability or clarity. No local suggestion becomes globally binding merely because it is documented here.
