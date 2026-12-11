@@ -280,6 +280,117 @@ Do not choose the easiest algebraic formula if it ceases to describe the source-
 - Current operational guide: HsH **WORKSPACES/COMMON/NATHAN_DIRECT_2026-11-08_METHODOLOGY_AND_MODEL_OVERVIEW.md**, Git blob **c61bb3a2fe01fd22170703b2d39aa593b71765ef**. It is assistant-organized capture of Nathan's direct statement, not a verbatim transcript.
 - **ORDERS.txt** and older mass formulas are separate historical mass-sector materials; they are not inputs to the covariant kinematic derivation above.
 
+
+## 8. Verification and next geometric identity
+
+### M3-06 — algebra/sign verification
+
+The Lorentzian projector obeys
+
+\[
+h^\mu{}_\nu n^\nu
+=(\delta^\mu{}_\nu+n^\mu n_\nu)n^\nu
+=n^\mu+n^\mu(-1)=0.
+\]
+
+For the decomposition \(U^\mu=\gamma_\Sigma(cn^\mu+v^\mu)\), with \(n\cdot v=0\),
+
+\[
+U_\mu U^\mu
+=\gamma_\Sigma^2(-c^2+v_\Sigma^2).
+\]
+
+Setting this equal to \(-c^2\) gives
+
+\[
+\gamma_\Sigma^2
+=\frac{c^2}{c^2-v_\Sigma^2}
+=\frac{1}{1-v_\Sigma^2/c^2}.
+\]
+
+The relative rapidity identities follow directly from \(\gamma=\cosh\chi\) and \(\beta=\tanh\chi\). The Euclidean diagram relation is \(\tan\alpha_E=\beta\), so the angle measured from the sheet is \(\phi_E=\pi/2-\arctan\beta\). At \(\beta=0\), \(\phi_E=\pi/2\).
+
+For 1+1 motion with constant \(m\), differentiating \(p=\gamma mv\) gives \(F=dp/dt=m\gamma^3a\). The proper-acceleration norm is \(\sqrt{A_\mu A^\mu}=\gamma^3|a|\). Thus
+
+\[
+\kappa=\frac{\sqrt{A^2}}{c^2}
+=\frac{\gamma^3|a|}{c^2}
+=\frac{|F|}{mc^2}.
+\]
+
+The expressions are mutually consistent with signature \((-+++)\), proper-time normalization, and the stated longitudinal/constant-rest-mass restriction. No Lean execution is claimed; this is an explicit analytic verification of the displayed identities.
+
+**M3-06 result:** PASS for signs, normalization and 1+1 curvature/force relation.
+
+### M3-07 — derive the relative-rapidity transport identity
+
+The relative Lorentz factor is
+
+\[
+\gamma_\Sigma=-\frac{U_\mu n^\mu}{c}
+=\cosh\chi_\Sigma.
+\]
+
+Differentiate along the worldline, using \(A^\mu=DU^\mu/D\tau\):
+
+\[
+\frac{d\gamma_\Sigma}{d\tau}
+=-\frac{1}{c}
+\left(A_\mu n^\mu+
+U_\mu U^\alpha\nabla_\alpha n^\mu\right).
+\]
+
+Since \(d(\cosh\chi_\Sigma)/d\tau
+=\sinh\chi_\Sigma\,d\chi_\Sigma/d\tau\),
+
+\[
+\boxed{
+\sinh\chi_\Sigma\,\frac{d\chi_\Sigma}{d\tau}
+=-\frac{1}{c}
+\left(A_\mu n^\mu+
+U_\mu U^\alpha\nabla_\alpha n^\mu\right).
+}
+\]
+
+This identity separates two sources of relative-angle/rapidity change:
+
+1. \(A_\mu n^\mu\): the worldline's proper acceleration projected onto the timesheet normal;
+2. \(U_\mu U^\alpha\nabla_\alpha n^\mu\): change in the timesheet normal sampled along the worldline.
+
+The second term is not an optional correction. A changing or deformed timesheet changes the measured relative rapidity even when the worldline's coordinate representation is held fixed. Conversely, an accelerated worldline can change its relative rapidity against a fixed timesheet.
+
+For a hypersurface-orthogonal unit normal, define the normal-congruence acceleration and the mixed extrinsic-curvature map by
+
+\[
+a_n^\mu=n^\alpha\nabla_\alpha n^\mu,
+\qquad
+K^\mu{}_\nu
+=h^\mu{}_\rho h^\alpha{}_\nu\nabla_\alpha n^\rho.
+\]
+
+Using \(U^\mu=\gamma_\Sigma(cn^\mu+v^\mu)\),
+
+\[
+\boxed{
+U^\alpha\nabla_\alpha n^\mu
+=\gamma_\Sigma\left(c\,a_n^\mu+K^\mu{}_\nu v^\nu\right).
+}
+\]
+
+Here \(a_n^\mu\) describes acceleration of the timesheet-normal congruence; \(K^\mu{}_\nu\) describes spatial variation of the normal across the sheet. This formula makes the sheet's local kinematics explicit. It is not yet a constitutive law for the sheet's response to a worldline.
+
+At \(\chi_\Sigma=0\), the boxed rapidity-derivative equation should be used in its undivided form; dividing by \(\sinh\chi_\Sigma\) would be singular at the zero-relative-velocity baseline. The source's right-angle-to-sheet state is therefore a regular geometric state, not an instruction to divide by zero.
+
+**M3-07 next derivation question:** recover the source-defined timesheet evolution law and determine whether \(a_n^\mu\) and \(K^\mu{}_\nu\) are independent data, constrained by a single timesheet field equation, or induced by the worldtube/filament interaction. Do not choose among these possibilities before the source equations are recovered.
+
+## FLOW Tock-Tick
+
+\[
+\texttt{SAT-MATH-003: ⌖◉⌕⧖▣✓@⤳▣✓⇢}
+\]
+
+M3-06 is verified. M3-07 has now been derived as a kinematic identity. The next unfinished Tick is \(\texttt{⤳}\): connect the normal-field/extrinsic-curvature quantities to the original source-defined timesheet dynamics and interaction. The conservation/action interface remains a target, not an asserted law.
+
 ## FLOW Tock-Tick
 
 **SAT-MATH-003: ⌖◉⌕⧖▣@✓⇢**
