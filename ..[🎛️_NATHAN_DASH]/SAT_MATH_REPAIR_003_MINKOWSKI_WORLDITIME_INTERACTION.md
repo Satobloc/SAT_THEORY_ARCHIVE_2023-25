@@ -1,0 +1,316 @@
+# SAT-MATH-003 — Covariant worldline/timesheet kinematics and interaction map
+
+**Date:** 2026-12-11  
+**Status:** ACTIVE SOURCE-LED GEOMETRY RECONSTRUCTION / FIRST COVARIANT MAP WRITTEN  
+**Scope:** formalize the established Minkowski kinematics in the minimal worldline/timesheet picture, preserve the source's later move from angle-proxy to interaction, and define the typed interface that a genuine energy-transfer law must fill.
+
+## 1. Source sequence — preserve the successive constructions
+
+### 1.1 The July 3 SAT source
+
+`SAT ALL TOGETHER SYNTHESIS.txt`, blob `86cf006ca5ebf58263552c7515a9c9d575caae37`, is the primary source for the verbal construction. It begins with the two elements of the Minkowski diagram:
+
+- a particle worldline;
+- a three-dimensional timesheet/resolving surface.
+
+It identifies the worldline/timesheet relationship as the geometric representation of kinematics. It then proposes the intersection angle as a correlate of motion and explores whether particle properties can be represented through worldline oscillation, helices and braids.
+
+The source explicitly marks the internal oscillation/helix, triple braid, meson double braid, nested spin/flavor coils, active-boundary interpretation and energy-transfer mechanism as successive representational choices or hypotheses. They must not be flattened into axioms of the initial two-primitive map.
+
+The source then proposes that the timesheet be an active participant: it transfers energy to worldlines, and worldline disturbances should produce a reciprocal deformation of the timesheet. It describes resistance/friction as an intuitive picture but leaves the exact interaction mechanism open. In the later discussion it clarifies that the mass ratios belong in the geometry of the worldlines; mutual filament/timesheet distortion should be derived from that structure, not used to manufacture mass scales backward.
+
+### 1.2 The later angle-to-interaction correction
+
+`SRENA SAT2.txt`, blob `fe01fc85b1874c1573843724f035ee292fd48961`, is a role-labelled flat transcript and companion to the Saucepan export `saucepan_complete_chat_log_103_msgs.json`, blob `d9a25072ed462c714cdd04f2fb1bce4860d4b12d`. The transcript is a source locator; its role labels are not cryptographic identity authentication.
+
+The sequence in that text is important:
+
+1. A simplified 1D worldline/3D-timesheet picture is used first.
+2. An assistant then overstates the angle proxy as “mass is the intrinsic angle.”
+3. The next user-labelled intervention explicitly says to model mass differently: **instead of the angle alone, posit an interaction**, with the possibility that the moving timesheet carries energy.
+4. A later user-labelled intervention requires the timesheet to respond to the force it exerts: it may slow, bend or both. The user then reintroduces helices and braids, still setting tubes aside at that stage.
+
+The 2026-10-29 Hale/Srena source-gap report records an additional intervening turn missing from the 103-message JSON export. It says that the user specified 90° measured from the sheet as the zero-transfer baseline. Because that exact turn is absent from the JSON export, treat this as a recovered cross-witness report, not as an independently re-authenticated raw message. Geometrically, a tangent perpendicular to a sheet is parallel to its normal; this is consistent with the zero-relative-motion limit derived below.
+
+### 1.3 Current governing geometry
+
+HsH's [Primary Operational Guideline, 2026-11-08](https://github.com/Satobloc/HsH/blob/main/WORKSPACES/COMMON/NATHAN_DIRECT_2026-11-08_METHODOLOGY_AND_MODEL_OVERVIEW.md) sets the minimal working start as:
+
+1. worldline/worldtube, with finite-core worldtube preferred when internal structure matters;
+2. timesheet as the complementary geometric structure.
+
+A responsive/reactive medium is a provisional third primitive, admitted only while testing whether the two-primitive construction can absorb it.
+
+The method is to map known systems with standard covariant equations first, identify the 4D morphology and possible transmission channels, then locate candidate geometric correlates and interactions. The current mass interpretation must therefore use the later interaction construction, not freeze the earlier angle-as-mass shorthand.
+
+## 2. Fix the mathematical types
+
+Work first in a local Minkowski chart with coordinates (x^mu=(ct,x^1,x^2,x^3)) and signature
+
+[
+g_{mu
+u}=operatorname{diag}(-1,+1,+1,+1).
+]
+
+The 3D timesheet (Sigma_s) is a spacelike hypersurface, locally embedded by (i_s:Sigma	o M). Let (n^mu) be its future-directed unit timelike normal:
+
+[
+g_{mu
+u}n^mu n^
+u=-1.
+]
+
+Its induced spatial projector is
+
+[
+h^mu{}_
+u=delta^mu{}_
+u+n^mu n_
+u,
+qquad h^mu{}_
+u n^
+u=0.
+]
+
+If the timesheet is a family of hypersurfaces, its local bending is represented by the second fundamental form
+
+[
+K_{mu
+u}
+=h_mu{}^ho h_
+u{}^sigma
+abla_ho n_sigma.
+]
+
+The sign of (K_{mu
+u}) depends on the normal convention. This is the timesheet's extrinsic geometry inside the chosen ambient spacetime; it is not, by itself, a derived stress-energy law or the intrinsic curvature tensor of a gravitational spacetime.
+
+A point-particle worldline is a curve (X^mu(	au)), parametrized by proper time, with four-velocity
+
+[
+U^mu=rac{dX^mu}{d	au},
+qquad
+g_{mu
+u}U^mu U^
+u=-c^2.
+]
+
+A single timesheet intersects this 1D worldline at an event when the incidence is transverse. A finite-core worldtube is a different object: a 4D support region whose intersection with a 3D timesheet is a 3D spatial cross-section. Do not treat the point intersection of a worldline as though it were already the finite-core cross-section of a worldtube. The worldline-to-worldtube thickening map must be specified when that extension is used.
+
+## 3. Derive the covariant relative kinematics
+
+The Lorentz factor of the worldline relative to the local timesheet normal is the scalar
+
+[
+oxed{gamma_Sigma=-rac{U_mu n^mu}{c}.}
+]
+
+Project the four-velocity into the timesheet:
+
+[
+U_perp^mu=h^mu{}_
+u U^
+u.
+]
+
+The relative spatial velocity is
+
+[
+v^mu=rac{U_perp^mu}{gamma_Sigma},
+qquad v_mu n^mu=0.
+]
+
+Thus the four-velocity decomposes as
+
+[
+oxed{U^mu=gamma_Sigma(c n^mu+v^mu).}
+]
+
+Using (U_mu U^mu=-c^2) and (n_mu v^mu=0),
+
+[
+-c^2
+=gamma_Sigma^2(-c^2+v_mu v^mu),
+]
+
+so
+
+[
+oxed{gamma_Sigma
+=rac{1}{sqrt{1-v_Sigma^2/c^2}}},
+qquad
+v_Sigma^2=v_mu v^mu.
+]
+
+Define relative rapidity (chi_Sigma) by
+
+[
+gamma_Sigma=coshchi_Sigma,
+qquad
+rac{v_Sigma}{c}=	anhchi_Sigma.
+]
+
+This is the covariant relation. It uses the Minkowski metric and the local timesheet normal; it does not depend on the choice of coordinates used to draw the diagram.
+
+### 3.1 Recover the diagram angle without confusing it with the invariant
+
+In a local orthonormal diagram with the time coordinate scaled as (ct), the worldline direction in a 1+1 representation is proportional to ((c,v_Sigma)). Let (alpha_E) be its Euclidean drawing angle from the timesheet normal/time axis, and (phi_E) the complementary drawing angle measured from the sheet itself. Then
+
+[
+	analpha_E=rac{v_Sigma}{c},
+qquad
+phi_E=rac{pi}{2}-alpha_E.
+]
+
+Therefore the perpendicular-to-sheet limit is
+
+[
+v_Sigma=0
+Longleftrightarrow
+chi_Sigma=0
+Longleftrightarrow
+alpha_E=0
+Longleftrightarrow
+phi_E=90^circ.
+]
+
+This supplies the exact kinematic meaning of the diagram's right-angle baseline. If the 90° zero-transfer statement in the missing-turn report is used, it is geometrically consistent with zero relative velocity between the worldline and timesheet at that event.
+
+**Important:** (alpha_E) and (phi_E) are Euclidean presentation angles in a selected orthonormal diagram. They are not Lorentz invariants. The relative rapidity (chi_Sigma), equivalently (-Ucdot n/c), is the covariant quantity. A source equation that uses an “angle” must say which of these is intended.
+
+## 4. Relate worldline curvature to acceleration and force
+
+Define four-acceleration
+
+[
+A^mu=rac{D U^mu}{D	au},
+qquad U_mu A^mu=0.
+]
+
+For timelike proper-length parameter (s=c	au), the unit tangent is (T^mu=U^mu/c). The invariant curvature of the worldline is
+
+[
+oxed{kappa=sqrt{A_mu A^mu}/c^2.}
+]
+
+In 1+1 motion with constant rest mass (m), coordinate speed (v), Lorentz factor (gamma), and longitudinal three-force (F=dp/dt),
+
+[
+p=gamma m v,
+qquad
+F=mgamma^3 a,
+qquad a=rac{dv}{dt}.
+]
+
+The proper-acceleration magnitude is (sqrt{A_mu A^mu}=gamma^3|a|). Consequently,
+
+[
+kappa
+=rac{gamma^3|a|}{c^2}
+=rac{|F|}{m c^2},
+]
+
+and only in this specified regime can one write
+
+[
+oxed{m=rac{|F|}{kappa c^2}.}
+]
+
+This is a standard relativistic kinematic/dynamic mapping, not a new SAT mass law. It gives a constructive reading of the source intuition: at a given known longitudinal force, greater inertial mass corresponds to less worldline curvature. Curvature alone does not determine mass unless the applied force/interaction is also specified. In 3D, parallel and transverse acceleration components enter differently; the 1+1 formula must not be applied indiscriminately.
+
+## 5. Make the interaction the load-bearing object
+
+The source's later construction is not “mass equals angle.” It is:
+
+[
+	ext{worldline/timesheet interaction}
+longrightarrow
+	ext{energy-momentum exchange}
+longrightarrow
+	ext{worldline response and timesheet response}.
+]
+
+A mathematically complete version requires a common interaction functional and equations for both participants. The following is a **typed target interface**, not a chosen or derived SAT action:
+
+[
+S_{m int}[X,i_s]
+=int d	au,
+mathcal L_{m int}
+igl(X,U,n,h,K,ldotsigr).
+]
+
+Here (mathcal L_{m int}) must have units of energy. It may depend on the worldline, the local sheet orientation, the sheet's extrinsic geometry and any further source-defined local state. Its functional form is not specified by the verbal sources and must not be invented to close the gap.
+
+Varying a common action with respect to the worldline and to the timesheet embedding must produce reciprocal responses. At the stress-energy level, in a flat-background description, the exchange must satisfy
+
+[
+partial_mu T_{m wl}^{mu
+u}=Q^
+u,
+qquad
+partial_mu T_{Sigma}^{mu
+u}=-Q^
+u,
+]
+
+so
+
+[
+oxed{partial_mu
+left(T_{m wl}^{mu
+u}+T_{Sigma}^{mu
+u}ight)=0.}
+]
+
+(Q^
+u) is the as-yet-undefined four-momentum exchange density. These equations state the conservation bookkeeping that the model must satisfy; they do not supply the constitutive law for (Q^
+u), (T_Sigma^{mu
+u}), or (mathcal L_{m int}).
+
+This is the exact mathematical gap between the verbal proposal and a working interaction theory. It is not a reason to abandon the proposal. It is the place where the next source-led derivation belongs.
+
+## 6. What this construction establishes — and what it does not
+
+**Derived here from the standard Minkowski map:**
+- the typed worldline, timesheet normal and induced projector;
+- the invariant relative Lorentz factor and rapidity;
+- the relation between relative velocity and Euclidean diagram angles in a selected local drawing;
+- the right-angle-to-sheet zero-relative-motion limit;
+- the invariant relation between worldline curvature, proper acceleration and the applied longitudinal force in 1+1 motion.
+
+**Not derived here:**
+- a constitutive law for energy transfer between worldline and timesheet;
+- the magnitude or tensor form of the reciprocal sheet response;
+- mass ratios or particle mass scales;
+- a field equation for gravity or a derivation of Einstein's equations;
+- the finite-core worldtube interaction term or worldtube-to-worldline projection map;
+- helices/braids as forced particle topology.
+
+The old (Q), (B), (Z_3), 24-cell, (S(Q,n)) and mass-ratio formulas are not used in this derivation. Their historical inconsistencies are retained separately in SAT-MATH-002 and do not govern this two-primitive Minkowski map.
+
+## 7. Immediate next mathematical operations
+
+1. Recover the exact covariant equations for one well-characterized physical system and map their worldlines and timesheets into the definitions above.
+2. Recover the original source-defined timesheet propagation/normal field and the exact meaning of the interaction/transfer variable.
+3. Derive a source-consistent (S_{m int}), or show that the response can be represented by a deformation of an existing primitive without adding a separate medium.
+4. Derive (Q^
+u) and both participant responses from that action; verify total energy-momentum conservation.
+5. Take the inertial, weak-interaction and Newtonian limits and compare the derived response to the already-known equations for that same physical system.
+6. Only after the interaction map is explicit, extend from the point/worldline simplification to finite-core worldtubes and internal braids.
+
+Do not choose the easiest algebraic formula if it ceases to describe the source-defined geometry. Do not invent a measured system, numerical parameters or calibration to make the derivation run. This is an exact symbolic/covariant reconstruction from the source grammar and standard Minkowski kinematics.
+
+## Sources and status boundaries
+
+- Nathan-led source text: `SAT ALL TOGETHER SYNTHESIS.txt`, Git blob `86cf006ca5ebf58263552c7515a9c9d575caae37`.
+- Role-labelled companion transcript: `SRENA SAT2.txt`, Git blob `fe01fc85b1874c1573843724f035ee292fd48961`.
+- Source-gap and angle-to-interaction chronology report: HsH `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/hale-srena-mass-angle-interaction-20261029t18z-s0-001.md`, Git blob `3533212acd2bff0fe3c0d44ab7380facaf562b27`. This is an assistant-authored source-fidelity report; its recovered missing-message evidence is cross-witness, not a raw complete export.
+- Current operational guide: HsH `WORKSPACES/COMMON/NATHAN_DIRECT_2026-11-08_METHODOLOGY_AND_MODEL_OVERVIEW.md`, Git blob `c61bb3a2fe01fd22170703b2d39aa593b71765ef`. It is assistant-organized capture of Nathan's direct statement, not a verbatim transcript.
+- `ORDERS.txt` and older mass formulas are separate historical mass-sector materials; they are not inputs to the covariant kinematic derivation above.
+
+## FLOW Tock-Tick
+
+`SAT-MATH-003: ⌖◉⌕⧖▣@✓⇢`
+
+M3-01 orient to the current minimal geometric model; M3-02 select the source sequence and later angle-to-interaction correction; M3-03 recover the primary and companion sources; M3-04 derive the covariant relative-kinematic map; M3-05 record the reciprocal interaction interface. Next: M3-06 `✓` — independently verify the signs, normalization and curvature relation against the source-defined conventions before integrating it downstream.
+
