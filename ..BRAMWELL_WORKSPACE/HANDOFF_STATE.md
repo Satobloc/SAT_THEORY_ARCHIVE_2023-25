@@ -10,3 +10,6 @@ Current threads:
 - Mysearch must operate entirely separately from Mersearch. HsH PR #3214 currently has separate ingress but still invokes Mersearch 1.0, so it does not meet this requirement. It remains open, unmerged, and unvalidated.
 
 The December 9, 2026 Bramwell training baseline remains the operating reference.
+
+
+Shared workflow grammar: [TASKHEAD — Core Grammar & Reserved Sets](TASKHEAD.md). Use the same core TASKHEAD as the H(s)H Bramwell workplace and Kleine McKnight Musik; record directory-specific extensions locally.
