@@ -30,6 +30,7 @@ The following records do not all have the same authorial or mathematical status.
 | `..BRAMWELL_WORKSPACE/BRAM_CONVOS/WHIRLY_COMP.txt` — blob `c9621fc2bbcfadc9216ea68adb3de2bad69a4fd5` | Worker/assistant compilation; not a primary source | Distinguishes $B_{\rm geo}=3/(4\pi)$ from $B_{\rm stable}\approx0.24177$; calls raw linear mass an incorrect final law with 26–27% drift; gives a broader $Qm_0B^{f(Q,\delta)}S(Q,n)(1+\Delta_{\rm bridge})$ law | Useful version map; not proof of $f$ or $S$ |
 | `00 PROPER DIMENSIONALITY .txt` — blob `e4836ca1f57e9da5996cf1eaad10ee436e49545a` | Derivation narrative / working note | Says $S\approx0.2621$ follows from recursive harmonic structure and HSUCV packing and scales the raw baseline; attributes it to phase snap and quarter-turn holonomy | Mechanism is described, but a reproducible expression for $S(Q,n)$ was not located in the cited section |
 | `SCALING.txt` — blob `dcf23fbeda258da813f54360ab1a7f33243c7089` | Mechanism narrative | Places smoothing in the timewave coupling and says it reduces effective drag as density increases; names $S(Q,n)$ | Qualitative dependency only; explicit constitutive law still missing |
+| `..BRAMWELL_WORKSPACE/BRAM_CONVOS/INTERCONNECTED_FRAMEWORK.txt` — blob `70bc3b192d2cfeddd72aa6a2126544fa4880d97d` | Worker/conversation synthesis; direct author attribution not established | Gives the explicit candidate (S(Q,n)=B^{1-\delta}\approx0.262065), a Q=3A mass law, a piecewise exponent list, and a proton/electron ratio formula | New explicit power ansatz found; `\delta` is not defined, no Q/n dependence is specified on the right-hand side, and several adjacent equations do not arithmetically agree |
 | `2026/SAT MATH — BACKBONE.txt` — blob `1854995be3311f565739f2be64269cbb0385a82f` | Large multi-version synthesis | Contains Q=3A and $m_{\rm eff}=Qm_0B^{f(Q,\delta)}S(Q,n)$, as well as other historical mass sections | Mixed compilation; cannot be treated as a single internally consistent derivation |
 | `2026/SAT AUDIT — Refine .txt` — blob `247bda4b85a6849c9b0e7e8d8ac6b57cfccdf121` | Mixed dialogue transcript; speaker attribution not established in excerpt | Records an explicit contradiction between Q=3A in subatomic audits and Q=A in isotope tables, four-orders-of-magnitude mismatch under cross-application, unresolved $m\propto Q$ vs $1/Q$, and the proton/neutron mass gap | Valuable internal discrepancy record; not treated as Nathan Direct without speaker evidence |
 
@@ -37,7 +38,28 @@ The following records do not all have the same authorial or mathematical status.
 
 The archive declares the inverse $1/Q$ law superseded by the proportional-mass branch. That is the **version direction** to use for forward reconstruction. The old table remains useful as a historical and diagnostic branch, not a concurrent law to average with the newer one.
 
-The stronger newer formula is still not complete in the source set examined here. In particular, $f(Q,\delta)$ is given only by a few lookup values, and $S(Q,n)$ is named and assigned a value but not yet recovered as a fully explicit, independently derived function.
+The newer branch has a more explicit candidate expression than first recovered: a later worker/conversation synthesis writes $S(Q,n)=B^{1-\delta}\approx0.262065$. This is a power ansatz, not yet a derivation. It does not specify $\delta$ or show how $\delta$ depends on $Q,n$; without such a definition the right-hand side is constant and the displayed function arguments do no work. The explicit source is `..BRAMWELL_WORKSPACE/BRAM_CONVOS/INTERCONNECTED_FRAMEWORK.txt` (blob `70bc3b192d2cfeddd72aa6a2126544fa4880d97d`).
+
+### Newly recovered smoothing expression — and its exact limitation
+
+The later `INTERCONNECTED_FRAMEWORK.txt` source gives
+
+\[
+S(Q,n)=B^{1-\delta}\approx0.262065.
+\]
+
+It declares $B=3/(4\pi)\approx0.238732414$, but the reviewed source does not define the bare mass-sector $\delta$ or supply a derivation of it from the recursive harmonic/HSUCV packing geometry. The expression also has no explicit $Q$ or $n$ dependence on its right-hand side. It can be a genuine $S(Q,n)$ only if an additional relation $\delta=\delta(Q,n)$ is provided, or if the source intends a universal constant $S$ rather than a Q- and order-dependent function.
+
+Solving the displayed expression backwards with the stated $B_{geo}$ and target $S$ gives
+
+\[
+\delta_{\rm implied}=1-\frac{\ln(0.262065)}{\ln(3/(4\pi))}
+\approx0.06509946.
+\]
+
+This is an algebraic inversion of the stated target, not a source-derived or independently measured value of $\delta$. With $B_{stable}=0.24177$ the same target implies a different $\delta\approx0.05677384$. The source must state which B applies before this parameter can be interpreted.
+
+The nearby mass exponent is written $f(Q,\delta)$, but only three cases are tabulated ($Q=1$, $Q=3$, and the proton/electron ratio); no general function of $Q$ or $\delta$ is given. The argument $\delta$ is not used in the listed cases. Thus the displayed master mass law is still incomplete for general nuclear $Q$ such as 9 or 294.
 
 ## 2. Keep the resolution labels separate
 
@@ -169,6 +191,18 @@ The next derivation must start from the actual 4D worldline/filament ensemble an
 9. Only then rerun the isotope table with the same definitions and constants across all entries.
 
 Do not invent physical inputs, alter B or S to fit a target, or present a repeated table value as an independent measurement. The existing data/permission gates remain in force.
+
+## 6.1 Internal equation consistency checks now exposed
+
+The Interconnected Framework adds exact expressions, but they expose further reconciliation obligations:
+
+1. **Two Tc/He baseline normalizations.** The metrological table writes the He-3 mass as $Qm_0B^{-1}S(Q,n)(1+\Delta_{bridge})$, while its Tc-98 entry and the separate mass law use $Qm_0/(2B)\,S$. For the same Q, m0, B and S, these differ by exactly a factor of two. A sector-specific derivation may justify this, but none is supplied adjacent to the table; do not silently select one.
+2. **The p/e arithmetic does not follow from its stated B.** The text states $\mu=3/(2B^5)(1+\Delta_{bridge})\approx1836.152673$ while also setting $B=3/(4\pi)$. Direct substitution gives $\mu\approx1934.5053$, not 1836.152673. The displayed simplification to $128\pi^5/81\times1.000082$ is also not 1836.152673. This is an actual arithmetic/parameter inconsistency, not just missing provenance.
+3. **The m0 anchor varies.** The Interconnected Framework uses $m_0\approx1.007276\times10^{-27}$ kg; other mass notes use $1.0073\times10^{-27}$ kg. Trace which measured or derived rest-mass quantity m0 denotes and use one declared precision/definition per calculation.
+4. **The constituent sum may double-count a shadow term.** The same source writes $Q=3A=\sum_i W_i+L$ and calls $L$ a leptonic shadow count. It does not say whether L is zero for a bare nucleus, already included in the projection, or an additional contribution for neutral atoms. Define the counting set and the meaning of L before using the equality generally.
+5. **The bridge factor remains a correction term, not yet a derived consequence.** Its numerical value $8.2\times10^{-5}$ appears in the formula, but the source set still needs an independently traceable derivation from the relevant mechanical/geometric coupling. It may not be used to improve a residual until its definition and origin are fixed.
+
+These are not a replacement for the geometrical derivation. They identify exactly which definitions and algebra must be repaired before claiming a unified mass operator.
 
 ## 7. M-002 status and exit criteria
 
