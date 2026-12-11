@@ -109,31 +109,31 @@ NIST lists the Tc-98 **neutral-atom** relative atomic mass as $97.9072124(36)$ u
 
 ### Branch A — rounded working inputs in SAT UNODROP
 
-[
+\[
 A=98,\qquad Q_{\rm strand}=294,\qquad m_0=1.0073\times10^{-27}\,\mathrm{kg},\qquad S=0.2621.
-]
+\]
 
 With $B_{geo}=3/(4\pi)=0.238732414637843$,
 
-[
+\[
 m_{linear}=\frac{Qm_0}{2B_{geo}}
 =6.2024715087\times10^{-25}\,\mathrm{kg}.
-]
+\]
 
 With no bridge multiplier,
 
-[
+\[
 m_{eff}=m_{linear}S
 =1.6256677824\times10^{-25}\,\mathrm{kg},
-]
+\]
 
 which is $-0.00736\%$ relative to the neutral-atom value.
 
 If the separately listed $\Delta_{bridge}=8.2\times10^{-5}$ is applied,
 
-[
+\[
 m_{eff,bridge}=1.6258010872\times10^{-25}\,\mathrm{kg},
-]
+\]
 
 which is $+0.000835\%$ relative to the neutral-atom value.
 
@@ -143,23 +143,23 @@ This is the rounded-input calculation behind the earlier near-match. Its status 
 
 The later file `..BRAMWELL_WORKSPACE/BRAM_CONVOS/INTERCONNECTED_FRAMEWORK.txt` gives $S=B^{1-\delta}\approx0.262065$ and $m_0\approx1.007276\times10^{-27}$ kg. Keeping those exact stated inputs,
 
-[
+\[
 m_{linear}=\frac{294(1.007276\times10^{-27})}{2B_{geo}}
 =6.2023237282\times10^{-25}\,\mathrm{kg}.
-]
+\]
 
 Then
 
-[
+\[
 m_{eff}=m_{linear}(0.262065)
 =1.6254119678\times10^{-25}\,\mathrm{kg}.
-]
+\]
 
 If the bridge factor is included,
 
-[
+\[
 m_{eff,bridge}=1.6255452516\times10^{-25}\,\mathrm{kg}.
-]
+\]
 
 Those are $-0.02310\%$ and $-0.01490\%$ respectively relative to the NIST neutral-atom mass. The explicit $S=0.262065$ branch therefore does **not** reproduce the earlier $+0.000835\%$ result with the same precision.
 
@@ -167,10 +167,10 @@ Those are $-0.02310\%$ and $-0.01490\%$ respectively relative to the NIST neutra
 
 For Branch B inputs, replacing $B_{geo}=0.2387324146$ with $B_{stable}=0.24177$ gives
 
-[
+\[
 m_{eff}=1.6049903787\times10^{-25}\,\mathrm{kg},\qquad
 m_{eff,bridge}=1.6051219879\times10^{-25}\,\mathrm{kg}.
-]
+\]
 
 The bridged value is about $-1.2711\%$ relative to the neutral-atom target. The source set distinguishes $B_{geo}$ and $B_{stable}$, but the Tc-98 calculation's intended B must be stated from the governing source, not selected to force agreement.
 
@@ -261,6 +261,4 @@ The NIST Tc-98 value is a neutral-atom relative atomic mass: 97.9072124(36) u. I
 
 `SAT-MATH-002: ⌖◉⌕⧖▣✓⇢`
 
-M2-01 Orient to the mass-sector sources; M2-02 select the Q-resolution and law-version conflict; M2-03 investigate the old and new isotope branches; M2-04 geometrize/reconstruct the 4D worldtube and timewave mass map; M2-05 connect that map to the explicit mass operator and smoothing function; M2-06 record the derived form; M2-07 independently verify source-data and atomic/nuclear target referents; M2-08 make the deliberate handoff only after the exit condition is met.
-
-**Disposition:** PARKED / HISTORICAL FORMULA FORENSICS. Do not continue the old smoothing derivation as current theory work. The active geometry-first continuation is SAT-MATH-003.
+**Disposition:** PARKED / HISTORICAL FORMULA FORENSICS. Source lineage and arithmetic inconsistencies are preserved. The old formula branch is not a current law and has no active next Tick. The current geometry-first continuation is SAT-MATH-003.
