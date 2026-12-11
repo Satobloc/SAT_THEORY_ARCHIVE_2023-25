@@ -1,8 +1,24 @@
 # SAT / H(s)H Dashboard
 
+## Nathan Direct priority reset — 2026-12-09 (reviewed 2026-12-11)
+
+**FIRST — LLM Training Institute.** Build and operate the existing HsH Training School as the project-wide qualification and learning programme. The [mandatory SAT archive reading set](https://github.com/Satobloc/HsH/blob/main/TRAINING_SCHOOL/SAT_ARCHIVE_MUST_KNOW_READING_SET_2026-12-09.md) contains Nathan's 49 named archive resources and is required for SAT/H(s)H workers. Workers must answer the existing practice questions, demonstrate transfer on unfamiliar source material, and pass any required role packs. A critical failure means NOT QUALIFIED for independent theory-bearing work until remediation and retest. Self-scored visible practice is not independent certification; a held-out test and protected answer key are required.
+
+**SECOND — execute the actual 2023–25 Dashboard development plans.** Work on their intended outputs, not merely on updating the Dashboard. Preserve existing source material, ownership and access controls. Record deliverables, exact blockers and return cursors.
+
+**THIRD — productive SAT development.** Start from the productive source material in this archive. Use SAT in its developed forms as the working 4D geometric map of known physics. Recover the relevant prior construction, covariant equations and allowed primitives; identify the actual mathematical or geometric break; repair it within the model's own geometry; and verify the corrected mapping. Braid theory, higher categories and higher homotopy can supply useful methods for related structures without automatically adding primitives. Keep source reasoning, assistant interpretation, mathematical validity and empirical status distinct. Do not replace corrective work with detached second-guessing.
+
+**First active correction:** [SAT-MATH-001 — H-1 / proton Q-count and nuclear coiling order](SAT_MATH_REPAIR_001_H1_Q_AND_ORDER.md). This repairs the source's (A)/(Z) count-variable conflation and the H-1/proton order assignment while preserving `ORDERS.txt`. Next: trace (Q=3A), coiling order, and the explicit composite worldtube geometry through the actual mass-spectrum equations.
+
+**Active Credenza route:** `TRAINING-SCHOOL-001: ⌖◉⌕▣@✓⇢` — qualification verification is still open.  
+**Next SAT route:** `SAT-MATH-001: ⌖◉⌕⧖⤳▣@✓⇢`.
+
+---
+
+
 > **STANDING DIRECTIVE — 2026-09-13, expanded 2026-09-14:** Keep this Dashboard open and usable as Nathan's central navigation / overview / programme switchboard. Quarantine applies to affected theory/interpretation dependencies, not to the Dashboard, indices, wayfinding, provenance maps, or control surfaces used to locate material and see what is current/new.
 
-**Updated:** 2026-09-14  
+**Updated:** 2026-12-11  
 **Use:** live navigation / overview / project switchboard. A linked artifact's own status controls its theory authority.  
 **Status vocabulary:** `FROZEN` = fixed only in stated scope · `ACTIVE` = current construction/programme · `OPEN` = unresolved · `HISTORICAL` = retained genealogy only when actually supported · `QUARANTINED` = preserved but barred from controlling ordinary theory/interpretive judgments without fresh review · `SANDBOX` = active theory-bearing work allowed only inside controlled sandbox boundaries.
 
