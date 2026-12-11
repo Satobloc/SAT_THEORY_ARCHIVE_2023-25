@@ -8,10 +8,10 @@
 
 **THIRD — productive SAT development.** Start from the productive source material in this archive. Use SAT in its developed forms as the working 4D geometric map of known physics. Recover the relevant prior construction, covariant equations and allowed primitives; identify the actual mathematical or geometric break; repair it within the model's own geometry; and verify the corrected mapping. Braid theory, higher categories and higher homotopy can supply useful methods for related structures without automatically adding primitives. Keep source reasoning, assistant interpretation, mathematical validity and empirical status distinct. Do not replace corrective work with detached second-guessing.
 
-**First active correction:** [SAT-MATH-001 — H-1 / proton Q-count and nuclear coiling order](SAT_MATH_REPAIR_001_H1_Q_AND_ORDER.md). This repairs the source's (A)/(Z) count-variable conflation and the H-1/proton order assignment while preserving `ORDERS.txt`. Next: trace (Q=3A), coiling order, and the explicit composite worldtube geometry through the actual mass-spectrum equations.
+**Completed at bookkeeping scope:** [SAT-MATH-001 — H-1 / proton Q-count and nuclear coiling order](SAT_MATH_REPAIR_001_H1_Q_AND_ORDER.md). It distinguishes resolved (Q_{strand}=3A) from coarse-grained (Q_{coarse}=A), assigns H-1=proton, Q=3, first-order, and preserves `ORDERS.txt`. It does not close the wider mass law.\n\n**Current SAT repair:** [SAT-MATH-002 — Mass Law, Q-resolution, braid smoothing and Tc-98](SAT_MATH_REPAIR_002_MASS_LAW_Q_B_SMOOTHING_TC98.md). The archive contains an older (m_0/Q), Q=A isotope table and a later Q=3A proportional/smoothing branch. The latter reproduces the listed Tc-98 atom-mass target only with explicit B and S choices; (S(Q,n)), (f(Q,\delta)), the B mapping, and the proton/electron ratio are not yet closed. Next: recover the geometric mass operator and smoothing derivation.
 
 **Active Credenza route:** `TRAINING-SCHOOL-001: ⌖◉⌕▣@✓⇢` — qualification verification is still open.  
-**Next SAT route:** `SAT-MATH-001: ⌖◉⌕⧖⤳▣@✓⇢`.
+**Next SAT route:** `SAT-MATH-002: ⌖◉⌕⧖⤳@▣✓⇢`.
 
 ---
 
