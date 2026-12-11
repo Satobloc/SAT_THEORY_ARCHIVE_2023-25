@@ -194,9 +194,9 @@ The NIST Tc-98 value is a neutral-atom relative atomic mass: 97.9072124(36) u. I
 
 ## FLOW Tock-Tick
 
-`SAT-MATH-002: ⌖◉⌕⧖⤳@▣✓⇢`
+`SAT-MATH-002: ⌖◉⌕@⧖⤳▣✓⇢`
 
-M2-01 Orient to the mass-sector sources; M2-02 select the Q-resolution and law-version conflict; M2-03 inspect the old and new isotope branches; M2-04 derive/reproduce the written arithmetic; M2-05 reconstruct the geometric mass operator; M2-06 verify source-data and target referents; M2-07 record the repaired law only after its explicit derivation and independent verification.
+M2-01 Orient to the mass-sector sources; M2-02 select the Q-resolution and law-version conflict; M2-03 investigate the old and new isotope branches; M2-04 geometrize/reconstruct the 4D worldtube and timewave mass map; M2-05 connect that map to the explicit mass operator and smoothing function; M2-06 record the derived form; M2-07 independently verify source-data and atomic/nuclear target referents; M2-08 make the deliberate handoff only after the exit condition is met.
 
 Current cursor: M2-05 has not been completed. The exact next operation is to recover the worldtube/timewave geometry and explicit (S(Q,n)) derivation from the cited action and source conversations.
 
