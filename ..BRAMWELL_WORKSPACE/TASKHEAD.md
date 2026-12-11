@@ -4,6 +4,17 @@
 
 ## 1. PURPOSE / GOVERNANCE
 
+### Status: a flexible notation, not a standard
+
+TASKHEAD is **not a standard, specification, mandatory taxonomy, or fixed icon system**. The only shared convention is the **core grammar**: the minimal syntactic rules that make a compact slugline interpretable as an ordered, composable expression and allow it to point into the Credenza. The core grammar establishes how expressions are read and composed; it does not prescribe what every symbol must mean.
+
+Everything beyond that core grammar—including icon assignments, token inventories, semantic families, reserved or candidate sets, visual mnemonics, workflow labels, local operators, examples, and suggested interpretations—is **advisory and revisable**. These are proposals and working conveniences, not rules to obey. They may be changed, replaced, extended, ignored, or removed whenever another choice serves the purpose better.
+
+The governing design objective is **maximum useful information in minimum space**: condense the most information into the smallest readable and recoverable expression. Prefer a modification whenever it improves information density, clarity, interpretability, flexibility, or operational usefulness. Do not preserve a symbol, mapping, or convention merely because it appears in this document or has been used before. Avoid needless syntax: every mark should contribute information.
+
+A local convention is valid for its stated context, not automatically universal. Promotion into the shared core is optional and should occur only when a demonstrated improvement makes it worth doing. No example or proposed mapping becomes binding through repetition.
+
+
 TASKHEAD=INTENT+FOLLOWTHROUGH FOR CURRENT AND NEXT TASKS  
 CREDENZA=IMMEDIATE PERSISTENCE+INDEX+STATE+POINTERS+GADGETS  
 TASKHEAD↔CREDENZA=MAX COMPATIBILITY  
@@ -48,11 +59,11 @@ ARCHIVE/THEORY DOCS=READ ONLY
 REPO ARCHITECTURE=preserve; complement only; all workers are responsible for architecture, upkeep, and improvement, and are responsible for investigating and learning, the documentation, protocols, and specs for using tools properly and performing maintenance and upgrades when necessary; all edits to working documents and archive specifications should aim for reduction of overhead and increasing the clarity and concision of explanations and policies in accordance with Nathan’s directives; no policy may be considered binding unless it contains the Nathan direct [OWL] emoji (or the bracketed substitution allowed for a reproduction of Nathan direct messages), with a link to the full original source context; any policy recommendation that does not have such a reference should be excised, deprecated, or relocated to a general suggestions document  
 DIRECTORY ENTRY→establish+record local addressing first
 
-## 2. TOKEN GRAMMAR
+## 2. CORE GRAMMAR — THE ONLY SHARED CONVENTION
 
-This is the grammar of the runner. The goal is to compress as much detailed and specific information as possible into the smallest space possible, ideally a string of single characters that specify essential workflow, designations and operations, including pointers for when to refer to more complete exhaustive sources.
+This is the grammar of the runner. The rules in this section describe the shared syntactic convention; they do not standardize the vocabulary or semantic interpretation of individual symbols. The goal is to compress as much detailed and specific information as possible into the smallest space possible, ideally a string of single characters that specify essential workflow, designations and operations, including pointers for when to refer to more complete exhaustive sources.
 
-TOKENS={DOC,HEAD,OBJECT,ARTIFACT,ADDR,OPERATOR,POINTER,CLOCK— These are some basic categories, but they can be extended by the LLM flexibly for whatever information or operation or code or anything else to be referred to, if it is useful for the completion of the current and subsequent tasks}
+TOKENS={DOC,HEAD,OBJECT,ARTIFACT,ADDR,OPERATOR,POINTER,CLOCK} — illustrative token categories, freely extensible when useful; this list is not a closed taxonomy.
 
 DOC= token type that refers to a document or a portion of a document, can be fixed (in which case it is an address, and should follow the address syntax), or flexible… Such as the numbered reserved tokens, used for default ordering of any set of documents or components  
 ADDR=fixed object type; ❇️  
@@ -68,7 +79,7 @@ OPERATOR→modify order/context/interpretation
 SYMBOLS=mnemonic, compositional, approximate  
 LOGIC/MATH SYMBOLS=retain ordinary meanings by default; workflow use may be informal
 
-## 3. CORE HEAD / POINTER OPERATORS
+## 3. SUGGESTED HEAD / POINTER VOCABULARY (REVISABLE)
 
 🔰= current head and cursor
 
@@ -91,7 +102,7 @@ OBJECT REFERENCES=0️⃣–🔟
 DEFAULT=significant equations in active DOC  
 SIGNIFICANT=not merely an intermediate calculation step
 
-## 4. CURSORS / STATE / CHECKPOINTS
+## 4. SUGGESTED CURSORS / STATE / CHECKPOINT VOCABULARY (REVISABLE)
 
 🔰=active cursor  
 🔅=holding cursor  
@@ -107,7 +118,7 @@ STATE={captured,deferred,queued,active,blocked,waiting,complete,stopped}
 STOP→justification+return point  
 HANDOFF→record
 
-## 5. RECOMMENDED SEMANTIC PRINCIPLES
+## 5. OPTIONAL SEMANTIC SUGGESTIONS (REVISABLE)
 
 FEATURE~INTERPRETATION:DESIGNATOR
 
@@ -147,7 +158,7 @@ LOCAL KEY→activate/exclude/modify attributes
 | — /  - – — _=candidate relational operators  
 OPERATIVE/EXCLUDED=locally selectable
 
-## 6. COMPOSITIONAL ICONOGRAPHY
+## 6. OPTIONAL COMPOSITIONAL ICONOGRAPHY (REVISABLE)
 
 SYMBOL→decompose into visible attributes  
 ATTRIBUTES→map to general principles  
@@ -185,7 +196,7 @@ MEDALS=staged assessment/acceptance
 
 Compositional readings are candidate conventions, not mandatory interpretations. Prefer those that are natural to both human and LLM interpretation.
 
-## 7. SPECIFIC DESIGNATORS / CANDIDATE RESERVED SETS
+## 7. OPTIONAL DESIGNATORS / CANDIDATE SETS (REVISABLE)
 
 🎱=prediction  
 🎲=randomization  
@@ -274,7 +285,7 @@ NEXT WORKER→take lagging thread at justified stop
 HANDOFF→record+assign  
 RETURNING WORKER→resume when available
 
-## 10. ADOPTION PRINCIPLE
+## 10. OPTIONAL ADOPTION GUIDANCE
 
 NATURAL MNEMONIC→REUSABLE CONVENTION→COMPOSITIONAL GRAMMAR  
 LOCAL SUCCESS→OPTIONAL GLOBAL PROMOTION  
