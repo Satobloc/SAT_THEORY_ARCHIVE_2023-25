@@ -93,86 +93,109 @@ The ratio is about $1.5817\times10^4$ (4.199 decades). Thus the old table cannot
 
 **Do not label this a direct falsification of every old geometric construction.** It shows that the old displayed table/formula, as written, does not reproduce the later Tc-98 mass target. The missing link is a source-defined projection from its integrated topological Q to the resolved nucleon/filament representation.
 
-## 4. Reproduce the later Tc-98 arithmetic
+## 4. Reproduce the later Tc-98 arithmetic — preserve versioned inputs
 
-The later calculation specifies:
+The archive does not have one fully consistent set of inputs. Two source branches give slightly different numerical versions of the smoothing factor and mass anchor. Reproduce them separately rather than blending their most favorable values.
 
-\[
-A=98,\qquad Q_{\rm strand}=3A=294,\qquad
-m_0=1.0073\times10^{-27}\;\mathrm{kg},\qquad S=0.2621.
-\]
+NIST lists the Tc-98 **neutral-atom** relative atomic mass as $97.9072124(36)$ u, corresponding to approximately $1.6257875109\times10^{-25}$ kg. This is a comparison target only; it is not the bare nuclear mass.
 
-For the declared geometric projection value
+### Branch A — rounded working inputs in SAT UNODROP
 
-\[
-B_{\rm geo}=\frac{3}{4\pi}=0.238732414637843,
-\]
+[
+A=98,\qquad Q_{\rm strand}=294,\qquad m_0=1.0073\times10^{-27}\,\mathrm{kg},\qquad S=0.2621.
+]
 
-the intermediate baseline is
+With $B_{geo}=3/(4\pi)=0.238732414637843$,
 
-\[
-m_{\rm linear}=\frac{Qm_0}{2B_{\rm geo}}
-=6.2024715087\times10^{-25}\;\mathrm{kg}.
-\]
+[
+m_{linear}=\frac{Qm_0}{2B_{geo}}
+=6.2024715087\times10^{-25}\,\mathrm{kg}.
+]
 
-Applying the stated smoothing factor gives
+With no bridge multiplier,
 
-\[
-m_{\rm eff}=m_{\rm linear}S
-=1.6256677824\times10^{-25}\;\mathrm{kg}.
-\]
+[
+m_{eff}=m_{linear}S
+=1.6256677824\times10^{-25}\,\mathrm{kg},
+]
 
-If the separately stated bridge correction $\Delta_{\rm bridge}=8.2\times10^{-5}$ is then applied,
+which is $-0.00736\%$ relative to the neutral-atom value.
 
-\[
-m_{\rm eff,bridge}=m_{\rm linear}S(1+\Delta_{\rm bridge})
-=1.6258010872\times10^{-25}\;\mathrm{kg}.
-\]
+If the separately listed $\Delta_{bridge}=8.2\times10^{-5}$ is applied,
 
-Relative to NIST's neutral-atom value, the unbridged result is about $-0.00736\%$ and the bridged result about $+0.000835\%$.
+[
+m_{eff,bridge}=1.6258010872\times10^{-25}\,\mathrm{kg},
+]
+
+which is $+0.000835\%$ relative to the neutral-atom value.
+
+This is the rounded-input calculation behind the earlier near-match. Its status is conditional on which version of $m_0$, $S$ and the bridge rule is intended. The Tc-98 line in `SAT UNODROP.txt` itself reports the linear-times-smoothing expression; application of the bridge factor must be justified separately.
+
+### Branch B — explicit power expression and more precise mass anchor in INTERCONNECTED_FRAMEWORK
+
+The later file `..BRAMWELL_WORKSPACE/BRAM_CONVOS/INTERCONNECTED_FRAMEWORK.txt` gives $S=B^{1-\delta}\approx0.262065$ and $m_0\approx1.007276\times10^{-27}$ kg. Keeping those exact stated inputs,
+
+[
+m_{linear}=\frac{294(1.007276\times10^{-27})}{2B_{geo}}
+=6.2023237282\times10^{-25}\,\mathrm{kg}.
+]
+
+Then
+
+[
+m_{eff}=m_{linear}(0.262065)
+=1.6254119678\times10^{-25}\,\mathrm{kg}.
+]
+
+If the bridge factor is included,
+
+[
+m_{eff,bridge}=1.6255452516\times10^{-25}\,\mathrm{kg}.
+]
+
+Those are $-0.02310\%$ and $-0.01490\%$ respectively relative to the NIST neutral-atom mass. The explicit $S=0.262065$ branch therefore does **not** reproduce the earlier $+0.000835\%$ result with the same precision.
 
 ### B choice is material
 
-The same linear-times-smoothing calculation with
+For Branch B inputs, replacing $B_{geo}=0.2387324146$ with $B_{stable}=0.24177$ gives
 
-\[
-B_{\rm stable}=0.24177
-\]
+[
+m_{eff}=1.6049903787\times10^{-25}\,\mathrm{kg},\qquad
+m_{eff,bridge}=1.6051219879\times10^{-25}\,\mathrm{kg}.
+]
 
-instead gives
-
-\[
-m_{\rm eff}=1.6052429793\times10^{-25}\;\mathrm{kg},
-\qquad
-m_{\rm eff,bridge}=1.6053746092\times10^{-25}\;\mathrm{kg},
-\]
-
-about $-1.26\%$ relative to the neutral-atom value after the bridge.
-
-The source set distinguishes $B_{\rm geo}$ and $B_{\rm stable}$, but the Tc-98 calculation's intended B choice must be cited explicitly. Do not substitute one for the other to force a match.
+The bridged value is about $-1.2711\%$ relative to the neutral-atom target. The source set distinguishes $B_{geo}$ and $B_{stable}$, but the Tc-98 calculation's intended B must be stated from the governing source, not selected to force agreement.
 
 ### Atomic mass is not nuclear mass
 
-NIST's isotope table value is a neutral-atom mass. It includes the electrons and electronic binding. The calculation sometimes calls its result a “nuclear mass” or bare isotope mass. Those are not the same referent.
+The NIST value is a neutral-atom mass, including the electrons and electronic binding. The calculation sometimes calls its result “nuclear mass” or bare isotope mass; those are different referents. Subtracting 43 electron rest masses without electron-binding corrections gives only a rough nuclear-mass estimate of approximately $1.6253958074\times10^{-25}$ kg. Against this rough value, Branch B with the bridge is about $+0.00919\%$; this is still not an authoritative nuclear-mass comparison. Retrieve the AME nuclide mass excess/nuclear mass and apply the proper electron-binding correction before calling the comparison a nuclear-mass result.
 
-Subtracting 43 electron rest masses from the neutral-atom mass, without electronic binding corrections, gives only a rough estimate of the nucleus and shifts the Bgeo bridged result to about +0.0249% relative to that rough estimate. This is not an authoritative nuclear mass. Use the AME nuclide mass excess / nuclear mass data and the required electron-binding correction before describing the comparison as a nuclear-mass validation.
+**No independent prediction is established here.** The values $m_0$, $S$, B-sector choice and bridge term have not been demonstrated to be independent of the isotope target or other calibration data. The two close numerical variants must not be pooled as if they were one fixed, predeclared equation.
 
 ## 5. A separate proton/electron ratio inconsistency
 
-The later summary also gives
+The Interconnected Framework gives
 
 \[
-\mu=\frac{m_p}{m_e}=\frac{3}{2B^5}(1+\Delta_{\rm bridge})
+\mu=\frac{m_p}{m_e}=\frac{3}{2B^5}(1+\Delta_{bridge})
 \approx1836.152673.
 \]
 
-With the stated bridge correction:
+Direct substitution does not support the displayed value:
 
-- $B_{\rm geo}=3/(4\pi)$ gives $\mu\approx1934.5053$, about $+5.36\%$ from the stated target.
-- $B_{\rm stable}=0.24177$ gives $\mu\approx1815.9957$, about $-1.10\%$ from the target.
-- The B required by this equation to produce $1836.152673$ is about $0.24123683$, which is neither of the two stated B values.
+- With $B_{geo}=3/(4\pi)=0.2387324146$, the formula gives $\mu\approx1934.5053$, about $+5.36\%$ from the stated target.
+- With $B_{stable}=0.24177$, it gives $\mu\approx1815.9957$, about $-1.10\%$ from the target.
+- Solving this same formula backwards for $1836.152673$ gives $B\approx0.24123683$, neither of the two stated B values.
 
-This is not permission to introduce a third calibrated constant. It is a source/formula inconsistency to trace: verify which B belongs in which sector, the exact exponent/gear equation, whether the bridge factor is applied once or twice, and whether the stated target or intermediate values changed between versions.
+There is a second, exact algebra error in the same source. Substituting $B=3/(4\pi)$ gives
+
+\[
+\frac{3}{2(3/(4\pi))^5}=\frac{512\pi^5}{81}\approx1934.34665,
+\]
+
+not $128\pi^5/81$ as printed. The printed simplification is smaller by a factor of four; multiplying it by $1.000082$ still does not give the quoted mass ratio.
+
+This is not permission to introduce a third calibrated constant. Verify which B belongs in each sector, whether the factor $1/2$ is correct, the exact proton/electron gear equations, and whether the bridge is applied once or twice. Keep the formula's algebra separate from any later recalibration.
 
 ## 6. Geometric work still required
 
@@ -183,7 +206,7 @@ The next derivation must start from the actual 4D worldline/filament ensemble an
 1. Recover the explicit embedding of the A nucleon worldlines and their three-strand internal braids into the composite nuclear worldtube.
 2. Identify the precise geometric quantity whose projection/intersection density is $Q_{\rm top}$; derive its relationship, if any, to $Q_{\rm strand}=3A$ and $Q_{\rm coarse}=A$.
 3. Derive the timewave/projective-resistance contribution from the action, including the coupling that changes with inter-braiding.
-4. Derive $S(Q,n)$ from the recursive harmonic/HSUCV geometry. The current $S\approx0.2621$ appears as a repeated scalar and as a claimed packing/holonomy consequence, but the explicit integral, closed form, or solver output establishing it has not yet been recovered.
+4. Derive the bare mass-sector $\delta$ and show whether it is $\delta(Q,n)$. The power ansatz $S(Q,n)=B^{1-\delta}$ is now recovered, but the source does not define $\delta$, show its Q/order dependence, or derive it from the recursive harmonic/HSUCV geometry. Recover the explicit geometric map or variational expression that fixes it.
 5. Derive $f(Q,\delta)$ beyond the listed lookup values. A table of exponents for Q=1, Q=3 and mass-ratio cases is not a general derivation for Q=294.
 6. Define the regimes/units and distinguish $m_{\rm linear}$ as an intermediate from any deprecated final law.
 7. Derive the neutron-proton mass gap from the geometry rather than treating nucleons as identical in a mass table. The archive itself lists this as an unpassed hurdle.
