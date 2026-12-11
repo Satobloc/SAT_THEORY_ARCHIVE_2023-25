@@ -56,3 +56,23 @@ No Actions run or successful runtime validation has been established. The connec
 The December 9 Bramwell training baseline remains the operating reference. Earlier holonomy/recurrence work is exploratory unless Nathan explicitly adopts it. Generated equations or numerical refinements in historical conversation records are not accepted premises merely by appearing there.
 
 **Return pin:** `BRAMWELL / HIGHER HOMOTOPY + HOLONOMY / EXPLICIT GEOMETRIC CORRESPONDENCE / MYSEARCH FULLY INDEPENDENT OF MERSEARCH / PR #3214 NOT COMPLIANT YET / OPEN-UNMERGED-UNVALIDATED / PROTECT MERSEARCH`.
+
+
+## Archive operations orientation completed — 2026-12-10
+
+A concise cross-repository operations guide is now published at `.[⚙️_AI_FILES]/ARCHIVE_OPERATIONS_FIRST_READ.md`, linked from `.[⚙️_AI_FILES]/ORIENTATION.txt`.
+
+- Archive Admin request: `BRAMWELL-ARCHIVE-OPS-ORIENTATION-2026-12-10`.
+- Triggering request commit: `cd6e9409b746d51b17b95ab0a03546a778144c0b`.
+- Archive Admin run #704: `48687234224`; job `149653054246`; conclusion SUCCESS.
+- Publisher commit: `acb93f0a875459b895cfb23940833428f1b9e568`.
+- Independent readback: new guide and ORIENTATION link present; request file returned to IDLE. The Archive Admin log records both requested tasks as completed.
+- The guide documents the existing Archive Admin route, H(s)H's fixed-scope issue publisher, `GITHUB_TOKEN` authentication and permissions, the distinction between API authentication and commit signing, trigger behavior, and publication readback requirements.
+
+## Mysearch independence audit — current finding
+
+Main-branch Mysearch workflow and PR #3214 were inspected. Both check out `mersearch-stable-1.0` and execute `mersearch/tools/search_archive_content.py`; PR #3214 adds a runtime-only identity hotfix to that Mersearch script. Its separate ingress/concurrency group does not make its search engine independent.
+
+PR #3214 remains OPEN / DRAFT / UNMERGED and is not runtime-validated. Do not merge it as Mysearch. The PR changes only the workflow and four operating documents; no independent Mysearch engine or query implementation was identified in the targeted HsH code searches. The existing SQLite/FTS 1.1 prototype is part of the Mersearch development path, not an independent Mysearch implementation.
+
+Next: inventory the reusable non-engine parts of PR #3214 (provenance, bounded receipts, no-overwrite publication, readback), then design and implement Mysearch's own engine, query contract, request ingress, lifecycle and tests on a dedicated branch. Keep Mersearch code, release refs, request lanes, queues, artifacts and caches untouched. No Mysearch execution or validation is claimed.
