@@ -11,7 +11,7 @@
 **Completed at bookkeeping scope:** [SAT-MATH-001 — H-1 / proton Q-count and nuclear coiling order](SAT_MATH_REPAIR_001_H1_Q_AND_ORDER.md). It distinguishes resolved (Q_{strand}=3A) from coarse-grained (Q_{coarse}=A), assigns H-1=proton, Q=3, first-order, and preserves `ORDERS.txt`. It does not close the wider mass law.\n\n**Current SAT repair:** [SAT-MATH-002 — Mass Law, Q-resolution, braid smoothing and Tc-98](SAT_MATH_REPAIR_002_MASS_LAW_Q_B_SMOOTHING_TC98.md). The archive contains an older (m_0/Q), Q=A isotope table and a later Q=3A proportional/smoothing branch. The latter reproduces the listed Tc-98 atom-mass target only with explicit B and S choices; (S(Q,n)), (f(Q,\delta)), the B mapping, and the proton/electron ratio are not yet closed. Next: recover the geometric mass operator and smoothing derivation.
 
 **Active Credenza route:** `TRAINING-SCHOOL-001: ⌖◉⌕▣@✓⇢` — qualification verification is still open.  
-**Next SAT route:** `SAT-MATH-002: ⌖◉⌕⧖⤳@▣✓⇢`.
+**Next SAT route:** `SAT-MATH-002: ⌖◉⌕@⧖⤳▣✓⇢`.
 
 ---
 
