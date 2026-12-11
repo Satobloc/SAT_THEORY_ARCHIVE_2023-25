@@ -1,9 +1,17 @@
 # SAT-MATH-002 — Nuclear mass scaling, Q-resolution, braid smoothing, and Tc-98
 
 **Date:** 2026-12-11  
-**Status:** ACTIVE SOURCE-RECONCILIATION / PARTIAL NUMERICAL RECONSTRUCTION  
+**Status:** HISTORICAL FORMULA FORENSICS / PARKED FROM THE ACTIVE MODEL BUILD  
 **Parent:** SAT-MATH-001 (bookkeeping scope only)  
-**Purpose:** reconcile the historical inverse-$1/Q$ isotope table with the later resolved $Q=3A$ proportional-mass branch; recover the full geometric mass law and verify which quantities its equations actually predict.
+**Purpose:** preserve, compare and arithmetically check historical mass-formula branches without treating them as the current governing SAT/H(s)H mass law. The active geometry-first route is now SAT-MATH-003.
+
+## Status correction — historical/quarantined branch, 2026-12-11
+
+The HsH `INGESTION_LEDGER.md` (blob `8c095421bcc00d58059eddbcfdb7a62a1486bc13`) records that the later `H(s)H 2026 STARTUP DOCS.txt` synthesis classifies the older 24-cell/HSUCV, fixed-`Z_3`, (Q\leq3), hard-coded phase/particle assignments and **old exact mass formulas** as historical/quarantined. The startup synthesis also says mass was subsequently demoted from a fixed (Q)-formula to a geometric closure/resolution-cost problem involving curvature, torsion, pitch, length, orientation, medium deformation and binding. Its particle identity is a possible tuple of strand count, order, chirality, phase, holonomy, closure and interaction history, not a single integer.
+
+The ingestion ledger is an assistant-assembled routing summary, not a substitute for the underlying source. Nevertheless, it is sufficient to stop treating the old mass formulas as the current active law. M002 remains valuable as a forensic record: it identifies incompatible meanings of (Q), version conflicts, target-dependent arithmetic and exact algebra errors. It does **not** authorize use of those formulas in the current SAT/H(s)H model.
+
+**Forward-work rule:** do not derive a new (S(Q,n)), (B), (delta), bridge or mass-ratio fit by extending this historical branch. First recover the current worldline/worldtube–timesheet interaction geometry and covariant equations, then determine whether any of these historical expressions can be recovered as a limiting/effective result. If not, leave them historical.
 
 ## 0. Relationship to SAT-MATH-001
 
@@ -34,9 +42,9 @@ The following records do not all have the same authorial or mathematical status.
 | `2026/SAT MATH — BACKBONE.txt` — blob `1854995be3311f565739f2be64269cbb0385a82f` | Large multi-version synthesis | Contains Q=3A and $m_{\rm eff}=Qm_0B^{f(Q,\delta)}S(Q,n)$, as well as other historical mass sections | Mixed compilation; cannot be treated as a single internally consistent derivation |
 | `2026/SAT AUDIT — Refine .txt` — blob `247bda4b85a6849c9b0e7e8d8ac6b57cfccdf121` | Mixed dialogue transcript; speaker attribution not established in excerpt | Records an explicit contradiction between Q=3A in subatomic audits and Q=A in isotope tables, four-orders-of-magnitude mismatch under cross-application, unresolved $m\propto Q$ vs $1/Q$, and the proton/neutron mass gap | Valuable internal discrepancy record; not treated as Nathan Direct without speaker evidence |
 
-### Current working lineage
+### Historical version lineage — not a current law
 
-The archive declares the inverse $1/Q$ law superseded by the proportional-mass branch. That is the **version direction** to use for forward reconstruction. The old table remains useful as a historical and diagnostic branch, not a concurrent law to average with the newer one.
+The archive's internal February 2026 glossary records a change from the inverse $1/Q$ table to a proportional-mass branch. This is a historical version transition, not a derivation and not proof that the later formula is current. The newer H(s)H startup summary subsequently classifies the old exact mass formulas as historical/quarantined. Keep both branches for source archaeology; neither is a current mass law until it is re-derived from the active worldtube/timesheet geometry and approved through the current status controls.
 
 The newer branch has a more explicit candidate expression than first recovered: a later worker/conversation synthesis writes $S(Q,n)=B^{1-\delta}\approx0.262065$. This is a power ansatz, not yet a derivation. It does not specify $\delta$ or show how $\delta$ depends on $Q,n$; without such a definition the right-hand side is constant and the displayed function arguments do no work. The explicit source is `..BRAMWELL_WORKSPACE/BRAM_CONVOS/INTERCONNECTED_FRAMEWORK.txt` (blob `70bc3b192d2cfeddd72aa6a2126544fa4880d97d`).
 
@@ -243,7 +251,7 @@ These are not a replacement for the geometrical derivation. They identify exactl
 - Neutron/proton mass difference and isotope-structure dependence.
 - Independent source-data reproduction using correct atomic/nuclear mass target.
 
-**M-002 exit condition:** one source-linked, dimensionally consistent derivation must define Q at each resolution, derive the mass operator and smoothing function from the SAT geometry/action, use the same mapping over subatomic and nuclear regimes, reproduce the declared observables without target-dependent parameter switching, and pass an independent arithmetic/geometric audit. Until then the newer proportional/smoothing branch is the working revision lineage but not a closed mass derivation.
+**Forensic close condition:** the source lineage, resolution changes, arithmetic and algebraic defects are recorded without loss of provenance. That forensic purpose is substantially complete. Any future attempt to recover a mass law from these expressions is a new derivation task: it must start from the current source-defined worldline/worldtube–timesheet geometry and derive the relevant maps from the covariant equations. M002 is not an instruction to continue fitting (S), (B), (\delta), or a mass ratio.
 
 ## 8. Provenance and external target
 
@@ -251,10 +259,8 @@ The NIST Tc-98 value is a neutral-atom relative atomic mass: 97.9072124(36) u. I
 
 ## FLOW Tock-Tick
 
-`SAT-MATH-002: ⌖◉⌕@⧖⤳▣✓⇢`
+`SAT-MATH-002: ⌖◉⌕⧖▣✓⇢`
 
 M2-01 Orient to the mass-sector sources; M2-02 select the Q-resolution and law-version conflict; M2-03 investigate the old and new isotope branches; M2-04 geometrize/reconstruct the 4D worldtube and timewave mass map; M2-05 connect that map to the explicit mass operator and smoothing function; M2-06 record the derived form; M2-07 independently verify source-data and atomic/nuclear target referents; M2-08 make the deliberate handoff only after the exit condition is met.
 
-Current cursor: M2-05 has not been completed. The exact next operation is to recover the worldtube/timewave geometry and explicit (S(Q,n)) derivation from the cited action and source conversations.
-
-`SAT-MATH-002: ⌖◉⌕⧖⤳@▣✓⇢`
+**Disposition:** PARKED / HISTORICAL FORMULA FORENSICS. Do not continue the old smoothing derivation as current theory work. The active geometry-first continuation is SAT-MATH-003.
