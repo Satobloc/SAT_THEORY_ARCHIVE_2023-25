@@ -1,7 +1,11 @@
 # Archive Admin request file
-# STATUS: IDLE
-# Last completed request: BRAMWELL-WORKSPACE-INDEX-2026-12-11
+# REQUEST_ID: BRAMWELL-WORKSPACE-INDEX-REFRESH-2026-12-11
+# STATUS: REQUESTED
 #
-# Add bounded TASK blocks below when work is requested.
-# Successful runs automatically return this file to IDLE so unrelated
-# later commits cannot replay stale tasks.
+# Refresh the workspace index after adding the workflow example and Credenza pointer.
+TASK: INDEX_FOLDER
+TARGET: ..BRAMWELL_WORKSPACE
+MAX_DEPTH: 2
+MAX_ENTRIES: 500
+INCLUDE_CONTROL_FOLDERS: YES
+INCLUDE_GENERATED_INDEXES: YES
