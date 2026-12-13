@@ -6,6 +6,35 @@ Satobloc/SAT_THEORY_ARCHIVE_2023-25
 These notes document the practical GitHub access pathway established during testing, including the earlier public-web limitations, path-reconstruction workarounds, and the working GitHub connector + PDF extraction workflow.
 
 ============================================================
+0. Archive search: Mysearch default; Mersearch complementary
+============================================================
+
+For archive searches, use Mysearch by default. Mysearch and Mersearch are repository-resident search systems operated through the connected GitHub repository/Actions interface; do not look for standalone Mysearch/Mersearch tools in the tool list.
+
+Mysearch:
+- HsH workflow: .github/workflows/mysearch-nathan-direct.yml
+- Trigger: GitHub Actions workflow_dispatch through the connected GitHub workflow-trigger capability.
+- Inputs: a fresh immutable request ID beginning my-, the Mysearch Boolean query, and requester nathan_direct.
+- Searches Satobloc/HsH, Satobloc/SAT_THEORY_ARCHIVE_2023-25, and Satobloc/HSH_RESOURCES.
+- Durable output: HsH indexes/mysearch_requests/<request_id>/ (RUN_MANIFEST.json and compact SEARCH_RECEIPT.json/.md). Raw search-result files remain in temporary Actions storage; receipts are not exhaustive hit inventories.
+- Verify the exact run/attempt, job conclusion, three checkouts/source commits, request outputs, and independent readback. A trigger or queued run is not a completed search.
+
+Mersearch:
+- Use as an explicit or complementary route, or when Mysearch is unavailable/unsuitable.
+- Inspect all four HsH request lanes and prior request outputs before choosing a free lane. A commit to the selected request JSON file on HsH main triggers its path-filtered GitHub Actions workflow.
+- Verify request-commit/run binding and independently read back the manifest and both compact receipts. Receipts are bounded navigation summaries, not exhaustive hit inventories.
+
+Default corpus scope is all three repositories listed above. If one is unavailable, name it and report partial coverage. Inspect original passages after locating them and preserve exact path, ref/commit, author/speaker, date, and source status.
+
+Do not replace these systems with generic GitHub code search or manual one-repository scans merely because no standalone search tool is listed. Use those only as a disclosed fallback after checking the connector's workflow-trigger and repository-write operations; state the exact blocker and limits. Never label fallback results as Mysearch or Mersearch.
+
+Full instructions:
+- .[⚙️_AI_FILES]/ARCHIVE_SEARCH_QUICKSTART.md
+- https://github.com/Satobloc/HsH/blob/main/ONBOARDING/ARCHIVE_SEARCH_QUICKSTART.md
+- https://github.com/Satobloc/HsH/blob/main/WORKSPACES/COMMON/MERSEARCH_WORKER_START_HERE.md
+
+============================================================
+============================================================
 1. Prefer the GitHub connector when available
 ============================================================
 
