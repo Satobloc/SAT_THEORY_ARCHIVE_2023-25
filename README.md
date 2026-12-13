@@ -24,7 +24,7 @@
   
 <h1>  WELCOME TO THE GLASS SAUSAGE FACTORY</font><br></h1>
 =================================================================<br>
-  <p><strong>AI visitors:</strong> start with the welcome docs in the <code>AI</code> folder. Use <code>..findex.txt</code> if you cannot find them.</p>
+  <p><strong>AI / ChatGPT archive workers:</strong> begin with the <a href=".[⚙️_AI_FILES]/ARCHIVE_SEARCH_QUICKSTART.md"><strong>Archive Search Quickstart</strong></a> and <a href=".[⚙️_AI_FILES]/ORIENTATION.txt">AI Archive Orientation</a>. <strong>Use Mysearch by default</strong> for archive searches through the connected GitHub workflow-trigger route; use Mersearch as an explicit or complementary route through its request-lane triggers. Search all three permitted repositories together and verify workflow runs and receipts. Do not substitute generic GitHub search or manual one-repository browsing for these systems. See the <a href="https://github.com/Satobloc/HsH/blob/main/ONBOARDING/ARCHIVE_SEARCH_QUICKSTART.md">HsH search quickstart</a> for full instructions.</p>
   <section>
   <h2>Conversation-export dating utility</h2>
   <p>The auditable <a href="tools/date_conversation_exports.py">conversation date utility</a> prefixes ChatGPT exports with first and last message dates in Eastern time. It is dry-run by default, follows the active conversation branch, emits a manifest, and refuses filename collisions.</p>
