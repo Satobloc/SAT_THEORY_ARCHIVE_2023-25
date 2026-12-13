@@ -5,6 +5,19 @@ ORIENTATION
 
 Read this before project work.
 
+## Live capability check — documentation is not the runtime
+
+Archive documentation is maintained by many instances, sometimes with partial context, and can become stale, incomplete, or contradictory. Treat documents as navigation and evidence of intended design, not infallible descriptions of current capability.
+
+At the start of work, inspect the actual connected tool inventory, current repository/ref, live file contents, relevant code, workflow triggers, permissions, and nearby procedures. If a tool, capability, or route is visibly present, treat it as potentially usable: inspect its interface and try a bounded, non-destructive invocation in the form actually available. Do not conclude that something is unavailable solely because a document says so, a convenience action is missing, a previous session failed, or memory says it cannot be done.
+
+A prohibition blocks an attempt only when it is explicit, gives a reason, and is applicable to the current operation. Also stop when an attempt would risk source loss, privacy exposure, unauthorized access, or archive damage. Otherwise, try the available route; investigate failures from their actual observed response. A GET-only generic fetch wrapper does not make the whole GitHub connection read-only when separate write actions are available. A 401/403/409, missing wrapper, or failed endpoint establishes only what that specific attempt demonstrates—not universal unavailability of the tool, system, or all GitHub writes.
+
+Keep four things distinct: what documentation claims, what the live implementation exposes, what was actually attempted/observed, and what has been independently verified. Record exact tool/route, operation, response, and affected scope. Do not silently substitute another tool or task for the requested one.
+
+---
+
+
 Start here:
 1. README.md at repository root.
 2. .[⚙️_AI_FILES]/🪧_WAYFINDING.txt.
