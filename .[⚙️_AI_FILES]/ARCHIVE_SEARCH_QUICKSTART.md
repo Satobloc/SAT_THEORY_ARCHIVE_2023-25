@@ -1,48 +1,47 @@
-# Archive Search Quickstart — Mysearch and Mersearch
+## Mysearch dispatch — required route for direct Nathan work
 
-**Default: use Mysearch for archive searches.** Do not begin with GitHub code search, ordinary file search, the Conversation Viewer, or a manual one-repository scan when the task is an archive search. Mysearch and Mersearch are repository-resident search systems operated through the connected GitHub repository/Actions interface; they are not standalone search tools that must appear by name in a tool list.
+**Do not report that Mysearch is unavailable merely because the current connector's tool list has no action named `workflow_dispatch`.** That confuses a missing convenience wrapper with the actual authenticated GitHub API route. Mysearch is the required default for a ChatGPT session working directly with Nathan. Automated research workers use Mersearch unless Nathan directs otherwise.
 
-## Mysearch — default route
+Mysearch is implemented in HsH at `.github/workflows/mysearch-nathan-direct.yml`. Invoke it using the existing authenticated GitHub API access/credential. Do not create a new key, ask Nathan to paste one, or expose a credential in a prompt, log, document, or report.
 
-- Workflow: `.github/workflows/mysearch-nathan-direct.yml` in `Satobloc/HsH`.
-- Trigger: GitHub Actions `workflow_dispatch`, invoked through the connected GitHub workflow-trigger capability.
-- Inputs: fresh immutable request ID beginning `my-`, Mysearch Boolean query, requester `nathan_direct`.
-- Corpus: `Satobloc/HsH`, `Satobloc/SAT_THEORY_ARCHIVE_2023-25`, and `Satobloc/HSH_RESOURCES`.
-- Durable output: HsH `indexes/mysearch_requests/<request_id>/` with `RUN_MANIFEST.json`, `SEARCH_RECEIPT.json`, and `SEARCH_RECEIPT.md`.
-- Raw search-result files remain in temporary Actions storage; compact receipts are not exhaustive hit inventories.
+**Dispatch endpoint**
 
-Verify the exact workflow run and attempt, successful job conclusion, all three checkouts/source commits, request-scoped manifest and receipts, and independent readback. A workflow definition, accepted trigger, queued run, or successful checkout alone is not a completed search.
+```http
+POST https://api.github.com/repos/Satobloc/HsH/actions/workflows/mysearch-nathan-direct.yml/dispatches
+Accept: application/vnd.github+json
+Authorization: Bearer <existing configured GitHub API token>
+X-GitHub-Api-Version: 2022-11-28
+Content-Type: application/json
+```
 
-**Do not conclude Mysearch is unavailable because no standalone Mysearch tool appears in the tool list.** Use the GitHub connector's documented workflow-trigger path. Report the runtime state actually verified; CI validation and live runtime validation are separate.
+Request body:
 
-## Mersearch — alternate / complementary route
+```json
+{
+  "ref": "main",
+  "inputs": {
+    "request_id": "my-<fresh-unique-id>",
+    "query": "<Mysearch Boolean query>",
+    "requester": "nathan_direct"
+  }
+}
+```
 
-Use Mersearch when explicitly requested, when its stable-1.0 behavior is required, or when Mysearch is unavailable or unsuitable.
+The credential must already be authorized to dispatch Actions workflows in `Satobloc/HsH` (GitHub Actions write access). Use the existing configured API client or secret-backed request facility. The workflow's own `GITHUB_TOKEN` is runner-side and is not the caller credential for this initial dispatch.
 
-The connector-only route is a push-triggered request bridge in HsH. Inspect all four request files and their blob SHAs, prior request-scoped outputs, and matching runs before choosing a free lane. A commit to the selected request JSON path on HsH `main` triggers its path-filtered workflow:
+A connector exposing only GET for its generic `fetch` action is not itself the dispatch route. Use the established authenticated API access instead; do not conclude the system is unavailable from that wrapper's method limitation. If a particular session cannot reach the configured authenticated POST facility, record that as a session integration/access fault and recover the existing route. Do not silently substitute Mersearch or generic GitHub search.
 
-- Lane 1: `WORKSPACES/COMMON/MERSEARCH_REQUEST.json`
-- Lane 2: `WORKSPACES/COMMON/MERSEARCH_REQUEST_LANE_2.json`
-- Lane 3: `WORKSPACES/COMMON/MERSEARCH_REQUEST_LANE_3.json`
-- Lane 4: `WORKSPACES/COMMON/MERSEARCH_REQUEST_LANE_4.json`
+**Verify the actual execution:** obtain the workflow run ID and attempt; confirm the job completed successfully; read `indexes/mysearch_requests/<request_id>/RUN_MANIFEST.json`, `SEARCH_RECEIPT.json`, and `SEARCH_RECEIPT.md` from HsH main; verify the three source checkouts/commits and independent readback. CI passing, a successful API response, or a queued run alone is not a completed search. Raw hit files remain temporary; compact receipts are not exhaustive inventories.
 
-Never overwrite an occupied or unresolved lane. Verify the run against the request commit/head SHA and matching workflow, then independently read back the manifest and both compact receipts. Mersearch also searches the three repositories listed above. Its durable receipts are bounded navigation summaries, not exhaustive raw hit inventories.
+## Mersearch — automated-worker route
 
-## Search scope and source handling
+Automated research workers use Mersearch. Its connector-only route is the four-lane push-triggered request bridge in HsH. Inspect all four request files, blob SHAs, request-scoped outputs and matching workflow runs before selecting a lane. Commit a fresh request to a genuinely free lane's exact JSON path on HsH `main`; a branch or PR does not trigger the bridge. Verify the run against the request commit/head SHA and matching workflow, then independently read back the manifest and both compact receipts. Never overwrite occupied or unresolved lanes.
 
-Search all three repositories together by default:
-1. `Satobloc/SAT_THEORY_ARCHIVE_2023-25` — original SAT / GLASS history.
-2. `Satobloc/HsH` — current H(s)H work and conversation archive.
-3. `Satobloc/HSH_RESOURCES` — supporting literature, datasets, references and tools; not theory authority.
+## Shared scope
 
-Respect repository access and source classification. If one repository is unavailable, name it and label coverage partial. Search conceptually and historically: current term, older synonyms, descriptive phrases, alternate framing, neighboring concepts and likely dates. Inspect original passages after locating them; record repository, path, commit/ref, author/speaker, date and source status. An index hit or compact receipt is a pointer, not a substitute for the source.
+Both engines search all three repositories together by default:
+- `Satobloc/HsH`
+- `Satobloc/SAT_THEORY_ARCHIVE_2023-25`
+- `Satobloc/HSH_RESOURCES`
 
-## Fallback
-
-Generic GitHub search or manual retrieval is a disclosed fallback only when the documented Mysearch/Mersearch connector-trigger route genuinely cannot be operated after checking the connector action specifications and workflow instructions. State the exact blocker, actual scope and limitations. Never label fallback results as Mysearch or Mersearch.
-
-## HsH operating instructions
-
-- `WORKSPACES/COMMON/MYSEARCH_STATUS.md`
-- `WORKSPACES/COMMON/MYSEARCH_IMPLEMENTATION_PLAN.md`
-- `WORKSPACES/COMMON/MERSEARCH_WORKER_START_HERE.md`
+Inspect original passages after locating them. Treat compact receipts as navigation summaries, not exhaustive hit inventories.
