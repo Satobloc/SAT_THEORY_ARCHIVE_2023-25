@@ -6,7 +6,19 @@ Satobloc/SAT_THEORY_ARCHIVE_2023-25
 These notes document the practical GitHub access pathway established during testing, including the earlier public-web limitations, path-reconstruction workarounds, and the working GitHub connector + PDF extraction workflow.
 
 ============================================================
-0. Archive search: Mysearch for direct Nathan work; Mersearch for automated workers
+0. Live capability check — documentation is not the runtime
+============================================================
+
+Archive documentation is maintained by many instances, sometimes with partial context, and can become stale, incomplete, or contradictory. Treat it as navigation and evidence of intended design, not as infallible proof of current capability.
+
+At the start of work, inspect the actual connected tool inventory, current repository/ref, live file contents, relevant code, workflow triggers, permissions, and nearby procedures. If a tool, capability, or route is visibly present, inspect its interface and try a bounded, non-destructive invocation in the form actually available. Do not conclude that something is unavailable solely because a document says so, a convenience action is missing, a previous session failed, or memory says it cannot be done.
+
+A prohibition blocks an attempt only when it is explicit, gives a reason, and is applicable to the current operation. Also stop when an attempt would risk source loss, privacy exposure, unauthorized access, or archive damage. Otherwise, try the available route and investigate failures from their actual observed response. A GET-only generic fetch wrapper does not make the whole GitHub connection read-only when separate write actions are available. A 401/403/409, missing wrapper, or failed endpoint establishes only what that specific attempt demonstrates—not universal unavailability of the tool, system, or all GitHub writes.
+
+Keep documentation claims, live implementation, actual attempts/observations, and independently verified outcomes distinct. Record the exact tool/route, operation, response, and affected scope. Do not silently substitute another tool or task for the requested one.
+
+============================================================
+0.1 Archive search: Mysearch for direct Nathan work; Mersearch for automated workers
 ============================================================
 
 Do not infer that Mysearch is unavailable because a connector tool list lacks a named workflow-dispatch action. Mysearch is a working, repository-resident search system and is the required default for a ChatGPT session working directly with Nathan. Automated research workers use Mersearch unless Nathan directs otherwise.
