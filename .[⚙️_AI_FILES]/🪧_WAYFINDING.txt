@@ -46,3 +46,10 @@ Visitor request:
 If you substantially improve your understanding of this folder or the archive workflow, consider updating this wayfinding document for future users.
 
 Prefer improving signage over renaming historical files.
+## ARCHIVE SEARCH — DEFAULT TOOL AND TRIGGER ROUTES (2026-12-12)
+
+**Use Mysearch by default for archive searches.** Mysearch and Mersearch are operated through the connected GitHub repository/Actions interface; do not look for standalone Mysearch/Mersearch tools or substitute generic GitHub search.
+
+- **Mysearch:** invoke HsH workflow `.github/workflows/mysearch-nathan-direct.yml` through the GitHub connector's workflow-trigger capability (`workflow_dispatch`). Use a fresh `my-...` request ID, query and requester `nathan_direct`. It searches HsH, SAT_THEORY_ARCHIVE_2023-25 and HSH_RESOURCES. Verify run, attempt, job, manifest, receipts and independent readback. See HsH `ONBOARDING/ARCHIVE_SEARCH_QUICKSTART.md` and `WORKSPACES/COMMON/MYSEARCH_STATUS.md`.
+- **Mersearch:** use only as an explicit/appropriate alternate. Inspect all four HsH request lanes and prior outputs; a commit to a free lane's request JSON on HsH `main` triggers its path-filtered workflow. Verify request-commit/run binding and independently read back manifest plus compact receipts. See HsH `WORKSPACES/COMMON/MERSEARCH_WORKER_START_HERE.md`.
+- Search all three permitted repositories together by default. Compact receipts are not exhaustive raw hit inventories. If a repository or trigger route is unavailable, state the exact blocker and partial coverage. Generic GitHub/code/file search is a disclosed fallback, never a Mysearch/Mersearch run.
