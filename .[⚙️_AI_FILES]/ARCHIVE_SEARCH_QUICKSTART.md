@@ -33,7 +33,7 @@ A connector exposing only GET for its generic `fetch` action is not itself the d
 
 **Verify the actual execution:** obtain the workflow run ID and attempt; confirm the job completed successfully; read `indexes/mysearch_requests/<request_id>/RUN_MANIFEST.json`, `SEARCH_RECEIPT.json`, and `SEARCH_RECEIPT.md` from HsH main; verify the three source checkouts/commits and independent readback. CI passing, a successful API response, or a queued run alone is not a completed search. Raw hit files remain temporary; compact receipts are not exhaustive inventories.
 
-Implementation status note: the HsH Mysearch status/implementation records may retain historical statements that a particular GitHub connector lacked a dispatch action. Those statements do not invalidate the authenticated API route above. Use those records for CI/runtime evidence only; use this quickstart for the operational trigger procedure.
+Implementation status note: the HsH Mysearch status/implementation records may retain historical statements that a particular GitHub connector lacked a dispatch action. Those statements do not invalidate the authenticated API route above. Use those records for CI/runtime evidence only; use this quickstart for the operational trigger procedure. The HsH roaming card also has stale Mysearch routing language; until its signed-document update route is available, this archive quickstart is the controlling first-glance instruction for direct Nathan sessions.
 
 ## Mersearch — automated-worker route
 
