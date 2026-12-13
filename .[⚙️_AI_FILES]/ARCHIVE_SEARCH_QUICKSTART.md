@@ -33,6 +33,8 @@ A connector exposing only GET for its generic `fetch` action is not itself the d
 
 **Verify the actual execution:** obtain the workflow run ID and attempt; confirm the job completed successfully; read `indexes/mysearch_requests/<request_id>/RUN_MANIFEST.json`, `SEARCH_RECEIPT.json`, and `SEARCH_RECEIPT.md` from HsH main; verify the three source checkouts/commits and independent readback. CI passing, a successful API response, or a queued run alone is not a completed search. Raw hit files remain temporary; compact receipts are not exhaustive inventories.
 
+Implementation status note: the HsH Mysearch status/implementation records may retain historical statements that a particular GitHub connector lacked a dispatch action. Those statements do not invalidate the authenticated API route above. Use those records for CI/runtime evidence only; use this quickstart for the operational trigger procedure.
+
 ## Mersearch — automated-worker route
 
 Automated research workers use Mersearch. Its connector-only route is the four-lane push-triggered request bridge in HsH. Inspect all four request files, blob SHAs, request-scoped outputs and matching workflow runs before selecting a lane. Commit a fresh request to a genuinely free lane's exact JSON path on HsH `main`; a branch or PR does not trigger the bridge. Verify the run against the request commit/head SHA and matching workflow, then independently read back the manifest and both compact receipts. Never overwrite occupied or unresolved lanes.
