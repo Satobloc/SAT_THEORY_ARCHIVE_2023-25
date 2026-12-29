@@ -1,0 +1,210 @@
+# PRIORITY CONTINUITY — SAT/H(s)H RECONSTRUCTION
+**Date:** 2026-12-29  
+**Role:** Bramwell, working under Nathan's direction  
+**Status:** Preliminary first-pass archive reconstruction. This note is additive; it does not supersede prior continuity, source documents, or Nathan's 2026-12-29 synopsis.
+
+## 1. Governing direction and archive hierarchy
+
+Nathan's 2026-12-29 synopsis is the current instruction for this reconstruction. Work from the SAT archive as the active theory-document repository, with HsH conversations and NLM uploads as primary historical sources for reasoning, corrections, calculations, and provenance. Do not allow the cleanest, newest, or most polished document to win by presentation alone.
+
+- **Primary theory corpus:** `Satobloc/SAT_THEORY_ARCHIVE_2023-25` (SAT / GLASS).
+- **Development and conversation corpus:** `Satobloc/HsH`.
+- **External research quarry:** `Satobloc/HSH_RESOURCES`; outside material is not SAT authority.
+- **Future curated library:** `Satobloc/FACTORY_FLOOR`; not yet the place to relocate active theory work.
+- **Bramwell primary workspace:** `SAT_THEORY_ARCHIVE_2023-25/..BRAMWELL_WORKSPACE`.
+- **Bramwell secondary workspace:** `HsH/..BRAMWELL_WORKPLACE`; retain the primary/secondary relationship.
+- **Batch-workflow reference:** `KleineMcKnightMusic`; its hosted repository execution and two-touch request/pickup model is relevant infrastructure, not theory authority.
+
+Preserve false starts and competing branches. For each mathematical item, keep separate: direct user statement, sourced standard identity, assistant proposal, exact derivation, numerical implementation, calibration, holdout result, physical interpretation, and speculation. Do not silently promote a claim because a document labels it “final,” “proved,” or “zero deviation.”
+
+## 2. Current search status
+
+### Independent Mysearch
+
+The current HsH main-branch file `tools/mysearch/search_archive_content.py` (blob SHA `2e25ada68f1d7659a9ea121fabfbf62e4fcda8a3`) is a self-contained Python implementation. The inspected import block contains only standard-library modules; it is not a wrapper around Mersearch and does not import Mersearch code. This is a materially newer state than the December 10 continuity note, which accurately described an earlier dependent implementation but is now stale on this point.
+
+A full three-archive request was submitted by a dedicated YAML path-triggered workflow:
+- Request ID: `my-sat-reconstruction-20261229-01`
+- Workflow run: `52604582085`
+- Job: `162778906141`
+- Triggering commit: `558aa44e5cf7be318395466bf1c4d77e0569f973`
+- Query spans 4DHH/hyperhelical, UI, BYO and Particle Zoo Lagrangians, Blockwave, standalone/Unodrop, back halls, torqueing, star-shaped map, looping, Fractalscope/coarse graining, Three Spheres, Gendarme, Whirligig, Hagalaz, He-3, Kelvin, Velcro, Interbraid, and Electrogravity.
+- HsH, SAT, and HSH_RESOURCES checkouts succeeded. At last inspection, the search/index pass itself was still running; no completion count or result readback is claimed.
+
+Do not launch an overlapping Mysearch run until this request is read back. On completion inspect its manifest and compact receipts under `HsH/indexes/mysearch_requests/my-sat-reconstruction-20261229-01`. The workflow publishes compact receipts and provenance, not raw complete hit lists; use those as navigation into source material, not exhaustive proof.
+
+### Existing Mersearch trails
+
+Prior three-archive search batches are already available:
+- Dec 19: 4DHH source-first search (75 distinct paths).
+- Dec 19: standalone / Unodrop (found `SAT UNODROP.txt`).
+- Dec 23: 4DHH / Blockwave / Unit Cell source sieve (1,297 distinct paths).
+- Dec 26: BYO / Particle Zoo source recovery (525 distinct paths).
+
+These counts are search receipts, not validated theoretical findings. Four Mersearch request lanes already have extant requests; do not overwrite or repurpose them without verifying their actual completion and outputs.
+
+## 3. Recovered 4DHH kernel: what is presently concrete
+
+### Recursive superhelix family
+
+A user-selected “core equation pack” is preserved in `2026 MATH REVAMP TAKE 1.txt` (SAT blob SHA `399e194475ba55294202ea175b9f5d56f227c3c5`). The recovered recursive scalar harmonic construction is:
+
+`H_*(1,s)=f_1^*(s),quad H_*(k,s)=f_k^*(s)\prod_{j=1}^{k-1}H_*(j,s),quad f_k^*\in\{\sin,\cos\}`
+
+and the aggregate filament expression is:
+
+`X(s)=\sum_{k=1}^{N}R_k H_*(k,s).`
+
+The notation still needs typing: domain/range of each (f_k^*), meaning and type of (R_k), dimensions, phase/frequency parameters, admissible orders, and how this recursively generated curve is related to curvature, torsion, a frame, and the Minkowski input. The 2026 audit trail explicitly says the mapping from the recursive harmonic product to curvature/torsion invariants remains underspecified. Treat this as a recovered generator, not a completed dynamics or a closed Lagrangian.
+
+The same pack gives a particle-ensemble construction:
+
+`X_particles=\mathcal F[X_0,\mathcal R,\{\delta_i\}]
+=\bigoplus_i\mathcal R_i(X_0(\lambda+\delta_i)).`
+
+The meaning of the direct-sum operation, rotations, shifts, interactions, and closure conditions still require explicit definitions. Keep separate internal coil order, braid degree, strand count, and resolved constituent count.
+
+### Universal Indicatrix / TX kinematics
+
+The BYO Lagrangian source (`2026/SAT CORE — BYO LAGRANGIAN.txt`, SHA `47ee684888525d9d71a6dd701041685681f3dc49`) is explicit that UI/TX is a **trajectory/configuration generator**, not itself the physical Lagrangian:
+
+[
+y(\lambda)=r(\lambda)R(\lambda)x_0,qquad x_0\in S^3,quad R\in SO(4).
+]
+
+Set (n=Rx_0) and (Omega=R'R^{-1}\in\mathfrak{so}(4)). Then:
+
+[
+y'=r'n+r\Omega n,qquad |y'|^2=(r')^2+r^2|\Omega n|^2.
+]
+
+This is an exact kinematic identity. It is the angular velocity of the selected direction (n) that appears in the trajectory speed; it is not interchangeable with an unrestricted Frobenius norm of the full frame generator. The action/measure and physical selection of the (SO(4)) rotation planes remain open. Nor does an (SO(4)) kinematic construction by itself provide Lorentzian causal structure; preserve the distinction between this representation and the covariant Minkowski input map.
+
+### Do not use the namesake PDF as the kernel
+
+The archive's `4DHH LAGRANGIAN (nolat).pdf` is a generated multi-sector assembly/claim registry, not a clean lattice-free 4DHH kernel. The accompanying September audit and extracted text indicate retained HSUCV/lattice/Z3 and related claims despite the filename. Retain it as a historical artifact; do not use it as the foundational starting equation. The large `[[SAT26 TOOLBOX]]/SAT 2026 4DHH-UC BUILDOUT DEV.txt` is an 805 KB / 10,946-line mixed compilation, containing duplicated toy models, generated reports, and later Lagrangian restructures. It is a source quarry, not a canonical specification.
+
+## 4. Action, metric, and dynamical closure
+
+No complete, source-grounded SAT action is yet recovered. Several distinct candidates must not be merged by notation alone:
+
+1. A UI scale/rotation expression, which is a kinematic/geometric measure candidate, not yet a complete action with a justified measure.
+2. Older 4DHH/UC “master Lagrangians,” many of which import a manually tuned lattice, mass rules, (B), fixed phase values, or Z3.
+3. A later finite-core, shell-time trial family recorded in `SAT_HSH_SYNTHESIS_STATE.md` (SHA `a39106a1231555dbfd5091e488f5d4b771f4da48`):
+
+[
+S=\int d\tau\,ds\left[
+\frac{\mu}{2}|\partial_\tau X|^2
+-\frac{T}{2}|\partial_sX|^2
+-\frac{\kappa}{2}|\partial_s^2X|^2
+-U(X,\text{frame},\text{medium})
+\right],
+]
+
+with extra pair/contact terms and separate medium fields when required. This is a candidate family only; fields, dimensions, symmetries, constitutive terms, boundary data, frame variables, and clock/readout remain unclosed. Keep shell/observer evolution (	au) distinct from material/arclength (s).
+
+The corresponding fluctuation operator candidate is:
+
+[
+D(\omega,k)=-\omega^2M+k^2K+k^4B+M_0^2.
+]
+
+It is a place to test stability, dispersion, thresholds, and characteristic cones. The Lorentzian readout has not been derived; setting (K/M=c^2) by hand is a calibration/premise, not a derivation.
+
+**Metric obstruction:** a positive-semidefinite tangent covariance (langle v_\mu v_\nu\rangle), and its inverse when nonsingular, remain positive definite/semidefinite. That cannot alone yield a Lorentzian metric. Any map from the Minkowski input to an effective metric must explicitly identify the clock, signature, causal cone, resolver, and the principal-symbol/observation structure that produces them. The old covariance-inverse Lorentzian claim is quarantined pending a valid derivation.
+
+A fourth-order shape sub-action appears in generated notes, but its variables, dimensions, boundary conditions, physical interpretation, and stability sign must be audited before reuse. The 2026 cycle audit itself records an incomplete map from (H(k,\lambda)) to curvature/torsion and revokes premature “validated” labels.
+
+## 5. Working theory map from Nathan's current synopsis
+
+The following are the current hypotheses and mapping targets to recover and test, not claims of completed derivation:
+
+- **Input / method:** standard covariant physics mapped into 4D Minkowski worldline geometry; geometry is used to constrain what remains unknown. Geometry should be reconstructed from the accepted equations, not free-invented to match a desired sector.
+- **Core geometric structures:** worldline/filament and timesheet; a responsive medium is a permitted candidate, especially for EM, but its necessity must be tested rather than assumed. Block-universe constructions are methodological representations, not ontological commitments.
+- **Candidate sector maps:** QCD as coil-braiding; GR on the timesheet; spin as 4D spin/coiling; flavor as Zitterbewegung and/or twist/precession along the helical axis/plane; EM via timesheet or responsive-medium/Kelvin-vortex mechanics. These need distinct source lineage and explicit observables.
+- **Interaction split:** Electrogravity is the long-range filament–timesheet/medium response family; Interbraid is direct braid-on-braid or along-braid force. Strong confinement and residual strong are Interbraid candidates. Electromagnetism and electroweak/weak dynamics must be separated carefully rather than forcing one “Velcro” mechanism to carry both.
+- **Kelvin / Velcro:** Kelvin-vortex stirring is the current EM candidate; older Velcro/intermeshing material may still contain a weak/electroweak mechanism. The user has explicitly suggested splitting a former conflated mechanism rather than simply deleting it. Do not promote either without a common geometric and dynamical account.
+- **He-3 Holotype Atom:** a high-priority bridge between strand/braid structure and nuclear phenomenology. Older He-3 formalizations depend on HSUCV, fixed B, Z3, and a nine-filament construction; re-examine the source geometry and strand/braid accounting without inheriting those assumptions.
+- **H(s)H:** worldline-to-finite-worldtube transition; histories, finite cores, boundaries, and intersection/readout structures must be typed separately. ER/Kerr-like structures, Fermi exclusion through mutual infall, closed-string/pants correspondences, vacuum worldtubes orthogonal to the timesheet, and the Crullerverse/Klein-fabric cosmology are candidate developments, not closed results.
+- **New lattice question:** older hand-tuned unit-cell/HSUCV constructions and Z3 fusion gate are retired/quarantined unless they arise from the geometry. Nathan's 2026-12-29 synopsis now raises a *new emergent-lattice hypothesis* from the w-linear history/worldtube direction and 3D cobordism with the timesheet (possibly D4-like), linked to Three Spheres. This is an open geometry problem, not permission to restore old imposed lattice parameters or Z3.
+
+## 6. Solver family — distinct roles
+
+- **UI/TX:** active SAT geometric solver/component; scale/relative-frame configuration generator. Do not assign it a physical action or universal constants by name alone.
+- **Whirligig / Whirligig / Donut:** active SAT geometric comparison/transform solver. Its full mechanical operation, invariant, information preservation, decoding, and derivative/ODE-solver capability must be demonstrated on exact fixtures. The ReDonut rolling-sphere/no-slip/holonomy description contains assistant speculation and is not the locked solver definition.
+- **Three Spheres:** active SAT geometric solver and an excellent exact geometric test bed. The spherical backend demonstrates three equal (S^3) hypersurfaces in (\mathbb R^4), with centers at equilateral-triangle vertices, a common (S^1) carrier, and a collapse bifurcation at (d=\sqrt3R). Its status is exact geometry with numerical verification, not physical ontology.
+- **Gendarme Graticule:** current source-recovery and fidelity work. The 2D graticule is described as a cross-section of a toroidal construction, with two transverse axes/four quadrants and a central primary-circumference tangent doubling the sectors to eight. The map from the global torus to the local graticule remains incomplete. Recent HsH audits distinguish display coordinates from underlying calculation and flag assistant-origin involution/cancellation proposals.
+- **Hagalaz:** live integrating/composition operator over solver outputs, not simply another stand-alone solver. Its role is to compare compatible and conflicting outputs and carry the mappings between solver types. The common schema and exact operator sequence remain open.
+
+The file `SAT GEOMETRIC SOLVERS.txt` and the Hagalaz source in the primary Bramwell workspace are important starting references. Do not assign (B), (0.246), 24-cell, or Z3 as intrinsic solver properties.
+
+## 7. Method documents: retain the procedure, re-audit the payload
+
+- **One-file / standalone / Unodrop / full synthesis:** broadly equivalent whole-system reconstruction procedures, with different operationalizability. `A_STANDALONE_VERSION.txt` is particularly useful for separating known inputs, calibration, derivation, unknowns, and holdout predictions. Its embedded old master action/mass formulas are not automatically current.
+- **Back Halls:** corridor/branch/plateau exploration. Preserve the useful search for forks, dead ends, instability, non-transitive loops, and outlier routes. Many concrete neutrino-ladder numerical claims in this file are generated and require independent input/provenance review.
+- **Looping Protocol:** cross-sector loop testing and consistency propagation. The document's early claims about a (c_2) bridge, (G), particle scales, neutrinos, PPN, and EM are not established by the text itself; recover each equation from its action and compare with current standard physics before using it.
+- **Star-Shaped Derivation Map:** the intended route is sector observation → standard covariant equation → geometric mapping → core generator/action → return down into independent sectors, tracing every bridge and testing closed-loop discrepancies.
+- **Fractalscope / fractalcope and cross-scale coarse-graining:** treat as a resolution-control methodology, not an assertion that one formula has already been proven scale-invariant. Declare the microscopic configuration, coarse-graining operator, scale, effective fields, information loss/non-uniqueness, and readout at each step. The newer synthesis ledger explicitly disallows assuming a lossless BV pushforward.
+- **Constant/geometric torqueing:** use only when it means tracing a specific geometric mismatch through all dependent quantities. Do not use “torqueing” as parameter nudging or fit adjustment.
+
+## 8. Source map and current disposition
+
+| Source | Role in reconstruction | Current disposition |
+|---|---|---|
+| `2026 MATH REVAMP TAKE 1.txt` | User-selected May/June 2026 core equation pack and conversation context | High-value primary source; extract equations, separate author/provenance |
+| `2026/SAT CORE — BYO LAGRANGIAN.txt` | UI generator vs action distinction | High-value focused source |
+| `[[SAT26 TOOLBOX]]/SAT 2026 4DHH-UC BUILDOUT DEV.txt` | Large 4DHH development history | Quarry only; mixed generated/duplicated material |
+| `4DHH LAGRANGIAN (nolat).pdf` / auto-extract | Generated six-block assembly | Historical, not clean kernel; visual PDF inspection not yet performed |
+| `SAT_HSH_SYNTHESIS_STATE.md` | Current disciplined object/action/readout map | High-value current synthesis, not final ontology |
+| `INGESTION_LEDGER.md` | Provenance, contradictions, quarantine, source audit | High-value source ledger |
+| `SAT GEOMETRIC SOLVERS.txt` | Solver-family taxonomy | High-value architecture source |
+| `..BRAMWELL_WORKSPACE/BRAM_CONVOS/HAGALAZ.txt` | Solver integration | High-value active solver map |
+| `A_STANDALONE_VERSION.txt` | Whole-system operational procedure | Reusable method; old equations need review |
+| `THE_BACK_HALLS.txt`, `LOOPING_PROTOCOL.txt` | Corridor search and cross-sector loops | Method quarry; old quantitative bridge claims unverified |
+| `H(s)H HEAVY TOOLBOX.txt` | External mathematical/reference collection and generated material | Large mixed quarry; not a canonical theory file |
+| `SAT 2026 CORE — HELIUM STANDARD ATOM 2.txt` | He-3/nuclear model branch | Candidate source; older lattice/Z3/B dependencies must be stripped or rederived |
+| `Spherestest README.md`, `SPHERES2QC.txt` | Exact Three-Spheres geometry implementation | Executable mathematical fixture, no ontology claim |
+
+## 9. Visual inspection and calculation requirement
+
+Nathan's current requirement is that the **same exact equations and inputs** generate both the numerical output and the geometric rendering. Do not calculate one thing and separately draw an illustrative picture. Each important result should expose its exact source equations, parameter values, coordinate conventions, geometric rendering, and comparison observable. Visually inspect the actual rendered result for whether it depicts the intended identity and which information is hidden or distorted.
+
+The actual PDF binary for the namesake 4DHH Lagrangian has not yet been rendered and visually inspected; the current classification comes from its auto-extracted text and adjacent archive audit. Do not claim visual validation.
+
+## 10. Prioritized next work
+
+**P0 — recover the complete 4DHH construction**
+1. Finish reading the current three-archive Mysearch run and triage its receipts/source hits.
+2. Trace the core recursive generator and particle-ensemble operator back to the original conversations; type all variables, transformations, dimensions, phase conventions, and admissible operations.
+3. Identify the exact covariant Minkowski inputs and their worldline diagrams; explicitly map them into 4D geometry.
+4. Establish the exact connection among the recursive generator, UI/TX, frame data, curvature/torsion, and the timesheet.
+
+**P0 — establish a shared geometric calculation/render pipeline**
+1. Use one exact geometry source for equations, computation, and render.
+2. Begin with tractable 4D kinematic and Three-Spheres fixtures; compare analytic and numerical results.
+3. Build visual readout with coordinate keys and explicit projections. Inspect what the rendering actually represents.
+
+**P1 — close the dynamical and interaction structure**
+1. Derive, do not postulate, the action for worldline/timesheet mutual response; distinguish a responsive medium from the timesheet-only alternative.
+2. Resolve Lorentzian metric/signature and causal readout without covariance-inverse shortcuts.
+3. Reconstruct Electrogravity/Kelvin and Interbraid independently; then investigate the possible Velcro/weak-sector remainder.
+4. Revisit He-3 as a geometric holotype with no imposed lattice or Z3 gate.
+
+**P1 — translate SAT to H(s)H**
+1. Explicitly lift centerlines to finite-core worldtubes, with boundaries, frames, intersections, and resolving surfaces.
+2. Test Kerr/ER, Fermi/exchange, string-pants, orthogonal vacuum-worldtube, and Crullerverse hypotheses as distinct mapped constructions.
+3. Keep the black-hole/big-bang/dark-energy proposal in a separate cosmology hypothesis dossier until its geometry and observation map exist.
+
+**P2 — repository and execution infrastructure**
+1. Inventory the full indices and root-level files; design a secondary consolidated root-material folder without moving anything yet.
+2. Audit the two-touch batch approach in KleineMcKnightMusic before designing any new HsH batch infrastructure.
+3. Build Factory Floor as a curated library of vetted canonical documents, formalism references, and shared tools only after the source map and statuses are stable.
+
+## 11. Immediate safeguards
+
+- Do not overwrite prior Bramwell continuity, old theory documents, or pending Mersearch lanes.
+- Do not treat generated summaries as higher authority than their source conversations.
+- Do not silently reintroduce the manually tuned lattice, Z3 gate, fixed B/phase snaps, or old mass formulas.
+- Do not erase the newly proposed emergent-lattice possibility; test it separately from its historical imposed versions.
+- Do not call an equation a derivation until it follows from the declared geometry/action and survives an independent check.
+- Keep theory reconstruction separate from archive-engineering and repository reorganization.
