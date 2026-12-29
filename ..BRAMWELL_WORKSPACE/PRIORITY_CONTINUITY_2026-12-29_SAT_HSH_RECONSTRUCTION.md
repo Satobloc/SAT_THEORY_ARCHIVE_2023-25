@@ -232,3 +232,45 @@ For the mathematical reconstruction, keep translational displacement/Burgers-vec
 ### Provenance guard
 
 The October 22 source also contains direct user statements about spin as spin, flavor as precession in bosonic/photonic/neutrino configurations, Kelvin-vortex-type mechanics, and uncertainty over whether responsive-medium solitons and filament excitations are distinct or equivalent. These statements are important antecedents to the December 29 synopsis; keep the unresolved equivalence questions visible rather than flattening them into one asserted mechanism.
+
+
+## 13. Particle Zoo source audit and governing user corrections
+
+### Particle Zoo Lagrangian: valuable geometry, mixed provenance, not a final action
+
+The source `_AUTO_EXTRACTED_TEXT/SAT PARTICLE ZOO LAGRANGIAN (nolattice).txt` (extracted from the 114-page PDF; text SHA `d3ba17b60d87c379618c2ad8cb1a9188bb2e9db9`) begins with an explicit **TENTATIVE** status. Its own front matter states that informal/casual source language is generally Nathan's dialogue while much of the formal exposition is LLM-written, and that the material collects sessions under differing assumptions and methods. That makes it a high-value geometry and provenance source, not a uniform authored specification.
+
+What it usefully contains:
+- A concrete (X(s)=(x,y,z,w)) parametrization of a filament as a nested 4D superhelix, including amplitudes, winding numbers, phases, and cross-plane modulation.
+- Six elementary coordinate-plane rotations in (SO(4)): (xy,xz,xw,yz,yw,zw).
+- A generic action *slot* (S[X]=\int F(X,X',X'',\ldots)\,ds), with tension, bending, twist, and linking suggested as possible contributions. This is not itself a defined, dimensionally complete action.
+- Particle-ensemble and particle-class constructions: persistent single coils, braided quark families, Borromean baryon proposals, Hopf-linked meson proposals, and a distinct “parasitic” excitation class.
+- A candidate Lagrangian skeleton with a filament kinetic term, pair/triple braid interactions, and a timesheet/timewave coupling:
+  [
+  \mathcal L_{SAT}=\sum_i\mathcal L_{\mathrm{filament},i}
+  +\sum_{i<j}\mathcal L_{\mathrm{interaction},ij}
+  +\sum_i\mathcal L_{\mathrm{timewave},i},
+  ]
+  [
+  \mathcal L_{\mathrm{filament},i}=\frac12m_i|dX_i/d\lambda|^2,quad
+  V_{ij}=k_{ij}f_{\mathrm{braid}}(X_i,X_j)g_\theta(\theta_{4,i},\theta_{4,j}),
+  quad
+  \mathcal L_{\mathrm{timewave},i}=\alpha_i(\dot X_i\cdot\hat T)^2.
+  ]
+  These are scaffolding, not a closed action: the measure, parameter type, metric/signature, constraints, units, coupling derivations, and field variables are incomplete. The mass coefficient (m_i) is also already present as an input, so the displayed kinetic term does not derive mass.
+
+Important mismatch: despite the filename “nolattice,” the PDF explicitly proceeds to a 24-cell/lattice embedding and later invokes lattice-dependent constructions. The label is not evidence that the contents are free of lattice assumptions.
+
+The Particle Zoo text describes neutrinos and photons as “True Bosons” and uses a “parasitic” excitation picture. Preserve that as a model-specific classification proposal, but do not silently equate it with Standard Model spin/statistics or particle ontology. The current synopsis is more open: neutrino behavior may be a responsive-medium soliton or an alternative angular view/filament excitation; the distinction remains unresolved. Likewise, the old single “Velcro” mechanism is used for both EM and weak interactions in this document. The December 29 synopsis instead asks us to separate Kelvin-vortex EM from a possible Velcro electroweak/weak remainder. That is a genuine version change to test, not an edit to make retroactively inside the old source.
+
+A nearby He-3 “Standard Atom” packet is likewise an old candidate, not a clean holotype derivation. It asserts a nine-filament/three-Borromean-triplet picture but imports HSUCV, (Q=9), fixed (B=3/(4\pi)), a Z3 cap, (270^\circ) phase locking, and other now-quarantined assumptions. Rebuild its strand accounting and observables from the primitive construction before retaining any of those details.
+
+### Explicit Nathan controls against mathematical patching
+
+The user-authored passage in `H(s)H Dev +/HsH ARCHITECTING.txt` (same file SHA `e24d6a7fc80d6193282690e9d8124f2dab171918`, around lines 276–300) is a controlling historical correction:
+- (0.5), (270^\circ) CP phase, neutrino (\theta_4=90^\circ), and photon (\theta_4=0^\circ) were conventions/placeholders, not derived values.
+- Do not include a lattice or Z3 fusion gate unless the geometry forces it.
+- Treat braid smoothing, collective attenuation, elastic modulus, holonomy bridge, and similar correction mechanisms skeptically. They may be physical properties, but must not be inserted to repair a mismatch. First recheck the mathematics; if independent calculations force a common omitted factor, compare alternatives and vet it across independent problems and use cases.
+- Avoid self-validating project catchphrases (“fail-rigid,” “geometric corner,” “projective resistance,” “topological filter,” etc.) when they substitute for the actual reasoning. Use standard physical and mathematical language, state exactly what was calculated, and distinguish a translation of known physics from a genuinely novel result.
+
+This passage agrees with the December 9 Bramwell training baseline and the December 29 synopsis. It should govern treatment of old particle/action packets even where their formal prose sounds more certain.
