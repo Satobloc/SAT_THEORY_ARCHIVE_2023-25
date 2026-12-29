@@ -274,3 +274,47 @@ The user-authored passage in `H(s)H Dev +/HsH ARCHITECTING.txt` (same file SHA `
 - Avoid self-validating project catchphrases (“fail-rigid,” “geometric corner,” “projective resistance,” “topological filter,” etc.) when they substitute for the actual reasoning. Use standard physical and mathematical language, state exactly what was calculated, and distinguish a translation of known physics from a genuinely novel result.
 
 This passage agrees with the December 9 Bramwell training baseline and the December 29 synopsis. It should govern treatment of old particle/action packets even where their formal prose sounds more certain.
+
+
+## 14. FIE/RMS foundations and the controlling geometry-first procedure
+
+### FIE: foundational ancestry, not a frozen current mechanism list
+
+The original **The Fundamental Intuitions of SAT** is in `DEV CONVERSATION/FUNDAMENTAL INTUITIONS.txt` (SAT blob `0318d803fc4bb948d781d1aa0d9257dc2bcead77`). Its front annotation is explicitly Nathan's, dated 19 September 2026: the original intuitions remain the core bedrock in general terms, have been extended but not superseded, and H(s)H should fulfill their spirit while resting on SAT and CODATA. The compact source's 0th–2nd intuitions are the worldline/filament picture, a propagating time-surface wavefront, and the perceived particle as their intersection. Its four pillars then require preserving successful Standard Model structure; reciprocal filament–wavefront energy/momentum interaction; reciprocal backreaction and timesheet curvature; and intersectional helical structure as a possible way to map particle properties. Its standard-model, GR and QM import propositions express a preservation rule unless evidence or internal theory forces change.
+
+The extended six-page version, **THE FUNDAMENTAL INTUITIONS — EXTENDED**, is dated 2 February 2025 and updated 26 February 2026. Its extracted text is `_AUTO_EXTRACTED_TEXT/THE FUNDAMENTAL INTUITIONS — EXTENDED.txt` (SHA `9b94093053f28be8bf64ee227d3382d2296f63ea`; source extraction says six pages, PyMuPDF, no OCR). A second extracted file, `THE FUNDAMENTAL INTUITIONS — EXTENDED 2.txt`, is a duplicate presentation and not independent evidence. A December 27 HsH rereview recorded all six extracted pages read, but did not visually inspect the original PDF pages or recompute the original PDF hash.
+
+The extended FIE preserves the same foundation but adds useful candidate constraints:
+- The 7th intuition considers forces and interactions extending along the 4D filament history in both temporal directions (“backbleed”), with a proposed geometric self-limitation against causal violation.
+- The 9th intuition proposes (\theta_4) as a contributor to mass; it supplies no quantitative mass law.
+- Proposition D proposes bosonic behavior as force transfer/rippling across a filament network.
+- Proposition E proposes an aligned vacuum-filament lattice and near-zero intersection angle. This is historical source content, **not** a current assumed lattice. Nathan's December 29 emergent-lattice thought must be tested independently from this older imposed-lattice proposal.
+- Proposition G distinguishes external forces affecting a worldline vector from internal forces represented as superimposed helical oscillations.
+- Extensions A–E explore coordinated bosonic timesheet waves, a common wave-equation picture, string-like traces, holonomy-associated quantization, and photon/neutrino single-coil/vacuum-filament readings. These retain candidate/speculative status. In particular, don't retroactively attribute the older holonomy wording to Nathan's distinct Pythagorean-comma insight, which he explicitly corrected to teleparallel transport in the October 22 source.
+
+**Current reconciliation:** FIE remains a conceptual ancestor and constraint on the aim of SAT/H(s)H, but its specific lattice, raw angle-to-mass, string-theory, photon/neutrino, and backbleed mechanisms are not automatically live. Current source controls retain positive-definite Euclidean four-dimensional geometry ((++++)) as the operative construction-side convention and prohibit an assumed background lattice/Z3 gate. Keep the separate requirement from the December 29 synopsis to use covariant Minkowski/worldline diagrams as empirical input maps. Do not collapse the metric of the standard-physics input representation, the construction geometry, and the physical ontology into one unexamined statement.
+
+### RMS: epistemic discipline, not a SAT physical primitive
+
+RMS means **Radical Meta-Skepticism**. The SAT archive's `RMS (Radical Meta-Skepticism).txt` (SHA `5f1ff79903f524242c0e2ed150f89e317780b6e9`) presents an Equivalence Principle for propositions sharing the same evidence and having no predictive distinction; it distinguishes what is currently unknown from propositions framed as unknowable; and it describes a personal, adaptable taxonomy of perceptual fields using dimensions such as clarity, granularity, coherence, and control.
+
+Do not turn the Equivalence Principle into an unsupported theorem that observationally equivalent models are metaphysically identical or “equally true.” The companion `RMS_CRITIQUE_AND_RESPONSE.txt` (SHA `4a87c7f47f7b024598ba64d68f1ec248407947d1`) explicitly records the objection that observational equivalence need not settle truth or unobserved differences. More importantly, the correction document `CORRECTION TO RMS CRITIQUE .txt` (SHA `f77dd3d360d8f0357e36e671ae04c4bf04972281`) states a stronger current operational position: SAT/H(s)H is ontologically agnostic in the RMS sense; it does not claim access to reality-in-itself. It is pragmatically committed to empirically constrained 4D maps isomorphic to direct observables and to the strongest geometrically admissible interpretations of indirectly inferred phenomena.
+
+RMS therefore constrains what we may claim from a model; it is not another field, force, worldtube, or primitive in SAT. It also cautions against confusing an accurate representation of observations with a demonstrated ontology.
+
+### Geometry-first map → examine → identify
+
+The controlling protocol is stated in the user-correction material and expanded in the HsH Primary Operational Guideline (2026-11-08, clarified 2026-12-12). Preserve it in this order:
+
+1. **Choose a real, characterized system** that actually contains the phenomenon being examined. The minimal system is the simplest standard-science system that contains that phenomenon; it need not be one isolated particle. A force may require an interacting pair or larger system.
+2. **Map all known features using accepted physics and covariant equations** into the agreed four-dimensional diagram. Retain the full standard-variable mapping, coordinates, measured values, uncertainty, and provenance. This empirical map can be incomplete, but its mapped known behavior should not be made wrong by an interpretive guess.
+3. **Temporarily purge or bracket standard physical labels for the geometric-inspection phase**, without losing traceability to the original variables and measurements. Inspect the mapped topology, worldline/worldtube arrangement, timesheet relations, intersections, deformations, and invariant differences directly.
+4. **Do not guess a geometric identity first.** A candidate can enter only when the mapped geometry presents a difference, invariant, constraint, failure, or necessity. A name, analogy, familiar form, or attractive mechanism is not evidence.
+5. **If the map yields no candidate, record a null result or open question and move on.** Do not import an unsupported mechanism to fill the gap.
+6. **Constrain candidates against all known sectors and prior geometrical commitments**, ordered from least disruptive to more extensive extensions. If responsive-medium dynamics are needed, test them against the timesheet-only version rather than assuming their necessity in advance.
+7. **Reintroduce the standard variables and calculate the candidate's return map.** It must recover the benchmark quantitatively, with dimensions, uncertainty, boundary conditions and the appropriate observables. Only then compare holdout predictions and cross-sector implications.
+8. **Propagate corrections through the connected derivation map.** Do not independently tune one sector or discard a failed spoke while leaving dependent results untouched.
+
+The November 8 guideline also gives a model-selection preference for human-graspable geometry, while explicitly distinguishing intelligibility from empirical adequacy. Treat that as a methodological preference, not evidence. It describes worldtube/filament and timesheet as the minimal starting structures, with a responsive medium as a provisionally useful third-structure candidate whose necessity or reducibility must be tested. That is compatible with the December 29 synopsis allowing a responsive medium where it works better, especially for EM, but it does not license adding further primitives.
+
+**Immediate correction to this Bramwell reconstruction:** some earlier language in this note says “candidate interpretation” and describes sector maps as working hypotheses. Those labels remain useful for cataloguing existing proposals, but the *method for generating new candidates* must follow the above map-first rule. The archive reconstruction must distinguish the source's historical proposal from what an empirically built 4D map independently forces.
