@@ -12,6 +12,9 @@ A Lean result establishes only the encoded proposition under its hypotheses; it 
 
 **Primary target:** recover the original “Fractally-Nested nth-Order Four-Dimensional Superhelical Curve Equation with Nonlinear Scaling.”
 
+
+**Auxiliary equation finds (neutral/provenance register):** [SAT / H(s)H Auxiliary Equation Register](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/..BRAMWELL_WORKSPACE/SAT_HSH_AUXILIARY_EQUATION_REGISTER_2026-12-30.md). This is a separate, non-selective holding file for useful equations not currently chosen as construction foundations; it preserves source/date/version/form/sector/provenance and caveats without promoting them into the primary ledger.
+
 The exact canonical equation has not yet been recovered. Do not substitute the recursive product generator merely because it is mathematically related.
 
 Historical description:
