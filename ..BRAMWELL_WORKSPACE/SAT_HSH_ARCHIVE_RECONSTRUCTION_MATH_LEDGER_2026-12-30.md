@@ -76,7 +76,7 @@ Candidate dimensionless descriptors: kappa R, tau R, r_tube/R, L_internal/R. The
 ## IV. Whirligig / torus-sphere construction and elastic response
 
 ### A. Historical mechanical geometry
-Source: *Mathematical Tool Exploration*, Jul 2026; *Reboot Geometry Project*, Nov 2–6 2026; original SAT source leads include `HsH-SAT Roundup 3/THE_WHirLIGIG.txt`, `4DHH Lagrangian`, and `FINDING THE DONUT`. Nathan corrected the assistant's generic rotation/torus-flow interpretation. Described geometry:
+Source: *Mathematical Tool Exploration*, Jul 2026; *Reboot Geometry Project*, Nov 2–6 2026; original SAT source leads include `HsH-SAT Roundup 3/THE_WHIRLIGIG.txt`, `4DHH Lagrangian`, and `FINDING THE DONUT`. Nathan corrected the assistant's generic rotation/torus-flow interpretation. Described geometry:
 - Torus with sphere in central opening; circular contact coincident with torus inner circumference and sphere equator.
 - Second torus with embedded sphere in its tube; smaller perpendicular contact circle and angular locator.
 - Later Whirligig/UI research explores 4D two-frequency curves and constrained geometric response. Do not conflate this with the earlier browser-based rolling mechanism or the 3D Donut toy.
