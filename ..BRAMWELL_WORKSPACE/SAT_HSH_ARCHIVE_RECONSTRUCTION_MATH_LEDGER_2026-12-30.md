@@ -431,3 +431,12 @@ This is a historical construction sketch, not a recovered formal UI equation. It
 
 **OPEN:** exact spaces and maps; curve domains and closure; shared-anchor condition; vector transport; connection/holonomy definition; torus/sphere embedding; whether the output curve preserves enough information to constitute a derivation rather than a visualization.
 
+
+
+## XXI. Historical source warning — *4DHH Lagrangian* and Whirligig roundup
+
+**4DHH source:** `_AUTO_EXTRACTED_TEXT/4DHH LAGRANGIAN (nolat).txt`; source PDF SHA-256 `8443a85e8a4117422565745b848bd32764f0059e8fbedb9b73107b34e02a3923`; 21 pages; extracted text blob `24d202bdbc79f3c0d83cfd8a9db584479eed5444`.
+
+This is an important historical foundation document, but its specific 2026 formulation contains assumptions now retired or under conflict: HSUCV/FCC filament lattice as a fixed background, SU(2)-valued root field and asserted gravity–gauge “isomorphism lock,” (Z_3)/Borromean fusion gate, (Q\le3) lock, fixed projection/obscuration constants, Lorentzian (sqrt{-g}) action notation, and asserted numerical/physical closures. Preserve it as source history; do not import these features into the current native (++++) construction unless independently recovered as emergent consequences. The continuous 4DHH/worldline and Lagrangian program remains relevant; the retired lattice/gate package does not thereby become foundational.
+
+**Whirligig roundup source:** `HsH-SAT Roundup 3/THE_WHIRLIGIG.txt`, blob `e244a2187ab3fbf0d55ddeffa71aa3e4cbc97057`, 76,578 characters. Its opening includes assistant-authored formulations and a historical single-frequency consistency argument that drives the radial penalty coefficient negative. Do not treat that argument as Nathan-authored or as the current Whirligig action. The later 8 Oct 2026 sandbox draft replaces the under-specified construction with a fixed-target functional, states (lambda_s\ge0), derives the exact Euler–Lagrange equation, and tests a two-frequency orbit through inverse forcing and the linearized sideband problem. Keep the older roundup as a versioned source trail; resolve any formula conflict by tracing the exact dated primary passage, not by merging expressions.
