@@ -398,3 +398,36 @@ Nathan explicitly distinguishes SAT's native four-spacelike-dimensional geometry
 
 **OPEN:** explicit map from standard covariant physics into the native (++++) representation; line/sheet mutual-curvature equations; admissible deformation classes; empirical discrimination between equivalent representations; primary historical source comparison.
 
+
+
+## XX. Historical geometry and mass-sector notes — *Finding the Donut*
+
+**Source:** `_AUTO_EXTRACTED_TEXT/FINDING THE DONUT (nolat).txt`; source PDF SHA-256 `63b884c150954cd0f4eee5de55aef9db0c2c54d24fb7e972d61e26cae91a5dae`; 27 pages; extracted text blob `a788b5cc415f90de2d0382d3596ef07d68604687`. The document identifies itself as “Nathan McKnight on coarse graining, the Whirligig, braid smoothing, and more.” Its statements below are preserved as historical user-authored theory notes, not as validated calculations.
+
+### A. Coarse-graining rule
+Coarse-graining is allowed as a scale-dependent simplification, but must be explicitly identified and checked against the full calculation; it must never replace the full calculation during an audit. When crossing into a new scale regime, sample nearby cases (the source's example is the light-nucleus/isotope neighborhood) to detect low-strand-count and scale-transition failures.
+
+### B. Mass / angle / timesheet relation
+The source describes mass as emergent and identifies (	heta_4) as its closest geometric proxy: the angle of the helix tangent relative to the timesheet, composed with the gross orientation/rate of movement. It gives the mnemonic “worldline angle = timesheet motion ≈ mass,” while explicitly warning that the interaction is more complicated than a single angle. Individual coil orientation and the tilt of the helix's long axis both contribute. Heat is tentatively associated with small-scale filament oscillations.
+
+**Status SOURCE / HISTORICAL HYPOTHESIS / OPEN:** no operational formula for (	heta_4), mass, or the composite orientation is supplied in this document. Do not substitute (	heta_4) directly for mass or treat the mnemonic as a derived law.
+
+### C. Braid smoothing and low-strand-count tests
+Braid smoothing is described geometrically: a tighter braid presents less active surface to interact with the timesheet. The source proposes comparing systems with equal nucleon count (e.g. He-3 versus Li-3) and neighboring isotope sequences as internal checks on the predicted geometric interaction and mass scaling. It also acknowledges that proton/neutron differences are not yet accounted for precisely.
+
+**Status SOURCE / OPEN:** a qualitative mechanism and proposed comparison program, not a completed mass equation. The document specifically calls for full calculations of neutron, proton, hydrogen/deuterium/tritium, helium, lithium, and meson cases, with failures used diagnostically rather than hidden by coarse-graining.
+
+### D. Lagrangian + Universal Indicatrix as complementary representations
+Nathan says the preferred presentation may be “the Lagrangian plus the UI,” rather than forcing everything into one expression. Equivalent descriptions are considered useful when they preserve the same behavior while making different derivation paths easier to inspect. The particle worldline is treated as a composite path representing the total action of forces on the particle; where a particle path is unavailable, use a path geometrically mappable to one under stated constraints.
+
+The notes propose mutual descriptions in which the timesheet deforms under filament resistance, filaments deform under timesheet action, or a wavefront of filament vibrations replaces one of those descriptions. These are presented as potentially equivalent mappings, not distinct established ontologies. The source says “always both” when describing the mutual filament/timesheet interaction, while retaining alternative representational choices.
+
+**OPEN:** explicit equivalence maps; action-to-UI coupling; normal-force/tension law; time-surface forcing; a precise dynamic construction; derivation of all sector equations from the common action/geometry.
+
+### E. UI / two-curve derivation sketch
+The source describes a Universal Indicatrix construction using two closed or bounded equation-curves projected onto separate spherical surfaces, with a shared intersection/anchor and a connecting tangent/vector or crossbar. The moving vector follows one curve and then the other; its continuous projection is intended to encode an information-preserving derivation path between the two equations. A later Donut toy adds toroidal embedding, a movable crossbar, and a Lissajous-like output trace.
+
+This is a historical construction sketch, not a recovered formal UI equation. It explicitly remains a 3D toy in the late description. The source discusses preserving tangent continuity and holonomy at a crossover, but its own geometry changes during exploration; do not merge the successive variants into one definitive construction.
+
+**OPEN:** exact spaces and maps; curve domains and closure; shared-anchor condition; vector transport; connection/holonomy definition; torus/sphere embedding; whether the output curve preserves enough information to constitute a derivation rather than a visualization.
+
