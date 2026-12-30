@@ -73,13 +73,86 @@ Candidate dimensionless descriptors: kappa R, tau R, r_tube/R, L_internal/R. The
 
 **Geometry-first benchmark methodology:** characterize standard-physics helical systems across scales; prioritize matched minimal pairs differing by one interaction; catalogue interactions acting independently, reinforcing, or counteracting. Then remove force labels and compare geometry directly. This is methodology, not an equation.
 
-## IV. Whirligig / torus-sphere construction
+## IV. Whirligig / torus-sphere construction and elastic response
 
-Source: *Mathematical Tool Exploration*, Jul 2026. Nathan corrected the assistant's generic rotation/torus-flow interpretation. Described geometry:
+### A. Historical mechanical geometry
+Source: *Mathematical Tool Exploration*, Jul 2026; *Reboot Geometry Project*, Nov 2–6 2026; original SAT source leads include `HsH-SAT Roundup 3/THE_WHirLIGIG.txt`, `4DHH Lagrangian`, and `FINDING THE DONUT`. Nathan corrected the assistant's generic rotation/torus-flow interpretation. Described geometry:
 - Torus with sphere in central opening; circular contact coincident with torus inner circumference and sphere equator.
 - Second torus with embedded sphere in its tube; smaller perpendicular contact circle and angular locator.
+- Later Whirligig/UI research explores 4D two-frequency curves and constrained geometric response. Do not conflate this with the earlier browser-based rolling mechanism or the 3D Donut toy.
+- The November conversation explicitly says the Whirligig is a way to investigate information-preserving derivation paths, not merely to generate a visually attractive composite curve or force a unique answer.
 
-**OPEN:** original source; exact contact geometry; transformation between configurations; quarter-turn holonomy; relation to Hagalaz and Universal Indicatrix.
+**OPEN:** exact original mechanical contact geometry; transformation between configurations; quarter-turn holonomy; relation to Hagalaz and Universal Indicatrix; which historical versions remain current.
+
+### B. Whirligig Clifford-torus elastic functional — strongest current explicit worked candidate for this sector
+**Source:** `Satobloc/HsH/WORKSPACES/COMMON/SANDBOXED_PAPERS/WHIRLIGIG_CLIFFORD_TORUS_ELASTIC_BACK_HALLWAY_2026-10-08.md`, blob `35c22ad1b18be0ab63735942c8807b1804582b83`; historical SAT source routes listed in that draft. Version context: SAT-2026-PRE-HsH / H(s)H translation experiment; not a foundational theory equation or validated physical model.
+
+For periodic (H,G:S^1\to\mathbb R^4), fixed (G), (kappa,k>0), (lambda_s\ge0):
+[
+J[H;G]=\int_0^{2\pi}\left[\frac\kappa2|H''|^2+\frac{\lambda_s}{2}(|H|^2-R^2)^2+\frac{k}{2}|H-G|^2\right]ds.
+]
+[
+\kappa H^{(4)}+2\lambda_s(|H|^2-R^2)H+k(H-G)=0.
+]
+The fixed-radius two-frequency orbit is
+[
+H(s)=(a\cos ms,a\sin ms,b\cos ns,b\sin ns),\quad a^2+b^2=R^2,
+]
+with integer (m,n). The orbit is a fixed-radius special case of the Universal Indicatrix, not a replacement for the broader expansion program.
+
+**Theorem A — geometric defect**
+[
+R^2|H''|^2-|H'|^4=a^2b^2(m^2-n^2)^2\ge0.
+]
+It vanishes when (|m|=|n|) or one circle collapses. This is a parameter-dependent geodesic-curvature proxy for the declared angular parameter, not an unparameterized curvature invariant and not a topological invariant.
+
+**Theorem B — exact inverse forcing and local stability**
+[
+G_*(s)=H(s)+\frac\kappa{k}H^{(4)}(s).
+]
+This makes (H) an exact stationary curve because (|H|^2=R^2) removes the radial-penalty force. The second variation is
+[
+\delta^2J=\int_0^{2\pi}[\kappa|\eta''|^2+k|\eta|^2+4\lambda_s(H\cdot\eta)^2]ds>0
+]
+for nonzero periodic (eta). This establishes a strict local minimum under the stated conditions, not global minimization. Since (G_*) is designed from (H), this is a constructed fixture, not an independent prediction. Setting (G=H) does not make a nonconstant two-frequency orbit stationary automatically.
+
+**Theorem C — restricted Euler–Bernoulli/Winkler operator correspondence**
+For a standard beam on a Winkler foundation,
+[
+EIw_{xxxx}+K(w-g)=0,\
+\frac{w_j}{g_j}=\frac{1}{1+\alpha j^4},\
+\alpha=\frac{EI}{K}\left(\frac{2\pi}{L}\right)^4.
+]
+On the shell-satisfying UI orbit, each coordinate has the same restricted transfer form with (alpha=\kappa/k). This is not equivalence of the full nonlinear Whirligig functional to a beam for arbitrary off-sphere curves and is not a GR–QM isomorphism. A held-out mode test can falsify the correspondence if one mode calibrates (alpha) and another fails.
+
+**Theorem D — group representation**
+For (z_1=(a/R)e^{ims}), (z_2=(b/R)e^{ins}),
+[
+U=\begin{pmatrix}z_1&-\overline{z_2}\\z_2&\overline{z_1}\end{pmatrix}\in SU(2),\qquad
+|H''|^2=\frac{R^2}{2}\operatorname{Tr}(U''^\dagger U'').
+]
+The relevant group identities are (S^3\cong SU(2)) and (\operatorname{Spin}(4)\cong SU(2)_L\times SU(2)_R). Do not conflate this representation with SU(4), a Berry/Wilczek–Zee connection, or a braid-group representation.
+
+**v0.2 — half-turn equivariance and Fourier selection**
+Linearizing about (H_0) with (H=H_0+h), target perturbation (f=\delta G):
+[
+[\kappa D_s^4+kI+4\lambda_sH_0(s)H_0(s)^T]h=kf.
+]
+For (m) even, (n) odd, (P=\mathrm{diag}(1,1,-1,-1)), and ((Th)(s)=Ph(s+\pi)), the operator commutes with (T). With (f(s)=\cos(s)e_1), (Tf=-f); uniqueness gives (Th=-h). Therefore the first rotational plane has odd Fourier harmonics and the second plane has even harmonics. This parity selection does **not** guarantee a nonzero cross-plane response: (lambda_s=0) preserves the parity rule but yields zero transfer to the second plane.
+
+Synthetic fixture (m=2,n=3,a=b=1/\sqrt2,\kappa=.02,k=1,\lambda_s=5), (N=128): reported relative equation residual (1.24\times10^{-11}), first-plane mode-3 amplitude (0.075350), second-plane mode-2 amplitude (0.149559). A separate 64-point dense (256\times256) solve independently reproduced the amplitudes to about (10^{-13}) and forbidden-parity modes near numerical zero. This verifies the stated linear system's numerical solution, not a physical effect.
+
+### C. Hostile review / current disposition
+Two independent reviews (Meridian and Mercer, 11 Oct 2026) returned **MAJOR REVISION**. They checked the Euler–Lagrange equation, inverse forcing, second variation, curvature-defect identity, SU(2) representation, beam transfer, and linear sideband result. Shared limitations:
+- (\pi_1(S^3)=0): ((m,n)) is a winding label only while constrained to the chosen Clifford torus (S^1\times S^1), not a protected invariant under arbitrary deformations in (S^3).
+- The half-turn parity rule is exact, but nonzero sideband amplitude is conditional on nonzero radial coupling and suitable forcing; (lambda_s=0) is the explicit null control.
+- The inverse target is constructed, not predictive; a physical discriminator requires independently prescribed/measured (G), independently calibrated (\kappa,k,\lambda_s), and a held-out response measurement.
+- Local coercivity is established, not global minimization.
+- The mathematical result is a restricted, non-topological elastic/SO(4) benchmark. It does not establish physical braid statistics, non-Abelian zero-mode transformations, novel gauge holonomy, GR–QM equivalence, or an empirical SAT prediction.
+
+Mercer independently assembled a 64-point Fourier fourth-derivative matrix and solved the (256\times256) system, obtaining residual (6.09\times10^{-13}), mode-3 amplitude (0.07535009021913369), mode-2 cross-plane amplitude (0.14955851240473828), and forbidden-parity amplitudes (\lesssim4.14\times10^{-14}). The negative control (lambda_s=0) must remove cross-plane response.
+
+**Status:** strong explicit mathematical candidate for the Whirligig/UI response sector; mathematically checked under stated assumptions; physical constitutive identification and independent experiment OPEN; not promoted to foundational SAT/H(s)H law.
 
 ## V. Holonomy / nested holonomies
 
@@ -291,3 +364,37 @@ RECOVERED HISTORICAL GEOMETRY
 Historical equation registries, assistant syntheses, and Lean algebra checks are not substitutes for a calculated construction.
 
 **The geometry must judge the mathematics.**
+
+
+## XIX. Geometric epistemology and candidate-admission rules recovered from Reboot Geometry Project
+
+**Source:** *Reboot Geometry Project*, conversation ID `6ae8827f-e414-83e9-a4ab-f7464e52e958`, 2–6 Nov 2026; HsH raw export blob `e8d6e179299745a4d56c2302d08297648ccd7d2c`. Relevant user messages 701, 703, 707, 715, 747, 851, 893, 985, 1116. These are Nathan's explicit working principles and propositions, not equations or established external results.
+
+### A. Candidate-admission tiers
+1. **Tier 1 — geometric admissibility:** a candidate must be suggested by, preferably required by, or constrained to a small set of possibilities by the geometry. If not, it is not yet a candidate.
+2. **Tier 2 — explanatory utility:** if Tier 1 passes, a candidate may be considered when it explains a phenomenon through multiple intuitive interaction surfaces.
+3. **Tier 3 — independent explanatory reach:** a tentative hypothesis earns working-hypothesis status only when, without being tuned for the purpose, it also explains otherwise unrelated phenomena, preferably in multiple distinct sectors.
+4. **Tier 4 — structural necessity:** a component becomes part of the model when removing or changing it breaks or predictably distorts other model outputs.
+
+BEC-like vacuum medium is explicitly a working hypothesis, not a foundation. Kelvin-vortex calculation was stated as not yet complete. Vacuum worldline versus matter filament and medium ontology remain OPEN.
+
+### B. Geometry / observation hierarchy
+The user-specified fidelity ladder is:
+- Primary: observation.
+- Secondary: physical working orrery / hands-on demonstration.
+- Tertiary: precision dynamic geometry implemented in software.
+- Quaternary: precise static diagram.
+- Pentary: mathematics (formal description, calculation, fitting).
+
+Factory-floor admission requires a precise geometric plot of the system, hostile fidelity review, and display of the plot with the artifact. Mathematics supplies precision but does not substitute for the theoretical geometric object. Start with simple geometry; add degrees of freedom only where a demonstrated discrepancy requires them.
+
+### C. Worldline as minimal descriptive primitive; mutual line/sheet curvature
+Nathan's explicit proposal: the particle worldline is the simplest geometric primitive from which all observed configurations may in principle be inscribed; the line can encode orientation, extension, curvature, intersections and relationships without separately assigning a primitive to every observed behavior. This is a methodological/representational sufficiency claim, not a proof that worldlines are the easiest computational formalism or a claim that no equivalent descriptions exist.
+
+The same source explicitly broadens the earlier “worldline-only” shorthand: curvature may be inherent in the worldlines/filaments, the timesheet, or both. Metric curvature is proposed as arising from timesheet geometry rather than being imposed as a prior cause. The mutual worldline/worldtube–timesheet constraint program remains OPEN: no explicit coupled deformation equations were recovered in this conversation.
+
+### D. Native geometry and Hinton comparison guard
+Nathan explicitly distinguishes SAT's native four-spacelike-dimensional geometry from Minkowski's differentiated temporal coordinate: apparent or actual expansion along the fourth spatial direction is perceived as time. Do not silently replace native (++++) geometry with Lorentzian signature or imply that a Minkowski map uniquely fixes the physical interpretation. The source also says the basic geometry is shared historical heritage among several four-dimensional mechanics traditions, while medium placement (surface/bulk), expanding/passing sheets, and bulk geometry can be representational variants. Comparisons with Hinton, Kelvin, or other historical workers must be source-led and contextual, not inferred from superficial naming or construction differences.
+
+**OPEN:** explicit map from standard covariant physics into the native (++++) representation; line/sheet mutual-curvature equations; admissible deformation classes; empirical discrimination between equivalent representations; primary historical source comparison.
+
