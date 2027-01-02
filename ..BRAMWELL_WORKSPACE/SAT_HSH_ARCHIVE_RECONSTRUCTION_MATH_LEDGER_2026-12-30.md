@@ -1029,3 +1029,52 @@ Keep the following as separate, potentially interoperable modules:
 Do not collapse these into a single already-complete Whirligig. The blueprint/audit explicitly finds that the executable Donut codec works in its safe finite-record regime, but the default torus ray selection has 28 wrong first-hit selections among 16,000, the output is not closed at the default endpoint, and the prescribed pin motion is not no-slip rolling. The accurate current label is a finite-field geometric encoder and trace generator with known repair obligations, not a general PDE solver or a completed GR–QM derivation engine.
 
 **Primary research implication:** the most promising bridge to the user's hyperhelical-efficiency goal is the invariant moment packet plus moving-frame decomposition, tested on variable-radius, variable-pitch and nested carriers. The most promising bridge to the Whirligig's equation-derivation goal is derivative-state equation geometry plus explicit structure-preserving transformation search. Both remain candidates until exercised against genuine SAT/H(s)H equations and checked for exact recovery/information debt.
+
+
+## XXIV. Whirligig clarified purpose — target-equation search, not output-only inversion
+
+**Controlling source:** Satobloc/HsH/SAT_THEORY_DOCS/COMPENDIUM_1/Whirligig_application_workflow_audit.md, blob c7a75f7430ddcc38a42bc037c0cfbb885bf4a443. Supporting source: Whirligig_Academia_Audit.txt, blob 4a119a912354c2de9a2acbd52eb48d3cd1862181. This clarification supersedes any earlier reconstruction that made output-only decoding of both inputs a mandatory success criterion.
+
+### A. Intended workflow
+The intended Whirligig investigation is:
+1. Choose two equations and declare their relevant domains/representations.
+2. Translate their relevant information into hemisphere curves using explicit encoding rules and permissible metadata.
+3. Combine those curves through the configured Whirligig geometry (moving oblique crossbar, pointer/frame, and toroidal trace).
+4. Reconstruct a tractable equation for the composite trace, with approximation/error and settings recorded.
+5. Search multiple allowed settings for a smoother, more readily calculable target under fixed fidelity criteria.
+6. Use conventional mathematics to determine whether and how the target lies on a derivational path between the two inputs.
+7. Where useful, recursively combine a target equation with one of the original inputs and test the next intermediate.
+
+The composite target need not identify its source equations without the recorded construction settings. An output-only inverse is not the purpose. The recorded settings/history may support reverse reconstruction as a diagnostic, but the central test is whether a target equation is generated and then shown by ordinary derivation to be a useful intermediate.
+
+### B. Correct acceptance criteria
+A completed application needs:
+- two actual input equations (or explicitly scoped relevant-domain representations);
+- faithful input curves, with encoding, domain, normalization and side information declared;
+- a real geometry-dependent composite run with recorded settings;
+- an independently evaluable reconstructed target equation and error bounds if approximate;
+- comparison of settings under fixed closure, regularity, description-size and evaluation/derivation-cost criteria;
+- conventional algebraic derivation testing between the inputs and target;
+- recursive re-entry only when recursion is claimed.
+
+A sample solution may be used for a trajectory-level investigation, but cannot silently stand in for the complete original equation. Conversely, the trial inputs need not themselves be stationary Navier–Stokes solutions for the geometry compositor to be tested on their formulas; their physical/PDE interpretation is a separate question.
+
+### C. New positive partial tests
+The application audit reports:
+- A controlled local sensitivity test with four sine/cosine coefficients per input (eight total) gave numerical Jacobian rank 8/8, condition number 32.73, and relative finite-difference change (4.57	imes10^{-9}). At that tested point, the composite retained locally distinguishable first-order signatures of all eight input directions. This is local and finite-dimensional, not global information preservation.
+- Changing the torus major radius to 1.65 with tube/ball radius .55 gave annulus/carrier ratio 4. With recorded transported-frame phase compensation, nine discrete outputs closed at approximately (10^{-14}) over 4,097 points. At finer resolution errors returned to the few-thousandths, so this is not yet a continuous closure certificate.
+- Changing lower-groove phase and pen winding changed fixed-size Fourier reconstruction RMS error from 0.02838 to 0.13343, a factor of about 4.70. Settings therefore affect target-equation tractability, as intended.
+- The best coarse reconstructed target remains approximate: a 128-harmonic fit had held-out RMS error around 0.02854 and maximum error 0.24075; 512 and 1,024 harmonics did not remove the error. Transport convergence, sampling, branch events and adaptive/piecewise reconstruction remain unresolved.
+
+### D. Current application verdict
+The supplied applications do not yet show the entire intended workflow. The executable Donut is a genuine partial geometric compositor: it performs finite-field encoding, moving follower/crossbar/frame construction and torus intersection. It stops before dependable target-equation reconstruction and conventional derivation testing. The earlier exact beam/SU(2) construction is valid mathematical work, but was derived directly rather than discovered as a two-input Donut target. GR–QM, Maxwell duality, Dirac/Foldy–Wouthuysen, nuclear, pulsar, electrogravity and neutrino/photon applications are proposals or narratives in the supplied set, not completed target-finding runs.
+
+The most important current bottleneck is not uniqueness or output-only source recovery. It is a sufficiently faithful, stable, inexpensive equation for the actual composite trace, followed by conventional derivation testing. No supplied application yet demonstrates a previously unknown Whirligig-generated target and a conventional derivation that validates it as a useful intermediate.
+
+### E. Crossbar geometry correction
+The clarified design uses a moving, oblique near-diameter crossbar, not a bar pinned through the sphere center. The moving midpoint together with the oriented crossbar direction preserves both labeled sphere intersections exactly in the stated construction; neither midpoint nor direction alone generally suffices. Two continuous hemisphere projection recipes with exact inverses were also reported. Preservation through the final torus trace remains open because the pointer's exact coupling to the moving bar and Great Analemma is not yet specified.
+
+### F. UI / Donut / Kernel separation
+The later SAT-native Universal Indicatrix is a flexible 4D hypersphere/worldline construction coupled to scale and rotation controls, with a 3D projection intended for visualization. The current browser/Donut apparatus is a bounded 3D mechanical branch. No explicit map from the 4D UI to the 3D browser instrument has been established. Kernel 0 is a restricted exact two-plane composition module; it is not the whole Whirligig and does not replace the moving crossbar/torus mechanism.
+
+**Disposition:** preserve the exact composition and invariant-compression kernels as useful submodules; preserve the October elastic/SU(2) bridge as a separate analytical benchmark; assess the Donut by the target-equation workflow above. Do not promote any one module as a completed general derivation engine.
