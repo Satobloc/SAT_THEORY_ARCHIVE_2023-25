@@ -765,3 +765,17 @@ Do not silently identify this with (	frac12|\dot y|^2): the latter contains (	fr
 The source's claim that a trajectory uniquely determines (R(\lambda)) is also too strong: (R x_0=n) leaves a stabilizer freedom at each parameter value. Carry a frame/gauge convention or work with the point path and an explicit frame channel. Its proposed path-space integral (\int\mathcal Dr\,\mathcal DR) is a formal configuration-space notation, not yet a defined measure, action-weighted path integral, or quantum construction.
 
 **Disposition:** UI kinematics retained; source full-frame Lagrangian and automatic-holonomy/quantum interpretations remain HIST / ASSIST / OPEN pending a typed frame-cost definition and independent derivation.
+
+
+## XXVI. 2025 action lineage — historical comparator, not current construction basis
+
+The June 2025 SAT 4D live draft and October 29 2025 SAT/Blockwave full-theory document have now been sampled as upstream historical sources. Their equations and caveats are preserved in the auxiliary register, A3. They establish an earlier line of development:
+- a Minkowski-normed worldline action (L=\tfrac12m v^\mu v_\mu-V_{\rm tension}(\gamma));
+- a worldline-length action (-T\int ds_g);
+- a tentative timesheet strain tensor (S_{\mu\nu}=\nabla_\mu u_\nu+\nabla_\nu u_\mu);
+- a tentative scalar strain/mass relation (m(x)\sim T\sin^2\theta_4(x));
+- a separate nonrelativistic continuum action for density, velocity and scalar field (Phi).
+
+These are not one consistent action. They belong to distinct formulations and conventions. In particular, the early (R^{3,1}) signature, static-block/Σt-only dynamics and later positive-definite native (++++) geometry cannot be combined without an explicit translation. The October continuum action is not a field equation for the current native timesheet.
+
+**Current disposition:** retain as historical mathematical lineage and possible standard/continuum comparators; do not promote to the primary skeleton. The present primary candidates remain the lattice-free Particle Zoo action architecture (still incomplete), the explicit UI kinematics (with its frame-cost caveat), and the exact, restricted Whirligig/elastic constructions. The missing native timesheet metric and reciprocal filament–timesheet coupling equation remain the central unresolved mathematical gap.
