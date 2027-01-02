@@ -671,3 +671,97 @@ C_\epsilon=\exp(\epsilon^2[X,Y]+O(\epsilon^3)),
 For SO(4) oscillator generators (A=J_{01}), (B=J_{12}), the reported local convention gives ([A,B]=-J_{02}); disjoint-plane generators commute and yield a null bracket along this path. The reported numerical test finds the expected second-order loop defect and first-order normalized-generator convergence.
 
 **Disposition:** mathematically standard and a promising explicit *one-path* construction for noncommuting dynamics; not a recovered unique Whirligig law. It still requires a declared equation-to-vector-field encoding, a decoder from the bracket to the intended equation class, covariance under allowed frame/representation changes, and a withheld-target test. A zero bracket means this particular path is uninformative, not that no other common-parent path exists. Keep as an alternate to the derivative-state transformation search, not as its replacement.
+
+
+## XXIV. Particle Zoo Lagrangian — best recovered filament-ensemble action skeleton, with explicit caveats
+
+**Source:** `_AUTO_EXTRACTED_TEXT/SAT PARTICLE ZOO LAGRANGIAN (nolattice).txt`, extracted PDF blob `d3ba17b60d87c379618c2ad8cb1a9188bb2e9db9`; original 114-page PDF SHA-256 `863b4f784872ccd184925064d077d27e72e3ff9ba3d299efd24f145ed42ecb76`. Front matter explicitly labels the document **TENTATIVE**, says its formal exposition is largely LLM-written, and says it collects sessions under differing assumptions. Use the informal geometric intentions as source context, but do not attribute the formal equations to Nathan without message-level provenance.
+
+### A. Source curve family
+The source gives a simple two-plane carrier:
+[
+X_i(\lambda)=
+\begin{pmatrix}
+\sum_m R_{i,m}\cos(n_{i,m}\lambda+\phi_{i,m})\\
+\sum_m R_{i,m}\sin(n_{i,m}\lambda+\phi_{i,m})\\
+\sum_m \widetilde R_{i,m}\cos(\widetilde n_{i,m}\lambda+\widetilde\phi_{i,m})\\
+c\lambda+\sum_m\widetilde R_{i,m}\sin(\widetilde n_{i,m}\lambda+\widetilde\phi_{i,m})
+\end{pmatrix}.
+]
+This is an explicit four-coordinate multi-harmonic filament path with a linear (w=c\lambda) component. The parameter (lambda), units of all frequencies, and whether the oscillatory (w)-component is a physical displacement or a coordinate modulation must be typed before calculation.
+
+### B. Particle Zoo action skeleton
+Pages 23–31 assemble:
+[
+\mathcal L_{\rm SAT}
+=\sum_i\mathcal L_{{\rm filament},i}
++\sum_{i<j}\mathcal L_{{\rm interaction},ij}
++\sum_i\mathcal L_{{\rm timewave},i},
+]
+with
+[
+\mathcal L_{{\rm filament},i}
+=\frac12m_i\left|\frac{dX_i}{d\lambda}\right|^2,
+]
+[
+\mathcal L_{{\rm interaction},ij}
+=k_{ij}f_{\rm braid}(X_i,X_j)
+g_\theta(\theta_{4,i},\theta_{4,j}),
+]
+and
+[
+\mathcal L_{{\rm timewave},i}
+=\alpha_i\left(\frac{dX_i}{d\lambda}\cdot
+\widehat T(X_i)\right)^2.
+]
+A three-filament term is proposed:
+[
+\mathcal L_{\rm baryon}
+=k_{123}f_{\rm triplet}(X_1,X_2,X_3)
+g_\theta(\theta_{4,1},\theta_{4,2},\theta_{4,3}).
+]
+The source extends this to nested order labels (o,p), with coefficients (m_{i,o}), (k_{ij}^{o,p}), and (alpha_{i,o}), and corresponding curves (H_i^{(o)}(\lambda)).
+
+### C. What is actually useful
+- It puts the **individual filament path**, **inter-filament interaction**, and **timesheet/time-normal coupling** into separate terms.
+- It makes the particle path an explicit multi-harmonic four-coordinate object.
+- It supplies distinct pair and triplet interaction slots rather than assuming all interactions are one pairwise potential.
+- It is compatible with a Lagrangian-plus-UI architecture: the path/action defines dynamics while UI supplies a trajectory/control representation.
+- It is lattice-free in this extracted PDF's stated intention, unlike the older HSUCV/24-cell action branch.
+
+### D. What remains open or conflicting
+1. (f_{\rm braid}), (f_{\rm triplet}), and (g_\theta) are placeholders. Without explicit formulas there is no calculable interaction, no Euler–Lagrange system, and no prediction.
+2. The sign convention is not settled: the document adds terms labelled “interaction” and “timewave” to the kinetic term without establishing whether these are potential-energy contributions, negative potential terms, or a nonstandard action convention.
+3. The coefficient (m_i) and the role/units of (lambda) are unspecified. If (lambda) is time, the kinetic term has the dimensions of energy and the action measure must be (d\lambda); if it is arclength, the kinetic term is not the ordinary particle kinetic action and may be constant after normalization.
+4. The angle
+   [
+   \theta_{4,i}=\arccos\frac{dX_{i,4}/d\lambda}{|dX_i/d\lambda|}
+   ]
+   is the angle of the tangent relative to the (w)-axis (the timesheet normal in the stated simple frame), not automatically the angle to the timesheet itself. The complementary-angle convention must be declared. It is not interchangeable with the earlier verbal (	heta_4) descriptions without a map.
+5. The timewave term couples the filament tangent to a local unit direction (widehat T); it does not yet give the timesheet metric, its dynamics, or the reciprocal force exerted back on the sheet.
+6. The source's particle-specific neutrino/photon/electron curves and braid assignments are illustrative proposals, not solved configurations or validated particle identities.
+
+**Disposition:** SOURCE / HISTORICAL CANDIDATE ACTION SKELETON / OPEN. This is currently the best recovered *sector architecture* for a lattice-free filament ensemble: kinetic path + pair/triplet interaction + time-normal coupling. The strongest explicit curve family is retained, but this is not yet a closed, variationally operational SAT action. Do not replace it with the incomplete scalar path action (int|dX/d\lambda|^2d\lambda) from page 20; the later separated-term skeleton is structurally richer, though still under-specified.
+
+## XXV. Universal Indicatrix action caution from the same source
+
+Pages 32–45 give the familiar kinematic generator
+[
+y(\lambda)=r(\lambda)R(\lambda)x_0,\qquad
+x_0\in S^3,\quad R\in SO(4),
+]
+with
+[
+\Omega=\dot R R^{-1},\qquad
+\dot y=\dot r\,n+r\Omega n.
+]
+This point-trajectory split is the useful kinematic identity. The same source then writes a full-frame cost as
+[
+L_{\rm UI,source}
+=\frac12\dot r^2+\frac12r^2\Omega_{\mu\nu}\Omega^{\mu\nu}.
+]
+Do not silently identify this with (	frac12|\dot y|^2): the latter contains (	frac12r^2|\Omega n|^2), while the Frobenius norm of the full generator also penalizes rotations that fix (n). A full-frame effort functional is possible if the whole moving frame is the object being costed, but it is a different functional from point kinetic energy and requires a declared normalization (including the conventional factor associated with antisymmetric index summation).
+
+The source's claim that a trajectory uniquely determines (R(\lambda)) is also too strong: (R x_0=n) leaves a stabilizer freedom at each parameter value. Carry a frame/gauge convention or work with the point path and an explicit frame channel. Its proposed path-space integral (\int\mathcal Dr\,\mathcal DR) is a formal configuration-space notation, not yet a defined measure, action-weighted path integral, or quantum construction.
+
+**Disposition:** UI kinematics retained; source full-frame Lagrangian and automatic-holonomy/quantum interpretations remain HIST / ASSIST / OPEN pending a typed frame-cost definition and independent derivation.
