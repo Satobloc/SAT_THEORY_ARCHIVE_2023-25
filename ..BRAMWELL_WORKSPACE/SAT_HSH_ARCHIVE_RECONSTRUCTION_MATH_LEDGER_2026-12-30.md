@@ -440,3 +440,208 @@ This is a historical construction sketch, not a recovered formal UI equation. It
 This is an important historical foundation document, but its specific 2026 formulation contains assumptions now retired or under conflict: HSUCV/FCC filament lattice as a fixed background, SU(2)-valued root field and asserted gravity–gauge “isomorphism lock,” (Z_3)/Borromean fusion gate, (Q\le3) lock, fixed projection/obscuration constants, Lorentzian (sqrt{-g}) action notation, and asserted numerical/physical closures. Preserve it as source history; do not import these features into the current native (++++) construction unless independently recovered as emergent consequences. The continuous 4DHH/worldline and Lagrangian program remains relevant; the retired lattice/gate package does not thereby become foundational.
 
 **Whirligig roundup source:** `HsH-SAT Roundup 3/THE_WHIRLIGIG.txt`, blob `e244a2187ab3fbf0d55ddeffa71aa3e4cbc97057`, 76,578 characters. Its opening includes assistant-authored formulations and a historical single-frequency consistency argument that drives the radial penalty coefficient negative. Do not treat that argument as Nathan-authored or as the current Whirligig action. The later 8 Oct 2026 sandbox draft replaces the under-specified construction with a fixed-target functional, states (lambda_s\ge0), derives the exact Euler–Lagrange equation, and tests a two-frequency orbit through inverse forcing and the linearized sideband problem. Keep the older roundup as a versioned source trail; resolve any formula conflict by tracing the exact dated primary passage, not by merging expressions.
+
+
+## XXII. Intake from the new HsH equation ledger and current equation reference
+
+**New HsH source register:** `Satobloc/HsH/ledgers/EQUATION_LEDGER.md`, blob `ae64c201d6def681ef0b96737a5958d438b45113`. This is a typed equation register, not a substitute for the SAT archive reconstruction. It explicitly separates mathematical status from H(s)H interpretation. The companion `SAT_HSH_EQUATION_REFERENCE.txt` (blob `ff295d472f1532fc34e469fc0896e4351590c798`) and `SAT_HSH_EQUATION_USE_GUIDE.txt` (blob `9d3b730c6aba7f4060608014cbb3fd1fa0893f07`) provide the broader current equation map and interpretation boundaries.
+
+### A. EQ-0001 — common carrier of three equal 3-spheres
+[
+\rho^2=R^2-\frac{d^2}{3},\qquad C=2\pi\rho.
+]
+For three equal-radius Euclidean 3-spheres in \(\mathbb R^4\), with centers at the vertices of an equilateral triangle of side (d), the regular common intersection is a circle when (0\le d<\sqrt3R); it collapses at (d=\sqrt3R). The source provides an explicit realization, Jacobian-rank analysis and moving-constraint identity (J\dot x=-\partial_\lambda F).
+
+**Disposition:** STD / DERIVED for the stated symmetric Euclidean constraint geometry; H(s)H relevance remains candidate. Retain as the best compact equation for a three-sphere common-carrier / intersection sector. Do not infer that this configuration is fundamental, physically selected, or a universal event threshold. Its finite-core lift, framing, transport, deformation law and physical readout remain open.
+
+### B. EQ-0002 — prescribed determinant-one shell deformation
+[
+A_1(\phi)=\operatorname{diag}(1,1,e^{-2\epsilon},e^{2\epsilon}),
+\qquad \epsilon=a\sin\phi,
+\qquad \det A_1=1.
+]
+For the first quadratic shell (F_1=(x-c_1)^TA_1(\phi)(x-c_1)-R^2=0), with two other equal-radius spherical shells held fixed, the moving-constraint equation is
+[
+Jx'=-\partial_\phi F,\qquad
+x'=-J^+\partial_\phi F+ut
+]
+where the regular nullspace is one-dimensional and (t) spans its tangent direction. The source reports small sampled constraint residuals, but the (+\epsilon/-\epsilon) geometric readouts show discrepancies without a step-refinement convergence study.
+
+**Disposition:** SRC / DERIVED conditionally / CANDIDATE deformation family. This is a useful explicit controlled deformation of a multi-shell carrier, not a mere coordinate rewrite and not a derived physical deformation law. Preserve its symmetry prediction (scalar readouts even under the appropriate coordinate swap) and its reported numerical discrepancy as an unresolved convergence issue.
+
+### C. EQ-0003 — uniform-tension linear filament dispersion
+[
+k_n=\frac{2\pi n}{L},\qquad
+\omega_n^2=\frac{T}{\mu}k_n^2.
+]
+This is the standard periodic uniform-string/filament transverse-mode result under positive tension (T), linear density (\mu), and the stated linear, tension-only assumptions. The source's coefficient called (m) must be interpreted as linear density for dimensional consistency; the original quantum-mode normalization is not retained.
+
+**Disposition:** STD / DERIVED comparator, not a SAT-native prediction. It is the best simple comparator for the tension-only, gapless, non-bending limit of the broader candidate operator
+[
+D(\omega,k)=-\omega^2M+k^2K+k^4B+M_0^2.
+]
+Derivation of (T,\mu) from a selected finite-core equilibrium and the reduction from a worldtube to a 1D transverse mode remain OPEN.
+
+### D. Current equation map — useful working skeleton, not a declaration of completeness
+
+The companion reference provides the following best available mathematical occupants for several sectors:
+
+- **Radial propagation:** (r(\lambda)=c\lambda,; dr/d\lambda=c), with (\lambda) dimensionally a time parameter. This is a direct source kinematic statement; it is not yet a timesheet field equation.
+- **UI radial/rotational kinematics:**
+  [
+  y(\lambda)=r(\lambda)R(\lambda)x_0,\quad x_0\in S^3,\quad R\in SO(4),
+  ]
+  [
+  \Omega=R'R^{-1}\in\mathfrak{so}(4),\qquad
+  y'=r'n+r\Omega n,\qquad
+  |y'|^2=(r')^2+r^2|\Omega n|^2.
+  ]
+  This is kinematics, not an action. The point-speed expression is not interchangeable with a full-frame Frobenius rotation cost.
+- **Dimensionally explicit xyz/w expansion comparison:**
+  [
+  R_w=R_s+D,\quad \dot R_s=H R_s,\quad \dot D=c,
+  \quad \dot R_w=H R_s+c.
+  ]
+  Here the compared terms are velocities. Do not use (H_0+c) in ordinary units.
+- **Filament dynamics:** the Particle Zoo tension+bending action (S[X]=\int ds[(T_f/2)|X'|^2+(\kappa_b/2)|X''|^2]) is a source candidate, with the caveat that the tension term is constant if (s) is arclength. The richer Particle Zoo ensemble action has unspecified pair/triplet kernels and dimensions.
+- **Finite-core tube:** the current candidate map
+  [
+  X(\ell,y)=\gamma(\ell)+\sum_{a=1}^3y^aE_a(\ell),\quad
+  h=(1-\boldsymbol\kappa\cdot y)^2d\ell^2+\sum_a(dy^a)^2
+  ]
+  is a geometric lift, not dynamics; (r\kappa_{\max}<1) is a sufficient local no-focal condition.
+- **Timesheet/mass response:** the guide's strongest finding is negative but important: no explicit current timesheet metric and mass-coupled field equation is present in the register. A scalar potential or isotropic bending penalty alone does not encode both inward change of local radial-flow direction and a (w)-directed lag/displacement. This remains a major missing sector, not something to fill with an invented equation.
+- **Standard wave comparator:** the tension-only dispersion above and the proposed (k^2+k^4+) gap operator remain separate from the native timesheet equation.
+
+The guide's object distinctions are adopted here: filament/worldline; finite-core worldtube; tube boundary; timesheet/resolver; intersection/readout; observed 3D structure. They must not be collapsed into a single (H) without an explicit map.
+
+## XXIII. Whirligig: source intention, constructive kernel, and equation-search candidates
+
+### A. Historical target — two equations to a common parent, not necessarily a unique “derivative”
+**Primary source:** `WHIRLIGIG -- REDEFINING SUCCESS.txt`, blob `fa7d8d419eb1e7c1b356816d73eec5453915ae10`. Its opening Nathan-authored prompt asks for a system that takes two equations, captures solutions as curves, composes the curves and reverse-engineers an output equation “derived from both.” Later clarification and the 19 September source crosswalk express the target more precisely as finding **a common equation from which both inputs can be derived**. Preserve both chronological formulations; do not reduce the goal to a unique derivative operation. Nathan explicitly accepts multiple valid paths/answers.
+
+The intended physical mechanism remains significant: two sphere-carried input curves, constrained followers, a variable-length crossbar, a perpendicular rotating drawing direction, and a sphere/torus track producing a trace. The late *Finding the Donut* version is a moving crossbar and 3D toy, not a fully formalized 4D apparatus.
+
+### B. The best present Whirligig architecture
+The 19 September functional audit and the 20 September Kernel 0 work converge on a more precise contract:
+[
+\text{equation/operator}
+\to\text{declared encoding}
+\to\text{admissible geometric state}
+\to\text{constrained composition/deformation}
+\to\text{explicit readout}
+\to\text{recovery certificate}.
+]
+The system must retain source information needed for the claimed task, state its equivalence relation, and provide round-trip/adversarial tests. A visual composite trace alone is not enough.
+
+**Important distinction:** a solution curve is not generally a lossless encoding of its governing equation. For (y''+\omega^2y=0), normalized phase-plane solution traces can all be circles despite different (omega); the frequency survives in the clock/parameter channel. Kernel 0 therefore proposes a more promising split:
+1. equation geometry — the operator/constraint surface;
+2. solution geometry — its admissible integral curves;
+3. representation channels — clock, frame, gauge and other data required for exact decoding.
+
+For an (n)-th order scalar ODE (F(x,y,y',\ldots,y^{(n)})=0), the assistant-generated derivative-state proposal embeds the equation as (F(x,y_0,\ldots,y_n)=0) and carries the contact conditions
+[
+dy_0-y_1dx=0,\quad dy_1-y_2dx=0,\quad\ldots,\quad
+dy_{n-1}-y_ndx=0.
+]
+This is standard jet/contact geometry used as a candidate encoder; it is not yet authenticated as Nathan's original Whirligig mechanism or generalized to PDEs.
+
+### C. Exact orthogonal-composite kernel
+For two phase-bearing planar encodings,
+[
+H_1(s)=(a\cos\theta_1,a\sin\theta_1,0,0),\quad
+H_2(s)=(0,0,b\cos\theta_2,b\sin\theta_2),
+\quad C=H_1+H_2,
+]
+orthogonal coordinate projections recover them exactly:
+[
+P_{12}C=H_1,\qquad P_{34}C=H_2,\qquad
+\|C\|^2=a^2+b^2.
+]
+For fixed (a,b), (C) lies exactly on (S^3_{\sqrt{a^2+b^2}}). This is a clean lossless composition **after** the two parameterized oscillator curves have been encoded. It is not a general equation-to-curve encoder, and it retains absolute frequency only if the parameter/clock channel is preserved.
+
+### D. Reduced phase-bending functional — sandbox candidate
+For fixed radii,
+[
+\|C''\|^2=
+a^2[(\theta_1'')^2+(\theta_1')^4]+
+b^2[(\theta_2'')^2+(\theta_2')^4].
+]
+A candidate coupled functional is
+[
+J[\theta_1,\theta_2]=\int ds\left\{
+\frac\kappa2\left[
+a^2((\theta_1'')^2+(\theta_1')^4)+
+b^2((\theta_2'')^2+(\theta_2')^4)
+\right]+\gamma[1-\cos(\theta_1-\theta_2)]
+\right\}.
+]
+Its Euler–Lagrange equations are
+[
+\kappa a^2[\theta_1''''-6(\theta_1')^2\theta_1'']
++\gamma\sin(\theta_1-\theta_2)=0,
+]
+[
+\kappa b^2[\theta_2''''-6(\theta_2')^2\theta_2'']
+-\gamma\sin(\theta_1-\theta_2)=0.
+]
+Common phase shift (\theta_i\mapsto\theta_i+\alpha) gives the conserved generalized momentum
+[
+P=\kappa[2a^2(\theta_1')^3-a^2\theta_1'''
++2b^2(\theta_2')^3-b^2\theta_2'''],\qquad P'=0.
+]
+The source reports a numerical BVP witness with momentum drift about (2.12\times10^{-9}). This is a useful exact toy kernel and internal checksum, not yet a demonstrated proxy for derivational simplicity.
+
+### E. Representation-invariant scoring and information debt
+Kernel 0's reparameterization adversary falsifies its original parameter-dependent bending score as an intrinsic geometric score: the same oriented trace under a monotone clock change receives different values. It proposes separating the carrier/decoder clock from intrinsic geometric complexity, using
+[
+B_{\rm geo}=\int\left\|\frac{dT}{d\ell}\right\|^2d\ell
+=\int\kappa_g^2d\ell
+]
+for a regular spatial curve. This is a better candidate for geometric path ranking, while parameter/clock complexity must remain a separate information channel when needed. The claim that lower bending predicts simpler derivation is still an empirical/methodological hypothesis, not a theorem.
+
+Every approximate or lossy transformation should separately record utility, invertibility, domain/branch restrictions, discarded variables/phases, approximation order, singular sets and gauge/frame dependence. Kernel 0 calls this aggregate burden **information debt**. Small-angle pendulum linearization, for example, is an approximation, not exact equivalence.
+
+### F. Exact equation-transformation controls already demonstrated
+Kernel 0 reports exact, reversible controls:
+- (E(\omega): y''+\omega^2y=0), derivative-state constraint (F_\omega=y_2+\omega^2y_0=0). Under (X=ax,;Y_0=y_0,;Y_1=y_1/a,;Y_2=y_2/a^2), the source maps to the target when (a=\omega_1/\omega_2).
+- (y''+py'+qy=0), with (U=e^{cx}y). Choosing (c=p/2) removes the first-derivative term and yields (U''+\mu U=0), (\mu=q-p^2/4); a further scale gives the three normal forms for (mu>0,=0,<0).
+- Positive-control substitutions include Euler–Cauchy (x^2y''+axy'+by=0) under (t=\ln x), Riccati (y'=q(x)+y^2) under (y=-u'/u), and Bernoulli (y'+P(x)y=Q(x)y^n) under (z=y^{1-n}), with their usual domain restrictions.
+
+These show that the search philosophy can find useful transformations on controlled equation families. They do not yet show it can discover the transformation from arbitrary equations or SAT/H(s)H sectors without the target structure being supplied.
+
+### G. Helical invariant compression — exact two-frequency decoder
+For
+[
+C(s)=(a\cos\omega s,a\sin\omega s,b\cos\nu s,b\sin\nu s),
+]
+define (m_k=\|C^{(k)}\|^2), (k=0,1,2,3). Then
+[
+m_k=a^2(\omega^2)^k+b^2(\nu^2)^k.
+]
+Let (x=\omega^2,;y=\nu^2), (S=x+y,;P=xy), and (D=m_0m_2-m_1^2). When (D\ne0),
+[
+S=\frac{m_0m_3-m_1m_2}{D},\qquad
+P=\frac{m_1m_3-m_2^2}{D}.
+]
+The roots of (z^2-Sz+P=0) recover the unordered pair ({\omega^2,\nu^2}), and
+[
+a^2=\frac{m_1-m_0y}{x-y},\qquad
+b^2=\frac{m_0x-m_1}{x-y}.
+]
+The degeneracy is explicit:
+[
+D=a^2b^2(\omega^2-\nu^2)^2.
+]
+This exactly decodes the constant-radius, constant-frequency two-plane carrier up to plane exchange. Signed winding, phase origins, variable radii/pitch and nested moving frames require extra channels or further invariants. The source reports algebraic verification; conditioning near (D=0) remains the next numerical stress test.
+
+### H. Current Whirligig disposition
+Keep the following as distinct interoperable modules:
+1. **Mechanical Donut:** sphere, followers, moving crossbar, perpendicular drawing vector and toroidal trace. Its historical moving geometry is not yet fully formalized.
+2. **UI trajectory representation:** (y=rRx_0), radial plus SO(4) rotational kinematics.
+3. **Equation-search kernel:** explicit encoders, structure-preserving transformation families, invariant mismatch score, decoder and information-debt certificate.
+4. **Elastic/Clifford-torus benchmark:** the separate fixed-target variational construction in Section IV, including its exact inverse forcing, local/global claims only under the specified target, beam correspondence and conditional sidebands.
+
+Do not claim that one module proves another. The mechanical Donut's uploaded implementation has documented first-hit, closure and no-slip limitations; the 3D equal-radius contact case is not certified as rigid-body rolling. The equation-search kernel's positive controls are limited ODE families. The elastic benchmark is a separate exact mathematical fixture.
+
+**Next high-value work:** recover the earliest source-authentic equation-to-curve encoding and bending-energy criterion; independently reproduce the Kernel 0 derivative-state and invariant-compression results; test reparameterization/frame invariance and near-degenerate conditioning; then apply the full encoder–transform–decoder certificate to a withheld pair of genuine SAT equations. The canonical Fractalscope generator remains unrecovered and must not be replaced by N01/N02.
