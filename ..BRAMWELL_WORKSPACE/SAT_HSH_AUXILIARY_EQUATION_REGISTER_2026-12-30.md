@@ -261,3 +261,67 @@ H_Q=\mathcal P\exp\!\int_Q A,\quad
 These are historically relevant attempts, but the source lacks a consistent basepoint/fibre identification, exact connection, map from (mathfrak{so}(3)) to the two torus phase rates, branch/closure conditions, and proof that the offset curve remains on the torus. A nonzero curvature assumption is not by itself enough to guarantee a nonzero difference for every selected pair of loops. The later source-grounded moving-crossbar / perpendicular drawing-vector geometry is distinct; do not substitute these assistant formulas for it.
 
 **Disposition:** HIST / ASSIST / OPEN. Preserve for provenance and possible component reuse only after types and geometry are repaired. Not current Whirligig construction basis.
+
+
+## A3. 2025 SAT-O / SAT-4D field and worldline actions — historical comparators
+
+### A3.1 June 2025 SAT 4D live draft: worldline and hyperhelix
+**Source:** `_AUTO_EXTRACTED_TEXT/SAT_4D_LIVE_DRAFT-10Jul2025 - Copy.txt`, blob `75fa60ebd9273995332437ff10dbf7c069620b40`; 101-page extraction of `SAT_4D_LIVE_DRAFT-10Jul2025 - Copy.pdf`, SHA-256 `40e571ba1ca8d25b3bc2e0d4c182321a3d24351816381bb5bc59b8320a6457a5`. Front matter dates the canonical summary June 2025.
+
+The early hyperhelix is written
+[
+\gamma^\mu(\lambda)=
+(\lambda,A_x\sin(k_x\lambda+\phi_x),
+A_y\sin(k_y\lambda+\phi_y),
+A_z\sin(k_z\lambda+\phi_z)),
+\]
+with tangent (v^\mu=d\gamma^\mu/d\lambda), and a single-filament action
+[
+S[\gamma]=\int d\lambda\,L(\gamma^\mu,v^\mu),\qquad
+L=\frac12m v^\mu v_\mu-V_{\rm tension}(\gamma).
+]
+The document explicitly calls the norm Minkowskian. It is an early (R^{3,1})/SAT-O construction, not the current native positive-definite (++++) SAT/H(s)H form. The tension potential is not specified, and the status of (lambda) (affine parameter versus physical time) must be recovered before reusing the action.
+
+A worldline-length action also appears later:
+[
+S_{\rm filament}[\gamma,g]=-T\int d\lambda\,
+\sqrt{g_{\mu\nu}(x(\lambda))
+\frac{dx^\mu}{d\lambda}\frac{dx^\nu}{d\lambda}},
+\]
+followed by a worldline path-integral expression. Preserve as historical standard-form comparator; do not identify it with the present finite-core worldtube action.
+
+### A3.2 June 2025 tentative timesheet/θ4 field
+The same source proposes:
+[
+S_{\mu\nu}=\nabla_\mu u_\nu+\nabla_\nu u_\mu,
+\qquad
+S(x)=f(\nabla_\mu\theta_4,\nabla_\mu u^\mu,\mathrm{Top}[\gamma_i]),
+\qquad
+R_{\mu\nu}\sim\nabla_\mu\nabla_\nu S(x).
+]
+It also gives a tentative mass relation
+[
+m(x)\sim T\sin^2\theta_4(x),
+]
+and defines
+[
+\cos\theta_4(x)=
+\frac{v_\mu(x)u^\mu(x)}
+{\|v(x)\|\,\|u(x)\|}.
+]
+These are explicitly speculative, not a closed field equation. The source's convention makes (	heta_4) the angle between the filament tangent and the time-flow normal (u); if the angle is instead measured from the timesheet itself, the complementary angle is required. The relation (m\sim T\sin^2\theta_4) is dimensionally incomplete unless the proportionality coefficient carries the needed units or (T) is defined as a mass scale.
+
+### A3.3 October 2025 SAT/Blockwave continuum action
+**Source:** `A_Theory_of_Everything/10-31-2025 SAT FULL THEORY/10-20-25 FULL THEORY.txt`, blob `6956c011e1ab70b0e2cad9b2b8a99fa4915eb4da`; document identifies itself as FULL THEORY 10/29/2025.
+
+The appended nonrelativistic morphogenic field section gives
+[
+\mathcal L=
+\frac12\rho\,\mathbf v^2
+-\rho W(\Phi)
+-\frac\kappa2(\nabla\Phi)^2
++\lambda\rho\Phi(\nabla\cdot\mathbf v),
+]
+where (ho) is density, (mathbf v) a velocity field, (Phi) a scalar, (W) a potential per unit mass, and (kappa) a gradient/curvature coefficient. The document includes Euler–Lagrange derivations and coupled continuum equations. It is a different, nonrelativistic field model—not a derivation of the native 4D worldline/timesheet equations. It may be a useful continuum comparator for density/velocity/scalar coupling, but should not be merged into the Particle Zoo filament action without an explicit coarse-graining map.
+
+**Disposition for A3:** HIST / STD comparator / OPEN; preserve as older formulation history and possible continuum analogue. These sources are valuable for tracing the evolution of the geometry and the mass/timesheet intuition. They do not displace the current best candidates in the primary reconstruction ledger.
