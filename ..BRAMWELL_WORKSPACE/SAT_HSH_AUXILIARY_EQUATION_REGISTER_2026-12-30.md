@@ -224,3 +224,40 @@ Here (u) is normalized circuit progress. The pointer makes one relative revoluti
 
 ## Scope boundary
 This register is intentionally permissive and descriptive. It does not promote these constructions into the current SAT basis. The primary ledger remains the selective record of best current candidates for an actual calculated SAT construction. Equations recorded here may be revisited if a future derivation establishes a precise geometric role, provenance link, and compatibility with current foundations.
+
+
+## A2. Early Whirligig formalization proposals — assistant-generated, not source-authenticated
+
+**Source:** `WHIRLIGIG -- REDEFINING SUCCESS.txt`, blob `fa7d8d419eb1e7c1b356816d73eec5453915ae10`, and `Donut canon.txt`, blob `be985c292bfcae7352983d596c38e7f172f6029d`. These are mixed dialogues and generated formalizations. The opening problem statement in *Redefining Success* is Nathan-authored; most displayed formula packages below are assistant proposals, not Nathan-authored equations.
+
+### A2.1 Product-space / joint-curve proposal
+[
+C_1\times C_2\subset\mathbb R^4
+]
+as a direct joint representation of two input curves; alternatives proposed include convolution-like operations, projection, or a fiber-bundle construction. This is a menu of possible structures, not a selected operation.
+
+### A2.2 Differential-form and vector-field proposals
+[
+\omega=df\wedge dg,qquad
+h=\alpha f+\beta g+[f,g].
+]
+The wedge product is a joint differential object when (f,g) are suitable scalar fields; the Lie bracket is defined for vector fields. The source dialogue shifts types without fully specifying them, so these expressions cannot be combined into one formula. The bracket idea is developed more concretely in the separate 6 Oct commutator sandbox and is recorded as an alternate candidate in the primary ledger.
+
+### A2.3 Assistant-authored Donut/SO(3) construction
+The early *Donut canon* proposes sphere curves (R,Q:S^1\to S^2), moving frames (F_R,F_Q\in SO(3)), and a pointwise mismatch
+[
+\Omega(s,t)=F_R^{-1}\dot F_R-F_Q^{-1}\dot F_Q\in\mathfrak{so}(3),
+]
+followed by a midpoint (W=(R+Q)/2), an auxiliary direction (dot V=\Omega\times V), and torus output
+[
+Y(t)=X_T(\theta_1(t),\theta_2(t))+\epsilon V(t).
+]
+A later generated rewrite replaces local mismatch with path-ordered holonomies
+[
+H_R=\mathcal P\exp\!\int_R A,\quad
+H_Q=\mathcal P\exp\!\int_Q A,\quad
+\Omega=H_R^{-1}H_Q.
+]
+These are historically relevant attempts, but the source lacks a consistent basepoint/fibre identification, exact connection, map from (mathfrak{so}(3)) to the two torus phase rates, branch/closure conditions, and proof that the offset curve remains on the torus. A nonzero curvature assumption is not by itself enough to guarantee a nonzero difference for every selected pair of loops. The later source-grounded moving-crossbar / perpendicular drawing-vector geometry is distinct; do not substitute these assistant formulas for it.
+
+**Disposition:** HIST / ASSIST / OPEN. Preserve for provenance and possible component reuse only after types and geometry are repaired. Not current Whirligig construction basis.
