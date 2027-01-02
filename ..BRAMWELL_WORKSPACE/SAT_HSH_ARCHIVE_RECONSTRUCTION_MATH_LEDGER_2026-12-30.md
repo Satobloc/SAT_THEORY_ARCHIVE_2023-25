@@ -840,3 +840,60 @@ For the constant-speed two-frequency orbit, the earlier curvature-defect identit
 This is the normalized intrinsic quantity for the stated constant-speed family; it remains non-topological and does not imply a quantum spectrum.
 
 **Primary disposition:** the finite spectral codec and the fixed-target elastic construction are separate, useful modules. The first is an executable finite-record codec with explicit loss channels; the second is an exact variational benchmark. Neither yet proves the intended full equation-to-common-parent Whirligig.
+
+
+## XXII. Crosswalk to the new HsH equation ledger (EQ-0001–EQ-0003)
+
+**Current HsH register:** Satobloc/HsH/ledgers/EQUATION_LEDGER.md, blob ae64c201d6def681ef0b96737a5958d438b45113. The HsH register explicitly separates mathematical statement from H(s)H interpretation, and provenance from maturity. Its three current entries are useful source-backed candidates/comparators for this reconstruction. They are not automatically bedrock or physical validation.
+
+### EQ-0001 — Common carrier of three equal 3-spheres
+For three equal-radius 3-spheres in Euclidean R4, with centers at the vertices of an equilateral triangle of side d, the regular common intersection is a circle:
+```
+rho^2 = R^2 - d^2/3,    C = 2 pi rho.
+```
+Real regular carrier for 0 <= d < sqrt(3)R; collapse at d = sqrt(3)R. At the symmetric carrier point, the constraint Jacobian has nonzero singular values sqrt(2)d, sqrt(2)d, 2sqrt(3)rho, so the rank drops at collapse. Differentiating moving constraints gives
+```
+J xdot = -partial_lambda F,
+xdot = -J^+ partial_lambda F + u t
+```
+where the regular nullspace is one-dimensional. For equal shell-radius rate at the displayed carrier point, the minimum-normal surface motion is (0,0,R Rdot/rho,0).
+
+**Provenance/status:** standard Euclidean distance geometry (STD), derived for the specified symmetric constraint system; selection of this carrier as a physical H(s)H object remains open. The archive implementation (SPHERECHECKQC.txt) includes analytic/numerical round-trip tests, translation/rotation invariance, tangent/Jacobian checks and a sampled approach to bifurcation. This is a strong, clean geometry candidate for the intersection-carrier / constraint geometry sector, not evidence that three equal 3-spheres are fundamental or physically realized. It may be useful as a controlled precursor to finite-core tube lifting and moving readout geometry.
+
+### EQ-0002 — Prescribed determinant-one shell deformation
+One of the three spherical constraints is replaced by a phase-dependent quadratic shell:
+```
+F_1(x,phi) = (x-c_1)^T A_1(phi)(x-c_1) - R^2 = 0,
+A_1(phi) = diag(1,1,exp(-2 epsilon),exp(2 epsilon)),
+epsilon = a sin(phi).
+```
+The other two shells remain fixed spheres. Here A_1 is positive definite and det(A_1)=1. With J the constraint Jacobian,
+```
+J dx/dphi = -partial_phi F,
+dx/dphi = -J^+ partial_phi F + u t
+```
+where the carrier is regular with a one-dimensional tangent nullspace.
+
+**Provenance/status:** the moving-constraint identity and determinant property are standard (STD); the oscillatory anisotropic deformation family is a chosen source construction (SRC), derived conditionally and a candidate deformation operator. The phase is dimensionless; the reported derivative is displacement per phase, not physical velocity. A finite sampled run reports small constraint residuals, but does not prove continuous regularity or a physical-time law. Crucial correction: the source labels this a coordinate rewrite; the HsH provenance audit rejects that label. A sphere changed into a phase-indexed ellipsoid is a stipulated family of different constraint geometries, not merely a coordinate change. Keep it as a controlled geometry experiment, not as a proven native SAT deformation.
+
+The exact symmetry under swapping the final two ambient coordinates sends epsilon to -epsilon. Therefore exact scalar geometric readouts should be even in epsilon. The source's sampled circumference and mean-curvature readouts show small nonzero odd discrepancies; no step-refinement convergence study is supplied. This is an unresolved numerical-fidelity issue, not evidence of symmetry breaking.
+
+### EQ-0003 — Uniform-tension linear filament dispersion
+For a small transverse displacement xi(s,t) of a uniform one-dimensional filament with tension T>0, linear density mu>0, arclength s, and periodic length L:
+```
+k_n = 2 pi n/L,    omega_n^2 = (T/mu) k_n^2.
+```
+This is the standard tension-only, gapless, non-bending normal-mode result. It is a useful baseline comparator for any more complete finite-core or bending-sensitive operator, not a SAT-native prediction. The original SAT-O source uses an ambiguous coefficient m; the HsH register repairs its continuum interpretation to linear density mu and restores the missing time argument in xi(s,t). Its quantum mode expansion has a separate normalization defect and is not imported.
+
+**Potential connection to the current perturbation operator:** it is the special tension-only limit of
+```
+D(omega,k) = -omega^2 M + k^2 K + k^4 B + M_0^2,
+```
+when the bending and gap terms vanish and the effective ratio K/M = T/mu. This is a comparison map, not yet a derivation of M,K,B,M_0 from a finite-core equilibrium.
+
+### Selection for the working draft
+- **Retain as current candidate:** EQ-0001 for intersection-carrier geometry and constraint continuation.
+- **Retain as secondary candidate / controlled test:** EQ-0002 for prescribed anisotropic shell deformation, with its source-selected status and symmetry-resolution issue visible.
+- **Retain as standard comparator:** EQ-0003 for the tension-only filament limit; do not promote it as a SAT law.
+- **Do not merge their assumptions:** the equal-sphere carrier, the one-shell ellipsoidal deformation, and the uniform string are different mathematical systems. Any coupling between them must be derived, not inferred from the fact that they occur in one HsH ledger.
+
