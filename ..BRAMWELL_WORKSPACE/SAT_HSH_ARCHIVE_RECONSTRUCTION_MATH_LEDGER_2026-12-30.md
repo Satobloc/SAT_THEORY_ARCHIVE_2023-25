@@ -897,3 +897,135 @@ when the bending and gap terms vanish and the effective ratio K/M = T/mu. This i
 - **Retain as standard comparator:** EQ-0003 for the tension-only filament limit; do not promote it as a SAT law.
 - **Do not merge their assumptions:** the equal-sphere carrier, the one-shell ellipsoidal deformation, and the uniform string are different mathematical systems. Any coupling between them must be derived, not inferred from the fact that they occur in one HsH ledger.
 
+
+
+## XXIII. Whirligig Kernel 0 — exact composition, invariant compression, and equation-geometry search
+
+**Source:** Satobloc/HsH/WORKSPACES/MERIDIAN/SANDBOX/WHIRLIGIG_KERNEL_0.md, blob 2da529d90335bb3d557199f2853cffb039bb4a66, dated 2026-09-20. Status in source: constructive sandbox. Treat the identities as mathematical constructions and the numerical claims as reported sandbox results, not as historical Nathan-authored equations or physical validation.
+
+### A. Exact orthogonal composition kernel
+For two already-encoded planar phase curves,
+[
+H_1(s)=(acos	heta_1,asin	heta_1,0,0),qquad
+H_2(s)=(0,0,bcos	heta_2,bsin	heta_2),
+]
+define
+[
+C(s)=H_1(s)+H_2(s).
+]
+With coordinate-plane projections (P_{12}) and (P_{34}),
+[
+P_{12}C=H_1,qquad P_{34}C=H_2,qquad
+|C|^2=a^2+b^2.
+]
+For constant radii the composite lies exactly on (S^3_ho), (ho=sqrt{a^2+b^2}). This is an exact lossless composition for the restricted class of parameterized two-plane curves. It is not a general equation encoder and does not show that arbitrary operators can be reconstructed from a curve.
+
+**Information condition:** the parameter/clock and orientation are part of the encoded state. An unparameterized trace can erase frequency. A common (SO(4)) rotation preserves exact decoding only if the projectors/frame are carried covariantly or a gauge/frame choice is retained.
+
+### B. Reduced phase functional and symmetry checksum
+For fixed radii, the squared acceleration is
+[
+|C''|^2=
+a^2[(	heta_1'')^2+(	heta_1')^4]+
+b^2[(	heta_2'')^2+(	heta_2')^4].
+]
+The sandbox proposes
+[
+J[	heta_1,	heta_2]=int dsleft{
+rac{kappa}{2}left[
+a^2((	heta_1'')^2+(	heta_1')^4)+
+b^2((	heta_2'')^2+(	heta_2')^4)ight]
++gamma[1-cos(	heta_1-	heta_2)]
+ight}.
+]
+Its fourth-order Euler–Lagrange equations are
+[
+kappa a^2[	heta_1''''-6(	heta_1')^2	heta_1'']
++gammasin(	heta_1-	heta_2)=0,
+]
+[
+kappa b^2[	heta_2''''-6(	heta_2')^2	heta_2'']
+-gammasin(	heta_1-	heta_2)=0.
+]
+Common phase translation is a symmetry. The corresponding generalized momentum is
+[
+P=kappaleft[
+2a^2(	heta_1')^3-a^2	heta_1'''
++2b^2(	heta_2')^3-b^2	heta_2'''
+ight],qquad P'=0
+]
+along exact extrema. The source reports a W1 numerical boundary-value solve with momentum peak-to-peak drift (2.1183	imes10^{-9}). This is a useful toy variational model and internal numerical checksum; its relation to physical filament tension or SAT dynamics is not established.
+
+### C. Invariant compression of a constant double rotation
+For
+[
+C(s)=(acos(omega s+phi),asin(omega s+phi),
+bcos(
+u s+psi),bsin(
+u s+psi)),
+]
+define
+[
+m_k=|C^{(k)}|^2,quad k=0,1,2,3.
+]
+Then
+[
+m_k=a^2(omega^2)^k+b^2(
+u^2)^k.
+]
+Let (x=omega^2, y=
+u^2), and
+[
+D=m_0m_2-m_1^2=a^2b^2(x-y)^2.
+]
+When (D
+e0),
+[
+S=x+y=rac{m_0m_3-m_1m_2}{D},qquad
+P=xy=rac{m_1m_3-m_2^2}{D}.
+]
+The roots of (z^2-Sz+P=0) recover the unordered pair ({x,y}), and
+[
+a^2=rac{m_1-m_0y}{x-y},qquad
+b^2=rac{m_0x-m_1}{x-y}.
+]
+Thus the four scalar moments recover radii and frequency magnitudes for the nondegenerate constant two-plane family, up to plane exchange. They do not recover signed winding, phase origins, or the absolute frame; those require additional orientation/frame channels. (D=0) is the exact degeneracy (collapsed component or equal squared frequencies), and near-zero (D) warns of poor conditioning.
+
+**Selection:** this is a strong compact invariant candidate for the basic double-rotation/helical architecture. It could reduce repeated coordinate expansion in comparison and classification. It is not a general nested-superhelix decoder.
+
+### D. Moving-frame decomposition
+For (C(s)=Q(s)h(s)), (Q(s)in SO(4)), define (A=Q^TQ'inmathfrak{so}(4)). Then
+[
+C'=Q(h'+Ah),qquad
+C''=Q[h''+2Ah'+(A'+A^2)h].
+]
+This exactly separates internal carrier motion from moving-frame rotation, with the (2Ah') term retaining their coupling. It is a standard moving-frame identity and a useful candidate compression for nested/helical descriptions; no SAT-specific physical assignment is established.
+
+### E. Whirligig as equation-geometry transformation search
+The same sandbox's W5–W6 work identifies a crucial distinction: a solution curve alone may erase the equation. For (y''+omega^2y=0), normalized phase-plane trajectories all have the same unit-circle image, regardless of positive (omega). The equation itself is better represented in derivative-state coordinates:
+[
+F(x,y_0,y_1,y_2)=y_2+omega^2y_0=0,
+]
+together with contact/derivative-consistency conditions
+[
+dy_0-y_1dx=0,qquad dy_1-y_2dx=0.
+]
+Different (omega) values define different equation-constraint surfaces even though normalized solution images coincide.
+
+Two exact positive-control transformations are reported:
+- For (y''+omega_1^2y=0), (X=ax) maps the equation to frequency (omega_1/a); choosing (a=omega_1/omega_2) maps it to the target frequency (omega_2), with an explicit inverse.
+- For (y''+py'+qy=0), (U=e^{cx}y) and (c=p/2) remove the first-derivative term, yielding (U''+mu U=0), (mu=q-p^2/4). A further scale produces the three sign normal forms for (mu>0,mu=0,mu<0).
+
+These are controlled ODE transformation benchmarks, not SAT/H(s)H derivations. Their importance is architectural: the Whirligig may be more productively treated as a transformation-search engine over equation/operator geometries, with solution curves as a separate layer. The source reports additional exact controls (Euler–Cauchy, Riccati subclass, Bernoulli) and a nonlinear pendulum hostile control that resists exact linearization under the cheap transformation grammar.
+
+### F. Disposition and relationship to the October elastic bridge
+Keep the following as separate, potentially interoperable modules:
+1. **Exact orthogonal composition / moment decoder:** lossless restricted double-rotation representation and compact helical invariant packet.
+2. **Phase variational kernel:** coupled fourth-order phase dynamics and Noether checksum.
+3. **Equation-geometry transformation search:** derivative-state surfaces, contact conditions, transformation grammar, inverse maps and information-debt accounting.
+4. **October Clifford-torus elastic bridge:** the fixed-target Whirligig action, exact inverse forcing, local/global minimum results under its stated target construction, beam transfer and parity sidebands.
+5. **Mechanical Donut:** the sphere/crossbar/torus drawing apparatus and its own contact, first-hit and closure obligations.
+
+Do not collapse these into a single already-complete Whirligig. The blueprint/audit explicitly finds that the executable Donut codec works in its safe finite-record regime, but the default torus ray selection has 28 wrong first-hit selections among 16,000, the output is not closed at the default endpoint, and the prescribed pin motion is not no-slip rolling. The accurate current label is a finite-field geometric encoder and trace generator with known repair obligations, not a general PDE solver or a completed GR–QM derivation engine.
+
+**Primary research implication:** the most promising bridge to the user's hyperhelical-efficiency goal is the invariant moment packet plus moving-frame decomposition, tested on variable-radius, variable-pitch and nested carriers. The most promising bridge to the Whirligig's equation-derivation goal is derivative-state equation geometry plus explicit structure-preserving transformation search. Both remain candidates until exercised against genuine SAT/H(s)H equations and checked for exact recovery/information debt.
