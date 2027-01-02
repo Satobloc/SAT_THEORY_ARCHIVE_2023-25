@@ -779,3 +779,64 @@ The June 2025 SAT 4D live draft and October 29 2025 SAT/Blockwave full-theory do
 These are not one consistent action. They belong to distinct formulations and conventions. In particular, the early (R^{3,1}) signature, static-block/Σt-only dynamics and later positive-definite native (++++) geometry cannot be combined without an explicit translation. The October continuum action is not a field equation for the current native timesheet.
 
 **Current disposition:** retain as historical mathematical lineage and possible standard/continuum comparators; do not promote to the primary skeleton. The present primary candidates remain the lattice-free Particle Zoo action architecture (still incomplete), the explicit UI kinematics (with its frame-cost caveat), and the exact, restricted Whirligig/elastic constructions. The missing native timesheet metric and reciprocal filament–timesheet coupling equation remain the central unresolved mathematical gap.
+
+
+## XXVII. Whirligig implementation audit — finite codec, mechanical defects, and stronger variational result
+
+**Source:** `..BRAMWELL_WORKSPACE/BRAM_CONVOS/ACADAMIA_WHIRLIGIG_REVIEW_3.txt`, blob `f5e1ed1218dff40a4c95bde408c6a36be3cc9201`. This is a cross-draft assistant audit with independent numerical checks, not Nathan-authored theory. It is useful as an implementation report; retain its numerical claims with that provenance.
+
+### A. Finite spectral-to-sphere codec — best executable Donut input module
+For finite sampled input fields with declared Fourier support (c_1,\ldots,c_K),
+[
+f(\theta)=\sum_{j=1}^{K}
+[\Re(c_j)\cos(j\theta)+\Im(c_j)\sin(j\theta)],
+]
+the audit uses a bounded latitude encoding
+[
+\chi_N(\theta)=\chi_0+\Delta\chi\tanh(gf_N(\theta)),
+\qquad
+\chi_S(\theta)=\pi-[\chi_0+\Delta\chi\tanh(gf_S(\theta))]
+]
+and the sphere curve
+[
+\gamma(\theta)=a(\sin\chi\cos\theta,
+\sin\chi\sin\theta,\cos\chi).
+]
+Inverse tanh, Fourier recovery and the declared support/scale metadata decode the retained finite representation. The reported default relative field reconstruction errors are (2.12\times10^{-16}) and (5.28\times10^{-16}); replacing stored coefficient values with NaNs while preserving support metadata did not break the decode.
+
+**Limit:** this is a finite-data serialization codec, not a general equation encoder or PDE solver. Positive rescaling is lost from the normalized sphere geometry unless the norm metadata is carried; thresholded coefficients are discarded; the accepted Nyquist boundary (K=M/2) loses sine information (reported test error (0.7071)); zero input requires a separate representation. The current output decoder recovers the two sphere curves, not both inputs from the final torus trace.
+
+### B. Mechanical readout — actual implementation defects
+The prescribed ray/sphere/torus mechanism is more concrete than the generated slogans, but its uploaded implementation is not yet a certified mechanical Donut:
+- In a nonconvex torus, bracketing an inside/outside sign change can return a later intersection. The audit finds 28 wrong first-hit selections among 16,000 default rays; a specific ray has positive roots (0.55,0.75,1.85), while the implementation returns (1.85) rather than the first hit (0.55).
+- The default endpoint is not closed: reported point gap (0.53826), with refinement not tending to zero; a rational annular winding alone does not guarantee closure because the transported frame and other controls also matter.
+- The uploaded pin law does not implement no-slip rolling at the stated contact: its reported material contact speed is (2(R+a)=4.3), while the stated fixed-wall no-slip condition requires the opposite sign in the carrier relation. The equal sphere/tube radii also create additional contact questions.
+
+**Disposition:** retain as a prescribed annulus-and-pin digital geometric mechanism, not as a demonstrated rigid-body rolling apparatus. Required repairs: enumerate/polish positive quartic roots and choose the smallest valid one; handle tangencies and branch continuity; solve point/tangent closure explicitly; specify all physical contacts and permitted slip.
+
+### C. Strengthening of the inverse-forcing variational theorem
+Section IV above records the strict local-minimum result. The audit observes that for the same fixed inverse-designed target
+[
+G_*=H_0+(\kappa/k)H_0^{(4)}
+]
+and periodic perturbation (eta), the exact action difference can be written
+[
+J[H_0+\eta;G_*]-J[H_0;G_*]
+=\int_0^{2\pi}\left[
+\frac\kappa2\|\eta''\|^2+
+\frac k2\|\eta\|^2+
+\frac{\lambda_s}{2}
+(2H_0\cdot\eta+\|\eta\|^2)^2
+\right]ds.
+]
+For (kappa,k>0,lambda_s\ge0), all terms are nonnegative and (k>0) makes the difference strictly positive for nonzero periodic (eta\in H^2). Therefore (H_0) is the **unique global minimizer for this particular fixed, inverse-designed target**. This is stronger than the local-minimum statement earlier in Section IV, but it does not imply uniqueness for arbitrary targets or for the mechanical Donut.
+
+For the constant-speed two-frequency orbit, the earlier curvature-defect identity also gives the intrinsic geodesic-curvature diagnostic
+[
+\kappa_{\rm geo}^2=
+\frac{a^2b^2(m^2-n^2)^2}{R^2v^4},
+\qquad v^2=a^2m^2+b^2n^2.
+]
+This is the normalized intrinsic quantity for the stated constant-speed family; it remains non-topological and does not imply a quantum spectrum.
+
+**Primary disposition:** the finite spectral codec and the fixed-target elastic construction are separate, useful modules. The first is an executable finite-record codec with explicit loss channels; the second is an exact variational benchmark. Neither yet proves the intended full equation-to-common-parent Whirligig.
