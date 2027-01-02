@@ -645,3 +645,29 @@ Keep the following as distinct interoperable modules:
 Do not claim that one module proves another. The mechanical Donut's uploaded implementation has documented first-hit, closure and no-slip limitations; the 3D equal-radius contact case is not certified as rigid-body rolling. The equation-search kernel's positive controls are limited ODE families. The elastic benchmark is a separate exact mathematical fixture.
 
 **Next high-value work:** recover the earliest source-authentic equation-to-curve encoding and bending-energy criterion; independently reproduce the Kernel 0 derivative-state and invariant-compression results; test reparameterization/frame invariance and near-degenerate conditioning; then apply the full encoder–transform–decoder certificate to a withheld pair of genuine SAT equations. The canonical Fractalscope generator remains unrecovered and must not be replaced by N01/N02.
+
+
+### I. Lie-bracket / commutator path — a second candidate route, not a replacement for the Donut
+
+**Source:** HsH `WORKSPACES/MERIDIAN/SANDBOX_2026-10-06_WHIRLIGIG_DERIVATIVE_PATH_COMMUTATOR.md`, blob `355946bbf0f7d56078fd5c97cf97b35aec8fd0ae`; source crosswalk identifies the historical `WHIRLIGIG -- REDEFINING SUCCESS.txt` as mentioning the Lie bracket as one possible interaction derivative.
+
+For two encoded vector fields (X,Y) with local flows,
+[
+\Phi_X^\epsilon=e^{\epsilon X},\qquad
+\Phi_Y^\epsilon=e^{\epsilon Y},
+]
+the alternating four-leg loop is
+[
+C_\epsilon=
+\Phi_X^\epsilon\circ\Phi_Y^\epsilon
+\circ\Phi_X^{-\epsilon}\circ\Phi_Y^{-\epsilon}.
+]
+The Baker–Campbell–Hausdorff expansion gives
+[
+C_\epsilon=\exp(\epsilon^2[X,Y]+O(\epsilon^3)),
+\qquad
+\lim_{\epsilon\to0}\frac{\log C_\epsilon}{\epsilon^2}=[X,Y].
+]
+For SO(4) oscillator generators (A=J_{01}), (B=J_{12}), the reported local convention gives ([A,B]=-J_{02}); disjoint-plane generators commute and yield a null bracket along this path. The reported numerical test finds the expected second-order loop defect and first-order normalized-generator convergence.
+
+**Disposition:** mathematically standard and a promising explicit *one-path* construction for noncommuting dynamics; not a recovered unique Whirligig law. It still requires a declared equation-to-vector-field encoding, a decoder from the bracket to the intended equation class, covariance under allowed frame/representation changes, and a withheld-target test. A zero bracket means this particular path is uninformative, not that no other common-parent path exists. Keep as an alternate to the derivative-state transformation search, not as its replacement.
